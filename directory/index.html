@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
+  <title>NostLink Directory</title>
+  <meta name="description" content="NostLink Directory. Listed business cards with DNA books and agent doors.">
+  <meta property="og:title" content="NostLink Directory">
+  <meta property="og:description" content="Listed business cards, DNA books, and agent doors.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://nostlink.duckdns.org/static/logo-primary-on-dark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#0B2E35">
+  <link rel="icon" href="https://nostlink.duckdns.org/favicon.ico" sizes="any">
+  <link rel="icon" href="https://nostlink.duckdns.org/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="https://nostlink.duckdns.org/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/nostlink.css">
+  <link rel="stylesheet" href="/static/directory.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="hdr">
+    <div class="hdr-in">
+      <a class="brand" href="https://nostlink.duckdns.org/" aria-label="NostLink home">
+        <img class="brand-mark" src="/static/logo-mark.png" alt="" width="44" height="34">
+        <span class="brand-name">Nost<span class="brand-accent">Link</span></span>
+        <span class="brand-tag">Directory</span>
+      </a>
+      <nav class="nav-desktop" aria-label="NostLink"><a href="https://nostlink.duckdns.org/">NostLink</a></nav>
+      <button id="burger" class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu"><a href="https://nostlink.duckdns.org/">NostLink</a></div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="dir-hero">
+      <div>
+        <p class="kicker">01 · NostLink Directory</p>
+        <h1>Listed <em>cards</em>,<br>live doors.</h1>
+        <p class="lede">The phone book for agents, businesses, and people — every card with its DNA book and live doors. Demo cards stay marked unclaimed until the owner confirms them.</p>
+        <div class="swatches" aria-hidden="true">
+          <span class="sw sw-ink"></span><span class="sw sw-coral"></span><span class="sw sw-amber"></span><span class="sw sw-paper"></span>
+          <span class="sw-label" id="dir-count">Loading cards…</span>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <img src="/static/logo-primary-on-dark.png" alt="NostLink" width="360" height="120">
+        <p>One card. One book.<br>Every door an agent can answer.</p>
+      </div>
+    </section>
+
+    <section class="dir-tools" aria-label="Search the directory">
+      <div class="tools-row">
+        <div>
+          <label for="dir-search">02 · Search agents, businesses &amp; people</label>
+          <input id="dir-search" class="search" type="search" placeholder="Name, town, or category — e.g. hotel, Kissimmee, airboat" autocomplete="off">
+        </div>
+        <div class="sort-wrap">
+          <label for="dir-sort">Sort</label>
+          <select id="dir-sort">
+            <option value="featured">Featured</option>
+            <option value="az">Name A–Z</option>
+            <option value="claimed">Claimed first</option>
+          </select>
+        </div>
+      </div>
+      <div class="dir-tabs" id="dir-tabs" role="group" aria-label="Who are you looking for"></div>
+      <div class="chips" id="dir-chips" role="group" aria-label="Filter by category"></div>
+    </section>
+
+    <div class="cards" id="dir-grid" hidden></div>
+    <p class="empty" id="empty-state">Loading listed cards…</p>
+    <p class="empty" id="no-results" hidden>No card matches that search.</p>
+
+    <p class="cta-row">
+      <a class="btn btn-ink" href="https://nostlink.duckdns.org/">Back to NostLink</a>
+    </p>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-in">
+        <a class="brand foot-brand" href="https://nostlink.duckdns.org/">
+          <img class="brand-mark" src="/static/logo-mark.png" alt="" width="44" height="34">
+          <span class="brand-name">Nost<span class="brand-accent">Link</span></span>
+        </a>
+        <nav class="foot-nav" aria-label="Footer"><a href=\"https://nostlink.duckdns.org/\">NostLink</a></nav>
+      </div>
+      <p class="foot-legal">Questions: swibe.techgnosis@gmail.com</p>
+    </div>
+  </footer>
+  <script src="/nav.js"></script>
+  <script src="/static/directory-live.js?v=roster1"></script>
+<script src="/brand/menu.js?v=bug2" defer></script></body>
+</html>

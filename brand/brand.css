@@ -1,0 +1,11 @@
+/* NostLink canonical brand — DNA pack. Ink #0B2E35 Coral #FF5A3C Amber #FFC24B Paper #F7F3EA Teal #0E6B7A, Inter */
+:root{--nl-ink:#0B2E35;--nl-coral:#FF5A3C;--nl-coral-text:#C9341B;--nl-amber:#FFC24B;--nl-paper:#F7F3EA;--nl-teal:#0E6B7A}
+.nl-menu{position:relative;display:inline-block;font-family:Inter,system-ui,sans-serif}
+.nl-menu>button{font:600 14px Inter,system-ui,sans-serif;background:var(--nl-ink);color:var(--nl-paper);border:1px solid #3E5458;border-radius:999px;padding:7px 14px;cursor:pointer}
+.nl-menu>button:hover{border-color:var(--nl-amber)}
+.nl-menu-panel{position:absolute;right:0;top:calc(100% + 8px);min-width:230px;background:var(--nl-ink);border:1px solid #3E5458;border-radius:14px;padding:8px;box-shadow:0 18px 44px rgba(11,46,53,.35);z-index:9999;display:none}
+.nl-menu.open .nl-menu-panel{display:block}
+.nl-menu a{display:flex;align-items:center;gap:10px;color:var(--nl-paper)!important;text-decoration:none;font:500 14px Inter,system-ui,sans-serif;padding:9px 11px;border-radius:9px}
+.nl-menu a:hover{background:rgba(247,243,234,.09)}
+.nl-menu img{width:20px;height:20px;border-radius:5px}
+.nl-menu small{display:block;color:#9BB4B6;font-size:11px}

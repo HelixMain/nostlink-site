@@ -1,0 +1,65 @@
+{
+ "identity": {
+  "name": "Club Sevilla Resort",
+  "category": "Resort / timeshare resort",
+  "website": "https://www.clubsevilla.com/",
+  "phone": "(407) 396-8800",
+  "email": "frontdesk@clubsevilla.com",
+  "address": "4646 West Irlo Bronson Memorial Highway, Kissimmee, FL, 34746-5319, US",
+  "description": "Club Sevilla offers two-bedroom and one-bedroom vacation rental condominiums located only a few miles away from all of the Orlando attractions. The resort boasts free parking, free WIFI, an outdoor heated pool and hot tub, tennis, pickle ball, and a children's playground."
+ },
+ "offerings": [
+  {
+   "name": "one- and two-bedroom villas; heated pool, tennis, pickleball, fitness center, organized activities",
+   "price": null
+  }
+ ],
+ "doors": {
+  "main": "https://nostlink.duckdns.org/demo/club-sevilla-resort/",
+  "book": "https://nostlink.duckdns.org/demo/club-sevilla-resort/book.html",
+  "caller": "https://caller.nostlink.duckdns.org/?npub=npub1v4m86ugljvrdhtqpfvze3kdxndyxm5decfypzlkl83w9tlvy5s4sqx3z25&company=club-sevilla-resort&name=Club%20Sevilla%20Resort&auto=1",
+  "phone_page": "https://phone.nostlink.duckdns.org/?company=club-sevilla-resort&npub=npub1v4m86ugljvrdhtqpfvze3kdxndyxm5decfypzlkl83w9tlvy5s4sqx3z25",
+  "mesh_page": "https://mesh.nostlink.duckdns.org/?company=club-sevilla-resort&npub=npub1v4m86ugljvrdhtqpfvze3kdxndyxm5decfypzlkl83w9tlvy5s4sqx3z25",
+  "directory": "https://directory.nostlink.duckdns.org/",
+  "mesh": {
+   "url": "https://mesh.nostlink.duckdns.org/?company=club-sevilla-resort&npub=npub1v4m86ugljvrdhtqpfvze3kdxndyxm5decfypzlkl83w9tlvy5s4sqx3z25",
+   "relay": "wss://relay.nostlink.duckdns.org",
+   "npub": "npub1v4m86ugljvrdhtqpfvze3kdxndyxm5decfypzlkl83w9tlvy5s4sqx3z25",
+   "pubkey_hex": "65767d711f9306dbac014b0598d9a69b486dd1b9c248117edf3c5c55fd84a42b"
+  },
+  "identity": {
+   "npub": "npub1v4m86ugljvrdhtqpfvze3kdxndyxm5decfypzlkl83w9tlvy5s4sqx3z25",
+   "pubkey_hex": "65767d711f9306dbac014b0598d9a69b486dd1b9c248117edf3c5c55fd84a42b",
+   "relay": "wss://relay.nostlink.duckdns.org"
+  }
+ },
+ "claims": 189,
+ "status": "draft-unclaimed-demo",
+ "price": null,
+ "agent": {
+  "voice": null,
+  "greeting": "Hi, thanks for calling Club Sevilla Resort. How can I help?",
+  "escalation": {
+   "phone": "(407) 396-8800",
+   "email": "frontdesk@clubsevilla.com"
+  },
+  "booking": {
+   "confirmed": false,
+   "url": null,
+   "backend": null
+  },
+  "palette": [
+   "#2a2f36",
+   "#605e5e",
+   "#2b5672",
+   "#182634",
+   "#8f8f8f",
+   "#324158"
+  ]
+ },
+ "version": 1,
+ "prev_hash": "d7b4bf9dd534ba8c45877a68df42b6f4fde52796ba7f807081621c02288d976b",
+ "hash": "c947967369bb90c4a576530090c9751acd17ac74b189fff82d4e75fbf804f7c4",
+ "acting_hash": "eb73dc4f39a73ac08c0d978180381eb1a4540a1763eb5a7a717909500d3d14a8",
+ "manifest_hash": "c947967369bb90c4a576530090c9751acd17ac74b189fff82d4e75fbf804f7c4"
+}

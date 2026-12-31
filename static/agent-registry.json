@@ -1,0 +1,225 @@
+{
+ "version": 1,
+ "relay": "wss://relay.nostlink.duckdns.org",
+ "agents": {
+  "nostlink": {
+   "slug": "nostlink",
+   "name": "NostLink",
+   "palette": [
+    "#0B2E35",
+    "#FF5A3C",
+    "#FFC24B",
+    "#F7F3EA"
+   ],
+   "npub": "npub1jklkzt76fj7gchx6m7kwyuhvvx6fnux06gd52q5jagkf7acyapps6rrx2r",
+   "pubkey_hex": "95bf612fda4cbc8c5cdadface272ec61b499f0cfd21b450292ea2c9f7704e843",
+   "doors": {
+    "caller": "https://caller.nostlink.duckdns.org/?npub=npub1jklkzt76fj7gchx6m7kwyuhvvx6fnux06gd52q5jagkf7acyapps6rrx2r&company=nostlink&name=NostLink&auto=1",
+    "mesh": "https://mesh.nostlink.duckdns.org/?company=nostlink&npub=npub1jklkzt76fj7gchx6m7kwyuhvvx6fnux06gd52q5jagkf7acyapps6rrx2r",
+    "phone": "https://phone.nostlink.duckdns.org/?company=nostlink&npub=npub1jklkzt76fj7gchx6m7kwyuhvvx6fnux06gd52q5jagkf7acyapps6rrx2r",
+    "relay": "wss://relay.nostlink.duckdns.org"
+   }
+  },
+  "conga": {
+   "slug": "conga",
+   "name": "Conga Boutique Hotel",
+   "palette": [
+    "#c9cfb0",
+    "#d8ccbf",
+    "#e6ddd4",
+    "#141a12",
+    "#1b2418",
+    "#243120"
+   ],
+   "npub": "npub1h46t82m97r7qwpfaxwhkxavpcsc8yv3996rn9kc80prsfzn0e0xqeg7x67",
+   "pubkey_hex": "bd74b3ab65f0fc07053d33af637581c4307232252e8732db077847048a6fcbcc",
+   "doors": {
+    "caller": "https://caller.nostlink.duckdns.org/?npub=npub1h46t82m97r7qwpfaxwhkxavpcsc8yv3996rn9kc80prsfzn0e0xqeg7x67&company=conga&name=Conga%20Boutique%20Hotel&auto=1",
+    "mesh": "https://mesh.nostlink.duckdns.org/?company=conga&npub=npub1h46t82m97r7qwpfaxwhkxavpcsc8yv3996rn9kc80prsfzn0e0xqeg7x67",
+    "phone": "https://phone.nostlink.duckdns.org/?company=conga&npub=npub1h46t82m97r7qwpfaxwhkxavpcsc8yv3996rn9kc80prsfzn0e0xqeg7x67",
+    "relay": "wss://relay.nostlink.duckdns.org"
+   }
+  },
+  "sarinbuana-eco-lodge": {
+   "slug": "sarinbuana-eco-lodge",
+   "name": "Sarinbuana Eco Lodge",
+   "palette": [
+    "#14632f",
+    "#4e3419",
+    "#445d26",
+    "#6e6255",
+    "#116dff",
+    "#8f8f8f"
+   ],
+   "npub": "npub16rl05yj3yvpdharhqsmzcw2uk275j3marvj8puk6umf9dclwx9xsuk0dem",
+   "pubkey_hex": "d0fefa12512302dbf47704362c395cb2bd49477d1b2470f2dae6d256e3ee314d",
+   "doors": {
+    "caller": "https://caller.nostlink.duckdns.org/?npub=npub16rl05yj3yvpdharhqsmzcw2uk275j3marvj8puk6umf9dclwx9xsuk0dem&company=sarinbuana-eco-lodge&name=Sarinbuana%20Eco%20Lodge&auto=1",
+    "mesh": "https://mesh.nostlink.duckdns.org/?company=sarinbuana-eco-lodge&npub=npub16rl05yj3yvpdharhqsmzcw2uk275j3marvj8puk6umf9dclwx9xsuk0dem",
+    "phone": "https://phone.nostlink.duckdns.org/?company=sarinbuana-eco-lodge&npub=npub16rl05yj3yvpdharhqsmzcw2uk275j3marvj8puk6umf9dclwx9xsuk0dem",
+    "relay": "wss://relay.nostlink.duckdns.org"
+   }
+  },
+  "villa-castriota": {
+   "slug": "villa-castriota",
+   "name": "Villa Castriota",
+   "npub": "npub12ufqr0tv47fsuyr7q092u0ws27u703gh8qk6pne38xgptfamt4lsfhqm6y",
+   "pubkey_hex": "571201bd6caf930e107e03caae3dd057b9e7c517382da0cf31399015a7bb5d7f",
+   "doors": {
+    "caller": "https://caller.nostlink.duckdns.org/?npub=npub12ufqr0tv47fsuyr7q092u0ws27u703gh8qk6pne38xgptfamt4lsfhqm6y&company=villa-castriota&name=Villa%20Castriota&auto=1",
+    "mesh": "https://mesh.nostlink.duckdns.org/?company=villa-castriota&npub=npub12ufqr0tv47fsuyr7q092u0ws27u703gh8qk6pne38xgptfamt4lsfhqm6y",
+    "phone": "https://phone.nostlink.duckdns.org/?company=villa-castriota&npub=npub12ufqr0tv47fsuyr7q092u0ws27u703gh8qk6pne38xgptfamt4lsfhqm6y",
+    "relay": "wss://relay.nostlink.duckdns.org"
+   }
+  },
+  "club-sevilla-resort": {
+   "slug": "club-sevilla-resort",
+   "name": "Club Sevilla Resort",
+   "npub": "npub1v4m86ugljvrdhtqpfvze3kdxndyxm5decfypzlkl83w9tlvy5s4sqx3z25",
+   "pubkey_hex": "65767d711f9306dbac014b0598d9a69b486dd1b9c248117edf3c5c55fd84a42b",
+   "doors": {
+    "caller": "https://caller.nostlink.duckdns.org/?npub=npub1v4m86ugljvrdhtqpfvze3kdxndyxm5decfypzlkl83w9tlvy5s4sqx3z25&company=club-sevilla-resort&name=Club%20Sevilla%20Resort&auto=1",
+    "mesh": "https://mesh.nostlink.duckdns.org/?company=club-sevilla-resort&npub=npub1v4m86ugljvrdhtqpfvze3kdxndyxm5decfypzlkl83w9tlvy5s4sqx3z25",
+    "phone": "https://phone.nostlink.duckdns.org/?company=club-sevilla-resort&npub=npub1v4m86ugljvrdhtqpfvze3kdxndyxm5decfypzlkl83w9tlvy5s4sqx3z25",
+    "relay": "wss://relay.nostlink.duckdns.org"
+   },
+   "palette": [
+    "#2a2f36",
+    "#605e5e",
+    "#2b5672",
+    "#182634",
+    "#8f8f8f",
+    "#324158"
+   ]
+  },
+  "florida-everglades-eco-toon-tours": {
+   "slug": "florida-everglades-eco-toon-tours",
+   "name": "Florida Everglades Eco-Toon Tours",
+   "npub": "npub1zxf3mvl2xj3mxajcn89jv6wcmtftgvfk6jzythkazylc0nw9neqshrfv03",
+   "pubkey_hex": "11931db3ea34a3b3765899cb2669d8dad2b43136d48445dedd113f87cdc59e41",
+   "doors": {
+    "caller": "https://caller.nostlink.duckdns.org/?npub=npub1zxf3mvl2xj3mxajcn89jv6wcmtftgvfk6jzythkazylc0nw9neqshrfv03&company=florida-everglades-eco-toon-tours&name=Florida%20Everglades%20Eco-Toon%20Tours&auto=1",
+    "mesh": "https://mesh.nostlink.duckdns.org/?company=florida-everglades-eco-toon-tours&npub=npub1zxf3mvl2xj3mxajcn89jv6wcmtftgvfk6jzythkazylc0nw9neqshrfv03",
+    "phone": "https://phone.nostlink.duckdns.org/?company=florida-everglades-eco-toon-tours&npub=npub1zxf3mvl2xj3mxajcn89jv6wcmtftgvfk6jzythkazylc0nw9neqshrfv03",
+    "relay": "wss://relay.nostlink.duckdns.org"
+   },
+   "palette": [
+    "#f15f02",
+    "#0a3238",
+    "#be4b01",
+    "#7bdcb5",
+    "#abb8c3",
+    "#cf2e2e"
+   ]
+  },
+  "lake-nona-wave-hotel": {
+   "slug": "lake-nona-wave-hotel",
+   "name": "Lake Nona Wave Hotel",
+   "npub": "npub1yahrfsyv4dnah6w0c76hfthrjdaanqq8syu8d3kxwheq39h0mtmqrpsmfl",
+   "pubkey_hex": "276e34c08cab67dbe9cfc7b574aee3937bd98007813876c6c675f20896efdaf6",
+   "doors": {
+    "caller": "https://caller.nostlink.duckdns.org/?npub=npub1yahrfsyv4dnah6w0c76hfthrjdaanqq8syu8d3kxwheq39h0mtmqrpsmfl&company=lake-nona-wave-hotel&name=Lake%20Nona%20Wave%20Hotel&auto=1",
+    "mesh": "https://mesh.nostlink.duckdns.org/?company=lake-nona-wave-hotel&npub=npub1yahrfsyv4dnah6w0c76hfthrjdaanqq8syu8d3kxwheq39h0mtmqrpsmfl",
+    "phone": "https://phone.nostlink.duckdns.org/?company=lake-nona-wave-hotel&npub=npub1yahrfsyv4dnah6w0c76hfthrjdaanqq8syu8d3kxwheq39h0mtmqrpsmfl",
+    "relay": "wss://relay.nostlink.duckdns.org"
+   },
+   "palette": [
+    "#1a3262",
+    "#024f4b",
+    "#edad1f",
+    "#fffdf8"
+   ]
+  },
+  "master-vacation-homes": {
+   "slug": "master-vacation-homes",
+   "name": "Master Vacation Homes",
+   "npub": "npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22",
+   "pubkey_hex": "485e0aee7517a81f28034f6e55b89c43d349fdadc3bcfbd8edf5c67da95475dd",
+   "doors": {
+    "caller": "https://caller.nostlink.duckdns.org/?npub=npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22&company=master-vacation-homes&name=Master%20Vacation%20Homes&auto=1",
+    "mesh": "https://mesh.nostlink.duckdns.org/?company=master-vacation-homes&npub=npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22",
+    "phone": "https://phone.nostlink.duckdns.org/?company=master-vacation-homes&npub=npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22",
+    "relay": "wss://relay.nostlink.duckdns.org"
+   }
+  },
+  "maxflight-helicopter-services": {
+   "slug": "maxflight-helicopter-services",
+   "name": "MaxFlight Helicopter Services Inc.",
+   "npub": "npub1auu63nkf700gezart0y4cvhfr246c3qvfpud28pfa6g3ndaka2uqzpgpuv",
+   "pubkey_hex": "ef39a8cec9f3de8c8ba35bc95c32e91aabac440c4878d51c29ee9119b7b6eab8",
+   "doors": {
+    "caller": "https://caller.nostlink.duckdns.org/?npub=npub1auu63nkf700gezart0y4cvhfr246c3qvfpud28pfa6g3ndaka2uqzpgpuv&company=maxflight-helicopter-services&name=MaxFlight%20Helicopter%20Services%20Inc.&auto=1",
+    "mesh": "https://mesh.nostlink.duckdns.org/?company=maxflight-helicopter-services&npub=npub1auu63nkf700gezart0y4cvhfr246c3qvfpud28pfa6g3ndaka2uqzpgpuv",
+    "phone": "https://phone.nostlink.duckdns.org/?company=maxflight-helicopter-services&npub=npub1auu63nkf700gezart0y4cvhfr246c3qvfpud28pfa6g3ndaka2uqzpgpuv",
+    "relay": "wss://relay.nostlink.duckdns.org"
+   },
+   "palette": [
+    "#285726",
+    "#30682e",
+    "#408c3d",
+    "#00d084",
+    "#0693e3",
+    "#7bdcb5"
+   ]
+  },
+  "memories-vacation-home-management": {
+   "slug": "memories-vacation-home-management",
+   "name": "Memories Vacation Home Management",
+   "npub": "npub1gslq62dul8efrrwhpu8f86pdpw9g6wc2fqagl2923tdhfpey836qvtu9dh",
+   "pubkey_hex": "443e0d29bcf9f2918dd70f0e93e82d0b8a8d3b0a483a8fa8aa8adb7487243c74",
+   "doors": {
+    "caller": "https://caller.nostlink.duckdns.org/?npub=npub1gslq62dul8efrrwhpu8f86pdpw9g6wc2fqagl2923tdhfpey836qvtu9dh&company=memories-vacation-home-management&name=Memories%20Vacation%20Home%20Management&auto=1",
+    "mesh": "https://mesh.nostlink.duckdns.org/?company=memories-vacation-home-management&npub=npub1gslq62dul8efrrwhpu8f86pdpw9g6wc2fqagl2923tdhfpey836qvtu9dh",
+    "phone": "https://phone.nostlink.duckdns.org/?company=memories-vacation-home-management&npub=npub1gslq62dul8efrrwhpu8f86pdpw9g6wc2fqagl2923tdhfpey836qvtu9dh",
+    "relay": "wss://relay.nostlink.duckdns.org"
+   },
+   "palette": [
+    "#1a73e8"
+   ]
+  },
+  "orlando-short-term-rentals": {
+   "slug": "orlando-short-term-rentals",
+   "name": "Orlando Short Term Rentals",
+   "npub": "npub1ddj56rxdnhrt9erazzup4hd45t02rn3uzxf9y2k6wprvahtxrcyq53xgej",
+   "pubkey_hex": "6b654d0ccd9dc6b2e47d10b81addb5a2dea1ce3c1192522ada7046cedd661e08",
+   "doors": {
+    "caller": "https://caller.nostlink.duckdns.org/?npub=npub1ddj56rxdnhrt9erazzup4hd45t02rn3uzxf9y2k6wprvahtxrcyq53xgej&company=orlando-short-term-rentals&name=Orlando%20Short%20Term%20Rentals&auto=1",
+    "mesh": "https://mesh.nostlink.duckdns.org/?company=orlando-short-term-rentals&npub=npub1ddj56rxdnhrt9erazzup4hd45t02rn3uzxf9y2k6wprvahtxrcyq53xgej",
+    "phone": "https://phone.nostlink.duckdns.org/?company=orlando-short-term-rentals&npub=npub1ddj56rxdnhrt9erazzup4hd45t02rn3uzxf9y2k6wprvahtxrcyq53xgej",
+    "relay": "wss://relay.nostlink.duckdns.org"
+   }
+  },
+  "spirit-of-the-swamp-airboat-rides": {
+   "slug": "spirit-of-the-swamp-airboat-rides",
+   "name": "Spirit of the Swamp Airboat Rides",
+   "npub": "npub14nmdz3kq6czs4pgv9uuuwsgddm6dk0040njeayfl7ard02ufnv2qxz345m",
+   "pubkey_hex": "acf6d146c0d6050a850c2f39c7410d6ef4db3df57ce59e913ff746d7ab899b14",
+   "doors": {
+    "caller": "https://caller.nostlink.duckdns.org/?npub=npub14nmdz3kq6czs4pgv9uuuwsgddm6dk0040njeayfl7ard02ufnv2qxz345m&company=spirit-of-the-swamp-airboat-rides&name=Spirit%20of%20the%20Swamp%20Airboat%20Rides&auto=1",
+    "mesh": "https://mesh.nostlink.duckdns.org/?company=spirit-of-the-swamp-airboat-rides&npub=npub14nmdz3kq6czs4pgv9uuuwsgddm6dk0040njeayfl7ard02ufnv2qxz345m",
+    "phone": "https://phone.nostlink.duckdns.org/?company=spirit-of-the-swamp-airboat-rides&npub=npub14nmdz3kq6czs4pgv9uuuwsgddm6dk0040njeayfl7ard02ufnv2qxz345m",
+    "relay": "wss://relay.nostlink.duckdns.org"
+   },
+   "palette": [
+    "#d00506",
+    "#628b61",
+    "#2e5c39",
+    "#e6f0dc",
+    "#00d084",
+    "#7bdcb5"
+   ]
+  },
+  "villas-at-fortune-place": {
+   "slug": "villas-at-fortune-place",
+   "name": "Villas at Fortune Place",
+   "npub": "npub1rdjw98wy4w3y3l2j899mrzxflw7wgzx3v3ya35u9l5kl88rajlpq0y0me0",
+   "pubkey_hex": "1b64e29dc4aba248fd52394bb188c9fbbce408d16449d8d385fd2df39c7d97c2",
+   "doors": {
+    "caller": "https://caller.nostlink.duckdns.org/?npub=npub1rdjw98wy4w3y3l2j899mrzxflw7wgzx3v3ya35u9l5kl88rajlpq0y0me0&company=villas-at-fortune-place&name=Villas%20at%20Fortune%20Place&auto=1",
+    "mesh": "https://mesh.nostlink.duckdns.org/?company=villas-at-fortune-place&npub=npub1rdjw98wy4w3y3l2j899mrzxflw7wgzx3v3ya35u9l5kl88rajlpq0y0me0",
+    "phone": "https://phone.nostlink.duckdns.org/?company=villas-at-fortune-place&npub=npub1rdjw98wy4w3y3l2j899mrzxflw7wgzx3v3ya35u9l5kl88rajlpq0y0me0",
+    "relay": "wss://relay.nostlink.duckdns.org"
+   }
+  }
+ }
+}

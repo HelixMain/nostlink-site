@@ -1,0 +1,107 @@
+{
+ "identity": {
+  "name": "Lake Nona Wave Hotel",
+  "category": "Hotel and event venue",
+  "website": "https://www.lakenonawavehotel.com/",
+  "phone": "(407) 675-2000",
+  "email": "mailto:hello@lakenonawavehotel.com",
+  "address": "6100 Wave Hotel Dr , Orlando, FL, 32827, USA",
+  "description": "Discover daring cuisine at Lake Nona restaurants! Experience HAVEN Kitchen's radiant dishes & BAC\u00c1N's enticing tasting menu. Dine with us today!"
+ },
+ "offerings": [
+  {
+   "name": "hotel stays, dining, gatherings/events, wellness; a cited New Year's Eve event was marked 21+ (event-specific)",
+   "price": null
+  },
+  {
+   "name": "A New Year's Eve Speakeasy at the Nectar Room",
+   "price": null
+  },
+  {
+   "name": "Veteran's Rate",
+   "price": null
+  },
+  {
+   "name": "Bed & Breakfast",
+   "price": null
+  },
+  {
+   "name": "FL & GA Residents",
+   "price": null
+  },
+  {
+   "name": "Lake Nona Wave Hotel",
+   "price": null
+  },
+  {
+   "name": "Stay Longer, Save More",
+   "price": null
+  },
+  {
+   "name": "Step Inside The Midnight Society",
+   "price": null
+  },
+  {
+   "name": "Up to 10% Off Best Available Rate",
+   "price": null
+  },
+  {
+   "name": "Up to 10% Off With ID",
+   "price": null
+  },
+  {
+   "name": "Wake Up to More",
+   "price": null
+  },
+  {
+   "name": "WaveLength",
+   "price": null
+  }
+ ],
+ "doors": {
+  "main": "https://nostlink.duckdns.org/demo/lake-nona-wave-hotel/",
+  "book": "https://nostlink.duckdns.org/demo/lake-nona-wave-hotel/book.html",
+  "caller": "https://caller.nostlink.duckdns.org/?npub=npub1yahrfsyv4dnah6w0c76hfthrjdaanqq8syu8d3kxwheq39h0mtmqrpsmfl&company=lake-nona-wave-hotel&name=Lake%20Nona%20Wave%20Hotel&auto=1",
+  "phone_page": "https://phone.nostlink.duckdns.org/?company=lake-nona-wave-hotel&npub=npub1yahrfsyv4dnah6w0c76hfthrjdaanqq8syu8d3kxwheq39h0mtmqrpsmfl",
+  "mesh_page": "https://mesh.nostlink.duckdns.org/?company=lake-nona-wave-hotel&npub=npub1yahrfsyv4dnah6w0c76hfthrjdaanqq8syu8d3kxwheq39h0mtmqrpsmfl",
+  "directory": "https://directory.nostlink.duckdns.org/",
+  "mesh": {
+   "url": "https://mesh.nostlink.duckdns.org/?company=lake-nona-wave-hotel&npub=npub1yahrfsyv4dnah6w0c76hfthrjdaanqq8syu8d3kxwheq39h0mtmqrpsmfl",
+   "relay": "wss://relay.nostlink.duckdns.org",
+   "npub": "npub1yahrfsyv4dnah6w0c76hfthrjdaanqq8syu8d3kxwheq39h0mtmqrpsmfl",
+   "pubkey_hex": "276e34c08cab67dbe9cfc7b574aee3937bd98007813876c6c675f20896efdaf6"
+  },
+  "identity": {
+   "npub": "npub1yahrfsyv4dnah6w0c76hfthrjdaanqq8syu8d3kxwheq39h0mtmqrpsmfl",
+   "pubkey_hex": "276e34c08cab67dbe9cfc7b574aee3937bd98007813876c6c675f20896efdaf6",
+   "relay": "wss://relay.nostlink.duckdns.org"
+  }
+ },
+ "claims": 379,
+ "status": "draft-unclaimed-demo",
+ "price": null,
+ "agent": {
+  "voice": null,
+  "greeting": "Hi, thanks for calling Lake Nona Wave Hotel. How can I help?",
+  "escalation": {
+   "phone": "(407) 675-2000",
+   "email": "hello@lakenonawavehotel.com"
+  },
+  "booking": {
+   "confirmed": false,
+   "url": null,
+   "backend": null
+  },
+  "palette": [
+   "#1a3262",
+   "#024f4b",
+   "#edad1f",
+   "#fffdf8"
+  ]
+ },
+ "version": 1,
+ "prev_hash": "b70e48476f9a602aa07be608e21e2b3755cac2503083b68eb1f45318600c0a41",
+ "hash": "373f9e6114f36d9715256966c1f06ec2200a69f31efa9cf5eabd6f60568b3fef",
+ "acting_hash": "6f928276ba7cd291cffc8154e60ca242e8b13ae2fc48caa7e30192ae33954797",
+ "manifest_hash": "373f9e6114f36d9715256966c1f06ec2200a69f31efa9cf5eabd6f60568b3fef"
+}

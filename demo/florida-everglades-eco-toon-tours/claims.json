@@ -1,0 +1,3433 @@
+{
+  "url": "https://floridaevergladeseco-toontours.com/",
+  "record_hash": "sha256:ec008436b320d70331715c421ea0d7b5966952fec8977f2adc2e96aaa1c3ecb6",
+  "content_hash": "sha256:d4393cb01579fd149fcfbfdac8d1b9fd8fbf69fa1d7bc491ac5e0bc46125829c",
+  "claims": [
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en-US",
+        "viewport": true,
+        "images": 1,
+        "images_with_alt_attr": 1,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 10,
+        "landmarks": 5
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/contact-us/",
+      "fetched_at": "2026-12-30T02:29:25.492596+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/contact-us/"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en-US",
+        "viewport": true,
+        "images": 1,
+        "images_with_alt_attr": 1,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 7,
+        "landmarks": 5
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/about-us/",
+      "fetched_at": "2026-12-30T02:29:27.041084+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/gallery/"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en-US",
+        "viewport": true,
+        "images": 1,
+        "images_with_alt_attr": 1,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 8,
+        "landmarks": 7
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en-US",
+        "viewport": true,
+        "images": 2,
+        "images_with_alt_attr": 2,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 15,
+        "landmarks": 5
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en-US",
+        "viewport": true,
+        "images": 2,
+        "images_with_alt_attr": 2,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 12,
+        "landmarks": 6
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "1 Hour Pontoon Boat Ride Through the Everglades"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "2 Hour Eco Tour"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/",
+      "fetched_at": "2026-12-30T02:29:37.527105+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "90 Minute Everglades Sightseeing Cruise Tour"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+      "fetched_at": "2026-12-30T02:29:36.016125+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "About Us"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/about-us/",
+      "fetched_at": "2026-12-30T02:29:27.041084+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/about-us/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Contact Us"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/contact-us/",
+      "fetched_at": "2026-12-30T02:29:25.492596+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/contact-us/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Cookie Policy"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Florida Everglades Eco-Toon Tours: Kissimmee Boat Tours"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Frequently Asked Questions"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/faqs/",
+      "fetched_at": "2026-12-30T02:29:28.430259+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/faqs/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Gallery"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/gallery/",
+      "fetched_at": "2026-12-30T02:29:32.269113+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/gallery/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Privacy Policy"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Privacy Statement"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "A Front-Row Seat to the Everglades' Natural Beauty"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+      "fetched_at": "2026-12-30T02:29:36.016125+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "1. Introduction"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "1. Purpose and categories of data"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "2. Cookies"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "3. Placed cookies"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "4. Browser and Device based Consent"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "5. Enabling/disabling and deleting cookies"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "6. Your rights with respect to personal data"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "7. Contact details"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Boat Tours Near Orlando for the Whole Family"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Contact Us"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/contact-us/",
+      "fetched_at": "2026-12-30T02:29:25.492596+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/contact-us/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Discover Wildlife & Relaxation in Kissimmee"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/",
+      "fetched_at": "2026-12-30T02:29:37.527105+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Explore the Everglades Up Close"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+      "fetched_at": "2026-12-30T02:29:36.016125+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Glide Through the Everglades in Comfort"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Google Map"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/contact-us/",
+      "fetched_at": "2026-12-30T02:29:25.492596+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/contact-us/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Quick Details"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "The Quickest Way to Experience the Everglades"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "1.1 To sell or share data with a third party"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "1.2 Contact - Through phone, mail, email and/or webforms"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "2.1 Technical or functional cookies"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "2.2 Statistics cookies"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "2.3 Marketing/Tracking cookies"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "4.1 Manage your opt-out preferences"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "A Glimpse of the Everglades"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/gallery/",
+      "fetched_at": "2026-12-30T02:29:32.269113+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/gallery/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "About Us"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/about-us/",
+      "fetched_at": "2026-12-30T02:29:27.041084+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/about-us/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Adults"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "AutomateWoo"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Children"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Contact Information"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Google Analytics"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Google Maps"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Google reCAPTCHA"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Infants API"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Miscellaneous"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Mixpanel"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Most common questions"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/faqs/",
+      "fetched_at": "2026-12-30T02:29:28.430259+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/faqs/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Our Story"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Quick Links"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Retention period"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "The following categories of data are collected"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "What Our Customers Say"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "WooCommerce"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "WordPress"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Your Everglades Adventure Starts Here"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "mailpoet"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.llms_txt",
+      "value": {
+        "url": "https://floridaevergladeseco-toontours.com/llms.txt",
+        "chars": 2576,
+        "headings": [
+          "# Florida Everglades Eco-Toon Tours",
+          "## Booking Portal",
+          "## Activities & Experiences",
+          "## Plan Your Visit",
+          "## Policies & FAQs",
+          "## Company",
+          "## Contact"
+        ],
+        "links": 0
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/llms.txt",
+      "fetched_at": "2026-12-30T02:29:37.539843+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "# Florida Everglades Eco-Toon Tours",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/llms.txt"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Skip to primary navigation Skip to content Skip to footer Home Tours Open Tours Menu 1 Hour Pontoon Boat Everglades Tour 90 Minute Everglades Cruise Tour 2 Hour Eco Tour About Us FAQs Gallery Contact Us More Open More Menu Book Online Menu Book Now 1 Hour Pontoon Boat Ride Through the Everglades Most Popular From $ 30 - $ 35 All ages 1 hour 1 Hour Pontoon Boat Ride Through the Everglades Florida Everglades Eco- Toon Tours invites you to experience a fun day of fishing or cruising in Kissimmee Florida, just 30 minutes from Walt Disney World and Universal Studios. Book Now Learn More 90 Minute E",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Skip to primary navigation Skip to content Skip to footer Home Tours Open Tours Menu 1 Hour Pontoon Boat Everglades Tour 90 Minute Everglades Cruise Tour 2 Hour Eco Tour About Us FAQs Gallery Contact Us More Open More Menu Book Online Menu (407) 717-1024 fleettours@gmail.com 69 Lakeview Drive, Kissimmee, FL 34741, US We look forward to hearing from you. Name (Required) First Last Email (Required) Phone Subject Message (Required) Phone This field is for validation purposes and should be left unchanged. Submit \u0394 (407) 717-1024 fleettours@gmail.com 69 Lakeview Drive, Kissimmee, FL 34741, US Home ",
+      "source_url": "https://floridaevergladeseco-toontours.com/contact-us/",
+      "fetched_at": "2026-12-30T02:29:25.492596+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/contact-us/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Skip to primary navigation Skip to content Skip to footer Home Tours Open Tours Menu 1 Hour Pontoon Boat Everglades Tour 90 Minute Everglades Cruise Tour 2 Hour Eco Tour About Us FAQs Gallery Contact Us More Open More Menu Book Online Menu Florida Everglades Eco-Toon tours, LLC is proudly owned and operated by a\u00a0 local husband and wife team who lives, works and breathes the beauty of Lake Toho.\u00a0 Yvette and Chris built this company with one mission in mind: to share the incredible wildlife, history, and hidden charm of the Kissimmee Everglades with visitors from around the world. Their passion ",
+      "source_url": "https://floridaevergladeseco-toontours.com/about-us/",
+      "fetched_at": "2026-12-30T02:29:27.041084+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/about-us/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Skip to primary navigation Skip to content Skip to footer Home Tours Open Tours Menu 1 Hour Pontoon Boat Everglades Tour 90 Minute Everglades Cruise Tour 2 Hour Eco Tour About Us FAQs Gallery Contact Us More Open More Menu Book Online Menu Does the boat go fast? No, we are an eco tour and stop frequently to show off the wildlife. Do we get wet? No, we have a covered top so you are shaded from the rain and sun. Is there an age limit? No, we welcome all ages. Is the boat wheelchair/ stroller friendly? Yes, our guests can stay in their wheelchair or stroller. Can we bring food or drinks? You can!",
+      "source_url": "https://floridaevergladeseco-toontours.com/faqs/",
+      "fetched_at": "2026-12-30T02:29:28.430259+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/faqs/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Skip to primary navigation Skip to content Skip to footer Home Tours Open Tours Menu 1 Hour Pontoon Boat Everglades Tour 90 Minute Everglades Cruise Tour 2 Hour Eco Tour About Us FAQs Gallery Contact Us More Open More Menu Book Online Menu Cookie Policy Privacy Statement This page was last changed on September 23, 2026, last checked on September 23, 2026 and applies to citizens and legal permanent residents of the United States. Our website, https://floridaevergladeseco-toontours.com (hereinafter: \"the website\") uses cookies and other related technologies (for convenience all technologies are ",
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Skip to primary navigation Skip to content Skip to footer Home Tours Open Tours Menu 1 Hour Pontoon Boat Everglades Tour 90 Minute Everglades Cruise Tour 2 Hour Eco Tour About Us FAQs Gallery Contact Us More Open More Menu Book Online Menu (407) 717-1024 fleettours@gmail.com 69 Lakeview Drive, Kissimmee, FL 34741, US Home About Us FAQs Gallery Contact Us Privacy & Cookie Statement Manage Consent To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or ",
+      "source_url": "https://floridaevergladeseco-toontours.com/gallery/",
+      "fetched_at": "2026-12-30T02:29:32.269113+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/gallery/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Skip to primary navigation Skip to content Skip to footer Home Tours Open Tours Menu 1 Hour Pontoon Boat Everglades Tour 90 Minute Everglades Cruise Tour 2 Hour Eco Tour About Us FAQs Gallery Contact Us More Open More Menu All Activities Menu Most Popular Book Now 11 years of age and up $ 35 2 - 10 Years $ 30 0-2 Years Old Ages: All ages Duration: 1 hour Meeting point: 69 Lakeview Drive, Kissimmee, FL 34741 Group size: Up to 18 passengers 11 years of age and up $ 35 2 - 10 Years $ 30 0-2 Years Old Florida Everglades Eco- Toon Tours invites you to experience a fun day of fishing or cruising in ",
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Skip to primary navigation Skip to content Skip to footer Home Tours Open Tours Menu 1 Hour Pontoon Boat Everglades Tour 90 Minute Everglades Cruise Tour 2 Hour Eco Tour About Us FAQs Gallery Contact Us More Open More Menu All Activities Menu Book Now 11 years of age and up $ 50 2 - 10 Years $ 45 Ages: All ages Duration: 1.5 hours Meeting point: 69 Lakeview Drive, Kissimmee, FL 34741 Group size: Up to 18 passengers 11 years of age and up $ 50 2 - 10 Years $ 45 Florida Everglades Eco- Toon Tours invites you to experience a fun day of fishing or cruising in Kissimmee Florida, just 30 minutes fro",
+      "source_url": "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+      "fetched_at": "2026-12-30T02:29:36.016125+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Skip to primary navigation Skip to content Skip to footer Home Tours Open Tours Menu 1 Hour Pontoon Boat Everglades Tour 90 Minute Everglades Cruise Tour 2 Hour Eco Tour About Us FAQs Gallery Contact Us More Open More Menu All Activities Menu Great for families! Book Now 11 years of age and up $ 65 2 - 10 Years $ 60 Ages: All ages Duration: 2 hours Meeting point: 69 Lakeview Drive, Kissimmee, FL 34741 Group size: Up to 18 passengers 11 years of age and up $ 65 2 - 10 Years $ 60 Florida Everglades Eco- Toon Tours invites you to experience a fun day of fishing or cruising in Kissimmee Florida, j",
+      "source_url": "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/",
+      "fetched_at": "2026-12-30T02:29:37.527105+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "documents.text_sample",
+      "value": {
+        "url": "https://floridaevergladeseco-toontours.com/llms.txt",
+        "kind": "llms.txt",
+        "text": "# Florida Everglades Eco-Toon Tours\n\n> Florida Everglades Eco-Toon Tours offers family-friendly eco cruises and pontoon boat tours through the Florida Everglades near Kissimmee, Florida, showcasing local wildlife, history, and natural scenery.\n\n## Booking Portal\n\n- [Booking Portal] (https://fareharbor.com/embeds/book/floridaevergladeseco-toontours/) : A FareHarbor-powered booking portal for Florida Everglades Eco-Toon Tours.\n\n## Activities & Experiences\n\n- [1 Hour Pontoon Boat Everglades Tour] (https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/) : A 1-hour Eco-Toon pontoon boat tour through the Florida Everglades, suitable for all ages. Guests can enjoy close-up views of local wildlife and book online.\n- [2 Hour Eco Tour] (https://floridaevergladeseco-toontours"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/llms.txt",
+      "fetched_at": "2026-12-30T02:29:37.539843+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "llms.txt text sample",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/llms.txt"
+      ]
+    },
+    {
+      "field": "doors.booking",
+      "value": "https://fareharbor.com/embeds/book/floridaevergladeseco-toontours/",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "external link containing 'book'",
+      "confidence": 0.45,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/"
+      ]
+    },
+    {
+      "field": "doors.booking",
+      "value": "https://fareharbor.com/embeds/book/floridaevergladeseco-toontours/items/669718/calendar/",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "external link containing 'book'",
+      "confidence": 0.45,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "doors.booking",
+      "value": "https://fareharbor.com/embeds/book/floridaevergladeseco-toontours/items/669721/calendar/",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "external link containing 'book'",
+      "confidence": 0.45,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "doors.booking",
+      "value": "https://fareharbor.com/embeds/book/floridaevergladeseco-toontours/items/669740/calendar/",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "external link containing 'book'",
+      "confidence": 0.45,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "doors.booking",
+      "value": "https://fareharbor.com/embeds/book/floridaevergladeseco-toontours/items/calendar/",
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "external link containing 'book'",
+      "confidence": 0.45,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "doors.booking",
+      "value": "mailto:",
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "external link containing 'book'",
+      "confidence": 0.45,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "doors.menu",
+      "value": "https://floridaevergladeseco-toontours.com/#js-menu",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link containing 'menu'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "doors.menu",
+      "value": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/#js-menu",
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link containing 'menu'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/"
+      ]
+    },
+    {
+      "field": "doors.menu",
+      "value": "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/#js-menu",
+      "source_url": "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/",
+      "fetched_at": "2026-12-30T02:29:37.527105+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link containing 'menu'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "doors.menu",
+      "value": "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/#js-menu",
+      "source_url": "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+      "fetched_at": "2026-12-30T02:29:36.016125+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link containing 'menu'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/"
+      ]
+    },
+    {
+      "field": "doors.menu",
+      "value": "https://floridaevergladeseco-toontours.com/about-us/#js-menu",
+      "source_url": "https://floridaevergladeseco-toontours.com/about-us/",
+      "fetched_at": "2026-12-30T02:29:27.041084+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link containing 'menu'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/about-us/"
+      ]
+    },
+    {
+      "field": "doors.menu",
+      "value": "https://floridaevergladeseco-toontours.com/contact-us/#js-menu",
+      "source_url": "https://floridaevergladeseco-toontours.com/contact-us/",
+      "fetched_at": "2026-12-30T02:29:25.492596+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link containing 'menu'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/contact-us/"
+      ]
+    },
+    {
+      "field": "doors.menu",
+      "value": "https://floridaevergladeseco-toontours.com/faqs/#js-menu",
+      "source_url": "https://floridaevergladeseco-toontours.com/faqs/",
+      "fetched_at": "2026-12-30T02:29:28.430259+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link containing 'menu'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/faqs/"
+      ]
+    },
+    {
+      "field": "doors.menu",
+      "value": "https://floridaevergladeseco-toontours.com/gallery/#js-menu",
+      "source_url": "https://floridaevergladeseco-toontours.com/gallery/",
+      "fetched_at": "2026-12-30T02:29:32.269113+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link containing 'menu'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/gallery/"
+      ]
+    },
+    {
+      "field": "doors.menu",
+      "value": "https://floridaevergladeseco-toontours.com/privacy-policy/#js-menu",
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link containing 'menu'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://twitter.com/share",
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link to x",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.facebook.com/Fleettours2023/",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link to facebook",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "doors.social_profile",
+      "value": {
+        "platform": "facebook",
+        "handle": "Fleettours2023",
+        "url": "https://www.facebook.com/Fleettours2023/"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "profile link metadata only (facebook not scraped)",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "doors.website",
+      "value": "https://floridaevergladeseco-toontours.com/",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "canonical/seed origin",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "identity.address",
+      "value": {
+        "streetAddress": "69 Lakeview Drive",
+        "addressLocality": "Kissimmee",
+        "addressRegion": "Florida",
+        "postalCode": "34741",
+        "addressCountry": "US"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD address",
+      "confidence": 0.92,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Cruise the Everglades for 90 relaxing minutes on a covered pontoon boat. Spot alligators, turtles and birds along the way. Book your seat today.",
+      "source_url": "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+      "fetched_at": "2026-12-30T02:29:36.016125+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Explore the history and heart of Florida Everglades Eco-Toon Tours. Meet our experienced captains and see why families love our eco-friendly experiences.",
+      "source_url": "https://floridaevergladeseco-toontours.com/about-us/",
+      "fetched_at": "2026-12-30T02:29:27.041084+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/about-us/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Family friendly boat tours in Kissimmee, minutes from Orlando. Cruise the Everglades to spot alligators, eagles and turtles. Book your seat today.",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Get all your questions answered about our Eco-Toon tours in Kissimmee. Learn what\u2019s included, what to bring, and how to prepare for your Everglades cruise.",
+      "source_url": "https://floridaevergladeseco-toontours.com/faqs/",
+      "fetched_at": "2026-12-30T02:29:28.430259+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/faqs/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Hop aboard our most popular pontoon boat ride near Orlando. Spend an hour spotting wildlife on a covered, Coast Guard certified tour. Reserve today.",
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Join our 2 hour Florida Everglades Eco-Toon tour. Spot alligators, eagles, and more on this fun, family-friendly, and accessible eco adventure. Reserve today.",
+      "source_url": "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/",
+      "fetched_at": "2026-12-30T02:29:37.527105+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Reach out to Florida Everglades Eco-Toon Tours. We\u2019re here to help with bookings, questions, and group inquiries for unforgettable Everglades experiences.",
+      "source_url": "https://floridaevergladeseco-toontours.com/contact-us/",
+      "fetched_at": "2026-12-30T02:29:25.492596+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/contact-us/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "View our Florida Everglades Eco-Toon Tours gallery. See photos of wildlife, happy guests, and scenic boat rides through the beautiful Kissimmee waterways.",
+      "source_url": "https://floridaevergladeseco-toontours.com/gallery/",
+      "fetched_at": "2026-12-30T02:29:32.269113+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/gallery/"
+      ]
+    },
+    {
+      "field": "identity.email",
+      "value": "fleettours@gmail.com",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD contactPoint",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "identity.language",
+      "value": "en-US",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "identity.name",
+      "value": "Florida Everglades Eco-Toon Tours",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:site_name",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "identity.og_description",
+      "value": "Experience a relaxing, family-friendly Eco-Toon tour through the Florida Everglades. Enjoy wildlife sightings, smooth cruising, and guided adventures just minutes from Orlando\u2019s top attractions.",
+      "source_url": "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/",
+      "fetched_at": "2026-12-30T02:29:37.527105+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:description",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "identity.og_description",
+      "value": "Experience a relaxing, wildlife-filled Eco-Toon tour in Kissimmee. Spot alligators, turtles, and birds while cruising on a spacious, fully covered pontoon led by U.S. Coast Guard Certified captains.",
+      "source_url": "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+      "fetched_at": "2026-12-30T02:29:36.016125+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:description",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/"
+      ]
+    },
+    {
+      "field": "identity.og_description",
+      "value": "Explore the history and heart of Florida Everglades Eco-Toon Tours. Meet our experienced captains and see why families love our eco-friendly experiences.",
+      "source_url": "https://floridaevergladeseco-toontours.com/about-us/",
+      "fetched_at": "2026-12-30T02:29:27.041084+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:description",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/about-us/"
+      ]
+    },
+    {
+      "field": "identity.og_description",
+      "value": "Family friendly boat tours in Kissimmee, minutes from Orlando. Cruise the Everglades to spot alligators, eagles and turtles. Book your seat today.",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:description",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "identity.og_description",
+      "value": "Florida Everglades Eco- Toon Tours invites you to experience a fun day of fishing or cruising in Kissimmee Florida, just 30 minutes from Walt Disney World and Universal Studios.",
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:description",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/"
+      ]
+    },
+    {
+      "field": "identity.og_description",
+      "value": "Get all your questions answered about our Eco-Toon tours in Kissimmee. Learn what\u2019s included, what to bring, and how to prepare for your Everglades cruise.",
+      "source_url": "https://floridaevergladeseco-toontours.com/faqs/",
+      "fetched_at": "2026-12-30T02:29:28.430259+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:description",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/faqs/"
+      ]
+    },
+    {
+      "field": "identity.og_description",
+      "value": "Reach out to Florida Everglades Eco-Toon Tours. We\u2019re here to help with bookings, questions, and group inquiries for unforgettable Everglades experiences.",
+      "source_url": "https://floridaevergladeseco-toontours.com/contact-us/",
+      "fetched_at": "2026-12-30T02:29:25.492596+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:description",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/contact-us/"
+      ]
+    },
+    {
+      "field": "identity.og_description",
+      "value": "View our Florida Everglades Eco-Toon Tours gallery. See photos of wildlife, happy guests, and scenic boat rides through the beautiful Kissimmee waterways.",
+      "source_url": "https://floridaevergladeseco-toontours.com/gallery/",
+      "fetched_at": "2026-12-30T02:29:32.269113+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:description",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/gallery/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "1-Hour Everglades Pontoon Boat Tour from Kissimmee, FL",
+      "source_url": "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+      "fetched_at": "2026-12-30T02:29:34.433562+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "2 Hour Eco Tour in Kissimmee | Florida Everglades Eco-Toon Tours",
+      "source_url": "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/",
+      "fetched_at": "2026-12-30T02:29:37.527105+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "90 Minute Sightseeing Boat Tour in the Florida Everglades",
+      "source_url": "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+      "fetched_at": "2026-12-30T02:29:36.016125+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "About Us | Florida Everglades Eco-Toon Tours",
+      "source_url": "https://floridaevergladeseco-toontours.com/about-us/",
+      "fetched_at": "2026-12-30T02:29:27.041084+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/about-us/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Contact Us | Florida Everglades Eco-Toon Tours",
+      "source_url": "https://floridaevergladeseco-toontours.com/contact-us/",
+      "fetched_at": "2026-12-30T02:29:25.492596+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/contact-us/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "FAQs | Florida Everglades Eco-Toon Tours",
+      "source_url": "https://floridaevergladeseco-toontours.com/faqs/",
+      "fetched_at": "2026-12-30T02:29:28.430259+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/faqs/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Florida Everglades Eco-Toon Tours | Scenic Kissimmee Boat Tours",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Gallery | Florida Everglades Eco-Toon Tours",
+      "source_url": "https://floridaevergladeseco-toontours.com/gallery/",
+      "fetched_at": "2026-12-30T02:29:32.269113+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/gallery/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Privacy Policy",
+      "source_url": "https://floridaevergladeseco-toontours.com/privacy-policy/",
+      "fetched_at": "2026-12-30T02:29:30.393137+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/privacy-policy/"
+      ]
+    },
+    {
+      "field": "identity.og_type",
+      "value": "website",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:type",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "identity.phone",
+      "value": "+4077171024",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD contactPoint",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "BreadcrumbList",
+      "source_url": "https://floridaevergladeseco-toontours.com/contact-us/",
+      "fetched_at": "2026-12-30T02:29:25.492596+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "ContactPoint",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "GeoCoordinates",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "ListItem",
+      "source_url": "https://floridaevergladeseco-toontours.com/contact-us/",
+      "fetched_at": "2026-12-30T02:29:25.492596+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "LocalBusiness",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "Organization",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "PostalAddress",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "WebPage",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "WebSite",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Powered by FareHarbor",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "offers.price_range",
+      "value": "$$",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD priceRange",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "personas.items",
+      "value": {
+        "persona": "families"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/",
+      "fetched_at": "2026-12-30T02:29:38.499088+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "ore Open More Menu All Activities Menu Great for families! Book Now 11 years of age and up $ 65 2 - 10",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "personas.items",
+      "value": {
+        "persona": "family-friendly"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/",
+      "fetched_at": "2026-12-30T02:29:38.499088+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "ot alligators, eagles, and more on this fun, family-friendly, and accessible eco adventure. Reserve today",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "services.items",
+      "value": {
+        "service": "tours"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:38.499088+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "Florida Everglades Eco-Toon Tours: Kissimmee Boat Tours",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "site.robots",
+      "value": {
+        "loaded": true,
+        "sitemaps_declared": 1,
+        "disallow_rules": 4,
+        "allow_rules": 1,
+        "crawl_delay": null
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/robots.txt",
+      "fetched_at": "2026-12-30T02:29:37.539843+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "robots.txt rule counts (content not copied)",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/robots.txt"
+      ]
+    },
+    {
+      "field": "site.sitemap",
+      "value": {
+        "docs": [
+          "https://floridaevergladeseco-toontours.com/sitemap.xml",
+          "https://floridaevergladeseco-toontours.com/page-sitemap.xml",
+          "https://floridaevergladeseco-toontours.com/activity-sitemap.xml"
+        ],
+        "urls_found": 9,
+        "lastmod_earliest": "2025-12-02",
+        "lastmod_latest": "2026-10-13"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/sitemap.xml",
+      "fetched_at": "2026-12-30T02:29:37.539843+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "sitemap documents + lastmod range",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/sitemap.xml"
+      ]
+    },
+    {
+      "field": "swot.items",
+      "value": {
+        "quadrant": "strength",
+        "statement": "Manage Consent To provide the best experiences, we use technologies like coo"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/gallery/",
+      "fetched_at": "2026-12-30T02:29:38.499088+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "Manage Consent To provide the best experiences, we use technologies like coo",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/gallery/"
+      ]
+    },
+    {
+      "field": "taxonomy.category",
+      "value": {
+        "category": "travel/tours",
+        "basis": "weighted-evidence",
+        "score": 40.8,
+        "runner_up": {
+          "category": "beauty/salon",
+          "score": 6.5
+        },
+        "margin": 0.841,
+        "top_scores": [
+          {
+            "category": "travel/tours",
+            "score": 40.8
+          },
+          {
+            "category": "beauty/salon",
+            "score": 6.5
+          },
+          {
+            "category": "food/restaurant",
+            "score": 0.5
+          }
+        ],
+        "needs_owner_confirm": false
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:38.499088+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "Florida Everglades Eco-Toon Tours",
+      "confidence": 0.815,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "visual.favicon",
+      "value": {
+        "url": "https://floridaevergladeseco-toontours.com/wp-content/uploads/sites/8183/2025/12/Untitled-design-2025-12-03T083646.141.png?w=32&h=32",
+        "rel": "icon",
+        "sizes": "32x32",
+        "type": null
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=icon sizes=32x32",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.favicon",
+      "value": {
+        "url": "https://floridaevergladeseco-toontours.com/wp-content/uploads/sites/8183/2025/12/Untitled-design-2025-12-03T083646.141.png?w=192&h=192",
+        "rel": "icon",
+        "sizes": "192x192",
+        "type": null
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=icon sizes=192x192",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.favicon",
+      "value": {
+        "url": "https://floridaevergladeseco-toontours.com/wp-content/uploads/sites/8183/2025/12/Untitled-design-2025-12-03T083646.141.png?w=180&h=180",
+        "rel": "apple-touch-icon",
+        "sizes": null,
+        "type": null
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=apple-touch-icon sizes=None",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.icon",
+      "value": "https://floridaevergladeseco-toontours.com/wp-content/uploads/sites/8183/2025/12/Untitled-design-2025-12-03T083646.141.png?w=32&h=32",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=icon",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://floridaevergladeseco-toontours.com/wp-content/uploads/sites/8183/2025/12/Untitled-design-2025-12-03T083646.141.png?h=120&zoom=2",
+        "alt": "Florida Everglades Eco-Toon Tours"
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.logo",
+      "value": "https://floridaevergladeseco-toontours.com/wp-content/uploads/sites/8183/2025/12/Untitled-design-2025-12-03T083646.141.png?w=1000&h=1000&zoom=2",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD logo",
+      "confidence": 0.92,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://floridaevergladeseco-toontours.com/wp-content/uploads/sites/8183/2025/12/DJI_0337-2.jpg?w=700&h=700&zoom=2",
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://floridaevergladeseco-toontours.com/wp-content/uploads/sites/8183/2025/12/IMG_7220.jpg?w=700&h=700&zoom=2",
+      "source_url": "https://floridaevergladeseco-toontours.com/contact-us/",
+      "fetched_at": "2026-12-30T02:29:25.492596+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/contact-us/"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://floridaevergladeseco-toontours.com/wp-content/uploads/sites/8183/2025/12/Screenshot-2023-11-16-080003.png?w=700&h=700&zoom=2",
+      "source_url": "https://floridaevergladeseco-toontours.com/about-us/",
+      "fetched_at": "2026-12-30T02:29:27.041084+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/about-us/"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://floridaevergladeseco-toontours.com/wp-content/uploads/sites/8183/2025/12/90-Minute-Everglades-Cruise-Tour-image-1.jpg?w=700&h=700&zoom=2",
+      "source_url": "https://floridaevergladeseco-toontours.com/faqs/",
+      "fetched_at": "2026-12-30T02:29:28.430259+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://floridaevergladeseco-toontours.com/wp-content/uploads/sites/8183/2025/12/1-hr-Pontoon-Boat-Everglades-Tour-image-1.jpg?w=700&h=700&zoom=2",
+      "source_url": "https://floridaevergladeseco-toontours.com/gallery/",
+      "fetched_at": "2026-12-30T02:29:32.269113+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://floridaevergladeseco-toontours.com/wp-content/uploads/sites/8183/2025/12/2-Hour-Eco-Tour-image-1.jpg?w=700&h=700&zoom=2",
+      "source_url": "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/",
+      "fetched_at": "2026-12-30T02:29:37.527105+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#000",
+        "occurrences": 1
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#000000",
+        "occurrences": 7
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#0a3238",
+        "occurrences": 2
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#7bdcb5",
+        "occurrences": 1
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/contact-us/",
+      "fetched_at": "2026-12-30T02:29:25.492596+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#abb8c3",
+        "occurrences": 1
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#be4b01",
+        "occurrences": 2
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#cf2e2e",
+        "occurrences": 1
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#f15f02",
+        "occurrences": 6
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#f78da7",
+        "occurrences": 1
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#fcb900",
+        "occurrences": 1
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#ff6900",
+        "occurrences": 1
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#fff",
+        "occurrences": 8
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#ffffff",
+        "occurrences": 3
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:23.880798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/",
+        "https://floridaevergladeseco-toontours.com/contact-us/",
+        "https://floridaevergladeseco-toontours.com/about-us/",
+        "https://floridaevergladeseco-toontours.com/faqs/",
+        "https://floridaevergladeseco-toontours.com/privacy-policy/",
+        "https://floridaevergladeseco-toontours.com/gallery/",
+        "https://floridaevergladeseco-toontours.com/1-hour-pontoon-boat-everglades-tour/",
+        "https://floridaevergladeseco-toontours.com/90-minute-everglades-cruise-tour/",
+        "https://floridaevergladeseco-toontours.com/2-hour-eco-tour/"
+      ]
+    },
+    {
+      "field": "voice.tone",
+      "value": {
+        "tones": [
+          "playful",
+          "urgent/action",
+          "warm/family"
+        ],
+        "markers": {
+          "warm/family": "Family friendly boat tours in Kissimmee, minutes from Orland",
+          "playful": "2.1 Technical or functional cookies",
+          "urgent/action": "tact Us More Open More Menu Book Online Menu Book Now 1 Hour Pontoon Boat Ride Through the Evergla"
+        }
+      },
+      "source_url": "https://floridaevergladeseco-toontours.com/",
+      "fetched_at": "2026-12-30T02:29:38.499088+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "Family friendly boat tours in Kissimmee, minutes from Orland",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://floridaevergladeseco-toontours.com/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "primary_picks": {
+    "identity.address": {
+      "primary_suggested": {
+        "streetAddress": "69 Lakeview Drive",
+        "addressLocality": "Kissimmee",
+        "addressRegion": "Florida",
+        "postalCode": "34741",
+        "addressCountry": "US"
+      },
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": {
+            "streetAddress": "69 Lakeview Drive",
+            "addressLocality": "Kissimmee",
+            "addressRegion": "Florida",
+            "postalCode": "34741",
+            "addressCountry": "US"
+          },
+          "score": 50.2,
+          "source_kind": "schema",
+          "source_rank": 40,
+          "confidence": 0.92,
+          "sources": 1,
+          "source_url": "https://floridaevergladeseco-toontours.com/",
+          "evidence": "JSON-LD address"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    },
+    "identity.email": {
+      "primary_suggested": "fleettours@gmail.com",
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": "fleettours@gmail.com",
+          "score": 58.0,
+          "source_kind": "schema",
+          "source_rank": 40,
+          "confidence": 0.9,
+          "sources": 9,
+          "source_url": "https://floridaevergladeseco-toontours.com/",
+          "evidence": "JSON-LD contactPoint"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    },
+    "identity.phone": {
+      "primary_suggested": "+4077171024",
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": "+4077171024",
+          "score": 58.0,
+          "source_kind": "schema",
+          "source_rank": 40,
+          "confidence": 0.9,
+          "sources": 9,
+          "source_url": "https://floridaevergladeseco-toontours.com/",
+          "evidence": "JSON-LD contactPoint"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    }
+  },
+  "nulls": [
+    "identity.hours",
+    "offers.items",
+    "policies.allergen",
+    "doors.ordering"
+  ],
+  "owner_questions": [
+    "identity.hours not found in public sources \u2014 owner to supply or confirm null.",
+    "offers.items not found in public sources \u2014 owner to supply or confirm null.",
+    "policies.allergen not found in public sources \u2014 owner to supply or confirm null.",
+    "doors.ordering not found in public sources \u2014 owner to supply or confirm null."
+  ],
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 9,
+    "sitemap_urls_found": 9,
+    "internal_links_discovered": 9,
+    "raw_claims": 444,
+    "merged_claims": 166,
+    "deduped": 285,
+    "coverage_pct": 70.6,
+    "conflicts": 0,
+    "critical_nulls": 4,
+    "warnings": [
+      "4 critical fields null after full gather"
+    ]
+  },
+  "quality": {
+    "score": 82.6,
+    "grade": "B",
+    "weights": {
+      "completeness": 0.35,
+      "evidence": 0.3,
+      "conflict": 0.15,
+      "freshness": 0.2
+    },
+    "completeness": 64.6,
+    "evidence": 83.2,
+    "conflict": 100.0,
+    "freshness": 100.0,
+    "detail": {
+      "core_coverage_pct": 70.6,
+      "critical_filled": "5/9",
+      "critical_nulls": [
+        "identity.hours",
+        "offers.items",
+        "policies.allergen",
+        "doors.ordering"
+      ],
+      "claims": 166,
+      "claims_with_evidence_pct": 100.0,
+      "multi_source_pct": 26.5,
+      "avg_source_rank": 25.1,
+      "avg_confidence": 0.698,
+      "taxonomy": {
+        "category": "travel/tours",
+        "basis": "weighted-evidence",
+        "score": 40.8,
+        "runner_up": {
+          "category": "beauty/salon",
+          "score": 6.5
+        },
+        "margin": 0.841,
+        "top_scores": [
+          {
+            "category": "travel/tours",
+            "score": 40.8
+          },
+          {
+            "category": "beauty/salon",
+            "score": 6.5
+          },
+          {
+            "category": "food/restaurant",
+            "score": 0.5
+          }
+        ],
+        "needs_owner_confirm": false
+      },
+      "taxonomy_confidence": 0.815,
+      "taxonomy_margin": 0.841,
+      "conflicts": 0,
+      "stale_claims": 0,
+      "enrichment_fields": 11,
+      "enrichment_tracked": 24
+    },
+    "note": "draft score = what the scrape proved; owner confirm is the truth gate, quality is the triage signal"
+  }
+}

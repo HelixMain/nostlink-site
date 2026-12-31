@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Master Vacation Homes — Walkthrough · NostLink</title>
+<style>
+:root{--ink:#232323;--paper:#f5f5f5;--paper2:#e8e8e8;--coral:#595959;--amber:#a6a6a6;--desk:#161616;--desk2:#232323;--cream:#f5f5f5;--muted:#737373;} /* tenant CARD palette; null = neutral grayscale */
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--ink);color:var(--paper)}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;gap:12px;flex-wrap:wrap}
+header b{font-size:18px}nav a{color:var(--paper);margin-left:14px;text-decoration:none;opacity:.9}
+#stage{position:relative;height:62dvh;min-height:340px;background:var(--desk)}
+#stage img.hero{width:100%;height:100%;object-fit:cover;display:block}
+gmp-map-3d{width:100%;height:100%;display:block}
+.badge{position:absolute;left:14px;bottom:14px;background:color-mix(in srgb,var(--ink) 88%,transparent);padding:8px 12px;border-radius:999px;font-size:13px}
+main{max-width:920px;margin:auto;padding:20px 18px 48px}
+.chapters{display:grid;gap:12px}.chapter{background:color-mix(in srgb,var(--paper) 7%,transparent);border:1px solid color-mix(in srgb,var(--paper) 16%,transparent);border-radius:16px;padding:16px;text-align:left;color:inherit;width:100%;cursor:pointer}
+.chapter[aria-current=true]{border-color:var(--amber)}
+a.btn{display:inline-block;background:var(--coral);color:#fff;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:700;margin:6px 8px 6px 0}
+a.ghost{background:transparent;border:1px solid var(--paper);color:var(--paper)}
+.muted{opacity:.75}.stars{color:var(--amber);letter-spacing:2px}
+@media(max-width:640px){#stage{height:52dvh}}
+</style></head><body>
+<header><b>Master Vacation Homes</b><nav>
+<a href="./">Overview</a><a href="book.html">DNA Book</a><a href="https://caller.nostlink.duckdns.org/?npub=npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22&company=master-vacation-homes&name=Master%20Vacation%20Homes&auto=1">Ask a question</a>
+<a href="https://phone.nostlink.duckdns.org/?company=master-vacation-homes&npub=npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22">Call</a><a href="https://mesh.nostlink.duckdns.org/?company=master-vacation-homes&npub=npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22">Message</a><a href="https://directory.nostlink.duckdns.org/">Directory</a>
+</nav></header>
+<section id="stage" aria-label="3D walkthrough">
+<img class="hero" src="img/01.jpg" alt="Master Vacation Homes">
+<div class="badge" id="modeBadge">Photo tour — 3D activates at claim</div></section>
+<main>
+<p class="muted">Vacation-rental and property-management company · 2801 N Poinciana Blvd, Kissimmee, FL 34746 (site also mentions Florida, Tennessee, and Georgia locations)</p>
+<p>6-bedroom, 6-bath vacation home at Storey Lake in Kissimmee, FL. Sleeps 18. Managed by Master Vacation Homes.</p>
+<div>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Master%20Vacation%20Homes%202801%20N%20Poinciana%20Blvd%2C%20Kissimmee%2C%20FL%2034746%20%28site%20also%20mentions%20Florida%2C%20Tennessee%2C%20and%20Georgia%20locations%29" target="_blank" rel="noopener">Directions</a>
+<a class="btn ghost" href="https://caller.nostlink.duckdns.org/?npub=npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22&company=master-vacation-homes&name=Master%20Vacation%20Homes&auto=1">Talk to the agent</a>
+<a class="btn ghost" href="tel:+14057048865">Call +14057048865</a>
+</div>
+<h2>Walkthrough chapters</h2>
+<div class="chapters" id="chapters"></div>
+<h2>Reviews</h2>
+<div id="reviews"><p class="muted">Google reviews connect when the owner claims this listing and confirms its Place ID. Nothing is shown until then.</p></div>
+<p class="muted">Demo / unclaimed — not owner-confirmed. Map data © Google when loaded. Palette pending — neutral presentation.</p>
+</main>
+<script>
+const TOUR={"slug": "master-vacation-homes", "name": "Master Vacation Homes", "place_id": null, "coords": null, "reviews": null, "chapters": [{"title": "Arrival", "text": "2801 N Poinciana Blvd, Kissimmee, FL 34746 (site also mentions Florida, Tennessee, and Georgia locations)", "heading": 315, "range": 450}, {"title": "The place", "text": "6-bedroom, 6-bath vacation home at Storey Lake in Kissimmee, FL. Sleeps 18. Managed by Master Vacation Homes.", "heading": 45, "range": 380}, {"title": "Experience", "text": "inspected vacation homes, private-pool/themed-home options, 24/7 concierge, English/Portuguese/Spanish support, property-management path", "heading": 90, "range": 340}, {"title": "Talk to us", "text": "Ask the agent a question, call, or message \u2014 doors above.", "heading": 180, "range": 500}], "mapsKey": null};
+const chaptersEl=document.getElementById('chapters');
+TOUR.chapters.forEach((c,i)=>{
+  const b=document.createElement('button');b.className='chapter';
+  const t=document.createElement('b');t.textContent=(i+1)+'. '+c.title;
+  const d=document.createElement('span');d.className='muted';d.textContent=c.text;
+  b.append(t,document.createElement('br'),d);
+  b.onclick=()=>{document.querySelectorAll('.chapter').forEach(x=>x.removeAttribute('aria-current'));
+    b.setAttribute('aria-current','true');flyTo(c);speak(c.title+'. '+c.text);};
+  chaptersEl.appendChild(b);
+});
+function speak(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='en-US';speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+let map3d=null;
+function flyTo(c){
+  if(!map3d||!TOUR.coords)return;
+  try{map3d.flyCameraTo({endCamera:{center:{lat:TOUR.coords.lat,lng:TOUR.coords.lng,altitude:60},
+    range:c.range||420,tilt:52,heading:c.heading||0},durationMillis:2600});}catch(e){}
+}
+async function init3d(){
+  if(!TOUR.mapsKey||!TOUR.coords)return; // fallback already rendered
+  const s=document.createElement('script');
+  s.src='https://maps.googleapis.com/maps/api/js?key='+encodeURIComponent(TOUR.mapsKey)+'&v=beta&libraries=maps3d,marker&loading=async';
+  s.onerror=()=>{document.getElementById('modeBadge').textContent='Map unavailable — photo tour';};
+  s.onload=async()=>{
+    try{
+      await google.maps.importLibrary('maps3d');
+      const el=document.createElement('gmp-map-3d');
+      el.setAttribute('mode','hybrid');el.setAttribute('gesture-handling','greedy');
+      el.center={lat:TOUR.coords.lat,lng:TOUR.coords.lng,altitude:60};
+      el.range=450;el.tilt=52;el.heading=315;
+      const stage=document.getElementById('stage');
+      stage.querySelector('img.hero')?.remove();stage.prepend(el);map3d=el;
+      const {Marker3DInteractiveElement}=await google.maps.importLibrary('maps3d');
+      const m=new Marker3DInteractiveElement({position:{lat:TOUR.coords.lat,lng:TOUR.coords.lng,altitude:30},
+        altitudeMode:'RELATIVE_TO_MESH',extruded:true,label:TOUR.name});
+      el.appendChild(m);
+      document.getElementById('modeBadge').textContent='3D walkthrough';
+      // orbit once
+      setTimeout(()=>{try{el.flyCameraAround({camera:{center:{lat:TOUR.coords.lat,lng:TOUR.coords.lng,altitude:60},
+        range:450,tilt:52},durationMillis:24000,rounds:1});}catch(e){}},1200);
+    }catch(e){document.getElementById('modeBadge').textContent='3D unavailable — photo tour';}
+  };
+  document.head.appendChild(s);
+}
+init3d();
+</script></body></html>

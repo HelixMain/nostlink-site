@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NostLink Phone — Voice-First npub Relay</title>
+<meta name="description" content="Voice-first NostLink Phone door: call this company's own npub over NIP-17 + WebRTC with live captions, voicemail, lead capture, fail-closed booking, warm handoff, and signed kind-51001 receipts.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    --agent-primary: #0E6B7A;
+    --agent-secondary: #FF5A3C;
+    --ink: #0B2E35;
+    --muted: #4A6A70;
+    --bg: #F4F9F9;
+    --surface: #FFFFFF;
+    --line: #CFE3E1;
+    --ok: #15803D;
+    --warn: #B45309;
+    --bad: #B91C1C;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; }
+  header.topbar { position: sticky; top: 0; z-index: 20; background: #fff; border-bottom: 1px solid var(--line); }
+  .topbar-in { max-width: 980px; margin: 0 auto; padding: 12px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--ink); text-decoration: none; }
+  .brand-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--agent-primary); }
+  .menu-wrap { position: relative; }
+  .menu-btn { background: var(--ink); color: #fff; border: 0; border-radius: 999px; padding: 8px 16px; font-weight: 700; cursor: pointer; font-size: 14px; }
+  .menu-list { position: absolute; right: 0; top: 44px; min-width: 220px; background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 12px 28px rgba(11,46,53,.14); padding: 6px; display: none; flex-direction: column; gap: 2px; z-index: 30; }
+  .menu-list.open { display: flex; }
+  .menu-list a { text-decoration: none; color: var(--ink); padding: 9px 12px; border-radius: 8px; font-weight: 600; font-size: 14px; }
+  .menu-list a:hover { background: #EAF5F5; }
+  main { max-width: 980px; margin: 0 auto; padding: 20px 18px 64px; }
+  .voice-hero { background: linear-gradient(135deg, #0B2E35 0%, var(--agent-primary) 100%); color: #fff; border-radius: 18px; padding: 24px 22px; margin-bottom: 18px; box-shadow: 0 14px 32px rgba(11,46,53,.16); }
+  .eyebrow { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; opacity: .88; }
+  .voice-hero h1 { margin: 6px 0 6px; font-size: clamp(24px, 4vw, 34px); line-height: 1.15; }
+  .voice-hero p { margin: 0 0 14px; opacity: .94; max-width: 68ch; font-size: 15px; }
+  .voice-stage { background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.22); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .voice-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .btn-call-hero { background: var(--agent-secondary); color: #fff; border: 0; border-radius: 999px; padding: 14px 26px; font-weight: 800; font-size: 16px; cursor: pointer; box-shadow: 0 10px 24px rgba(255,90,60,.35); display: inline-flex; align-items: center; gap: 8px; }
+  .btn-call-hero:disabled { opacity: .55; cursor: not-allowed; }
+  .btn-hangup-hero { background: #DC2626; color: #fff; border: 0; border-radius: 999px; padding: 12px 20px; font-weight: 700; font-size: 14px; cursor: pointer; }
+  .btn-hangup-hero:disabled { opacity: .4; cursor: not-allowed; }
+  .btn-mute-hero { background: rgba(255,255,255,.18); color: #fff; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 10px 16px; font-weight: 700; font-size: 13px; cursor: pointer; }
+  .btn-mute-hero:disabled { opacity: .4; cursor: not-allowed; }
+  .voice-live-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; }
+  .voice-status-text { font-weight: 700; }
+  .voice-timer { font-variant-numeric: tabular-nums; font-weight: 800; background: rgba(0,0,0,.28); padding: 4px 10px; border-radius: 999px; }
+  .wave { display: inline-flex; align-items: center; gap: 3px; height: 18px; vertical-align: middle; margin-right: 6px; }
+  .wave span { width: 3px; height: 6px; background: #fff; border-radius: 2px; transition: height .15s; }
+  .wave.active span { animation: nlWave 0.9s infinite ease-in-out; }
+  .wave.active span:nth-child(2) { animation-delay: .15s; }
+  .wave.active span:nth-child(3) { animation-delay: .3s; }
+  .wave.active span:nth-child(4) { animation-delay: .45s; }
+  @keyframes nlWave { 0%,100% { height: 5px; } 50% { height: 17px; } }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.25); padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; font-family: ui-monospace, SFMono-Regular, monospace; word-break: break-all; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #22C55E; }
+  .dot.off { background: #F59E0B; }
+  .banner { display: none; background: #FEF3C7; border: 1px solid #F59E0B; color: #78350F; padding: 12px 14px; border-radius: 12px; margin-bottom: 16px; font-size: 14px; font-weight: 600; }
+  .banner.show { display: block; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .card h2 { margin: 0 0 8px; font-size: 17px; }
+  .card .sub { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 10px; padding: 10px 16px; font-weight: 700; font-size: 14px; cursor: pointer; text-decoration: none; }
+  .btn-primary { background: var(--agent-secondary); color: #fff; }
+  .btn-ink { background: var(--ink); color: #fff; }
+  .btn-ghost { background: #EAF5F5; color: var(--ink); border: 1px solid var(--line); }
+  .btn:disabled { opacity: .5; cursor: not-allowed; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  input, textarea, select { width: 100%; padding: 9px 11px; border: 1px solid var(--line); border-radius: 9px; font: inherit; font-size: 14px; margin-bottom: 8px; background: #fff; }
+  label { display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 3px; }
+  .log { background: #0B2E35; color: #E6F7F7; font-family: ui-monospace, monospace; font-size: 12px; border-radius: 10px; padding: 10px; min-height: 84px; max-height: 190px; overflow-y: auto; white-space: pre-wrap; margin-top: 8px; }
+  .chat-feed { border: 1px solid var(--line); border-radius: 10px; padding: 10px; min-height: 96px; max-height: 200px; overflow-y: auto; background: #FAFDFD; margin-bottom: 8px; font-size: 13px; }
+  .msg { margin-bottom: 8px; padding: 7px 10px; border-radius: 8px; }
+  .msg.user { background: #E0F2FE; margin-left: 16%; }
+  .msg.agent { background: #ECFDF5; margin-right: 10%; }
+  .msg.sys { background: #F1F5F9; color: var(--muted); font-size: 12px; }
+  .bundle-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+  .bundle-item { background: #F8FCFC; border: 1px solid var(--line); border-radius: 10px; padding: 10px; font-size: 13px; }
+  .bundle-item strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-bottom: 4px; }
+  .secondary-caption { margin-top: 12px; }
+  .secondary-caption summary { cursor: pointer; font-weight: 700; font-size: 13px; opacity: .9; }
+  .post-call { display: none; margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.22); gap: 8px; flex-wrap: wrap; }
+  .post-call a { background: rgba(255,255,255,.16); color: #fff; border: 1px solid rgba(255,255,255,.32); }
+  footer { margin-top: 28px; text-align: center; color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand">
+      <span class="brand-dot"></span>
+      <span id="brand-title">NostLink Phone</span>
+    </span>
+    <div class="menu-wrap">
+      <button class="menu-btn" id="menu-toggle" type="button" aria-haspopup="true" aria-expanded="false">Menu ▾</button>
+      <nav class="menu-list" id="headerMenu" aria-label="Door navigation">
+        <a class="js-door-caller" href="https://caller.nostlink.duckdns.org/">Caller (QR / WebRTC)</a>
+        <a class="js-door-phone" href="https://phone.nostlink.duckdns.org/">Phone (This Door)</a>
+        <a class="js-door-mesh" href="https://mesh.nostlink.duckdns.org/">Mesh (Peer / Invite)</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- VOICE-FIRST HERO -->
+  <section class="voice-hero" aria-label="Live Voice Call">
+    <div class="eyebrow">AGENT PHONE · VOICE-FIRST NPUB RELAY</div>
+    <h1 id="company-heading">Call NostLink</h1>
+    <p id="company-sub">Tap Call to start your microphone and speak directly with this company's CARD-grounded voice agent over NIP-17 + WebRTC. Live captions and text chat stay available below as a fallback.</p>
+
+    <div class="voice-stage">
+      <div class="voice-controls">
+        <button class="btn-call-hero" id="btn-call-live" type="button">📞 Call Agent Live</button>
+        <button class="btn-mute-hero" id="btn-mute" type="button" disabled>🎙️ Mute</button>
+        <button class="btn-hangup-hero" id="btn-hangup" type="button" disabled>End Call &amp; Sign Receipt (51001)</button>
+      </div>
+      <div class="voice-live-bar">
+        <div>
+          <span class="wave" id="voice-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span class="voice-status-text" id="voice-status">Ready — tap Call Agent Live to speak</span>
+        </div>
+        <span class="voice-timer" id="voice-timer">00:00</span>
+      </div>
+      <audio id="remoteAudio" autoplay playsinline></audio>
+
+      <details class="secondary-caption" id="captions-details">
+        <summary>Live captions &amp; call log (secondary)</summary>
+        <div class="log" id="call-captions" aria-live="polite">Tap "Call Agent Live" to start voice call…</div>
+        <div id="call-receipt-log" style="margin-top:6px;font-size:12px;opacity:.9;"></div>
+      </details>
+
+      <div class="post-call" id="post-call-links">
+        <a class="btn js-door-caller" href="https://caller.nostlink.duckdns.org/">Open QR Caller</a>
+        <a class="btn js-door-mesh" href="https://mesh.nostlink.duckdns.org/">Switch to Mesh</a>
+        <a class="btn" id="post-real-number" href="#" style="display:none;">Call Real Number</a>
+      </div>
+    </div>
+
+    <div class="pill-row">
+      <span class="pill"><span class="dot" id="relay-dot"></span><span id="relay-status">Signaling: ready</span></span>
+      <span class="pill" id="card-status">CARD: loading…</span>
+      <span class="pill" id="npub-status">npub: loading…</span>
+      <span class="pill" id="caller-sig-status">Caller: ephemeral NIP-17</span>
+    </div>
+  </section>
+
+  <div class="banner" id="no-relay-banner">
+    No relay reachable — live voice requires relay signaling. Text fallback and offline voicemail remain available below.
+  </div>
+
+  <!-- SECONDARY TOOLS: TEXT FALLBACK, VOICEMAIL, LEAD/BOOKING, HANDOFF -->
+  <section class="grid" aria-label="Secondary fallback and agent tools">
+    <article class="card">
+      <h2>Type Instead (Fallback Text Chat)</h2>
+      <p class="sub">Noisy room or mic blocked? Type to the same CARD-grounded agent.</p>
+      <div class="chat-feed" id="chat-feed" aria-live="polite"></div>
+      <form id="chat-form" class="row">
+        <input id="chat-input" type="text" placeholder="Ask about hours, services, pricing…" required style="flex:1;margin:0;">
+        <button class="btn btn-ink" type="submit">Send</button>
+      </form>
+      <div style="margin-top:10px;">
+        <label for="dial-input">Agent npub address</label>
+        <input id="dial-input" type="text" readonly placeholder="npub1…">
+      </div>
+    </article>
+
+    <article class="card">
+      <h2>Voicemail &amp; Missed-Call Text-Back</h2>
+      <p class="sub">Record a voice note or send a callback text directly to this company's inbox.</p>
+      <div class="row" style="margin-bottom:8px;">
+        <button class="btn btn-primary" id="btn-vm-record" type="button">Record Voicemail</button>
+        <button class="btn btn-ghost" id="btn-textback" type="button">Missed-Call Text-Back</button>
+      </div>
+      <label for="vm-caller">Your name</label>
+      <input id="vm-caller" type="text" placeholder="Optional">
+      <label for="vm-phone">Callback number</label>
+      <input id="vm-phone" type="tel" placeholder="Optional">
+      <label for="vm-note">Voicemail note / transcript</label>
+      <textarea id="vm-note" rows="2" placeholder="Leave a message for the company inbox…"></textarea>
+      <button class="btn btn-ink" id="btn-vm-send" type="button">Save Voicemail to Inbox</button>
+      <div id="vm-status" style="margin-top:8px;font-size:12px;color:var(--muted);"></div>
+    </article>
+
+    <article class="card">
+      <h2>Capture Lead &amp; Fail-Closed Booking</h2>
+      <p class="sub" id="booking-mode-note">Booking only confirms when backed by a confirmed CARD booking endpoint. Otherwise it records a follow-up request.</p>
+      <form id="booking-form">
+        <label for="bk-name">Name</label>
+        <input id="bk-name" type="text" required placeholder="Your name">
+        <label for="bk-contact">Phone or email</label>
+        <input id="bk-contact" type="text" required placeholder="+1… or email">
+        <label for="bk-date">Requested date / time</label>
+        <input id="bk-date" type="text" placeholder="e.g. Friday 2pm">
+        <label for="bk-notes">Request details</label>
+        <textarea id="bk-notes" rows="2" placeholder="What would you like to book or ask?"></textarea>
+        <button class="btn btn-primary" id="btn-book-send" type="submit">Submit Request</button>
+      </form>
+      <div id="booking-status" style="margin-top:8px;font-size:12px;color:var(--muted);"></div>
+    </article>
+
+    <article class="card">
+      <h2>Warm Handoff (Offshore → Manager)</h2>
+      <p class="sub">Explicit human request only. Carries transcript &amp; summary so you never repeat yourself.</p>
+      <label for="ho-reason">Reason for human handoff</label>
+      <input id="ho-reason" type="text" value="Caller explicitly requested a human">
+      <button class="btn btn-ink" id="btn-handoff" type="button">Request Human Transfer</button>
+      <div class="log" id="handoff-log" style="min-height:64px;">No handoff requested yet.</div>
+    </article>
+  </section>
+
+  <section class="card" style="margin-top:16px;" aria-label="Multimodal bundle">
+    <h2>Multimodal Bundle (CARD · Map · Payment Placeholder)</h2>
+    <div class="bundle-grid" id="bundle-grid">
+      <div class="bundle-item"><strong>CARD Proof</strong><span id="mm-card">Loading…</span></div>
+      <div class="bundle-item"><strong>Map / Location</strong><span id="mm-map">Loading…</span></div>
+      <div class="bundle-item"><strong>Payment</strong><span id="mm-pay">Placeholder only — no payment collected</span></div>
+      <div class="bundle-item"><strong>Company Inbox</strong><span id="mm-inbox">Private company inbox active</span></div>
+    </div>
+  </section>
+
+  <footer>
+    NostLink Phone · Voice-first NIP-17 + WebRTC · Grounded strictly in each company's own CARD · Null stays null.
+  </footer>
+</main>
+
+<script type="importmap">
+{ "imports": { "nostr-tools": "https://cdn.jsdelivr.net/npm/nostr-tools@2.10.4/+esm" } }
+</script>
+<script type="module">
+import { generateSecretKey, getPublicKey, finalizeEvent, getEventHash, verifyEvent, nip19, nip44, SimplePool } from 'nostr-tools';
+
+const VOICE_RELAYS = ['wss://nos.lol', 'wss://relay.primal.net', 'wss://relay.damus.io'];
+const params = new URLSearchParams(window.location.search);
+let currentSlug = (params.get('company') || params.get('tenant') || 'nostlink').toLowerCase().trim();
+let currentNpub = (params.get('npub') || '').trim();
+let currentAgentPubkeyHex = '';
+let currentCompanyName = currentSlug;
+let callActive = false;
+let muted = false;
+let callStartedAt = 0;
+let callTimerInterval = null;
+let callId = '';
+let pc = null;
+let localStream = null;
+let transcriptChannel = null;
+let sub = null;
+let transcript = [];
+let pendingCandidates = [];
+let answered = false;
+
+const pool = new SimplePool();
+const mySeckey = generateSecretKey();
+const myPubkey = getPublicKey(mySeckey);
+const callerKeyId = nip19.npubEncode(myPubkey).slice(0, 16) + '…';
+document.getElementById('caller-sig-status').textContent = 'Caller: ' + callerKeyId;
+
+const remoteAudio = document.getElementById('remoteAudio');
+const voiceStatusEl = document.getElementById('voice-status');
+const voiceTimerEl = document.getElementById('voice-timer');
+const voiceWaveEl = document.getElementById('voice-wave');
+const btnCall = document.getElementById('btn-call-live');
+const btnHangup = document.getElementById('btn-hangup');
+const btnMute = document.getElementById('btn-mute');
+const captionsDetails = document.getElementById('captions-details');
+
+// Menu toggle
+const menuBtn = document.getElementById('menu-toggle');
+const menuList = document.getElementById('headerMenu');
+menuBtn.addEventListener('click', () => {
+  const open = menuList.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', String(open));
+});
+document.addEventListener('click', (e) => {
+  if (!menuBtn.contains(e.target) && !menuList.contains(e.target)) {
+    menuList.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }
+});
+
+function setVoiceStatus(text, active = false) {
+  voiceStatusEl.textContent = text;
+  voiceWaveEl.classList.toggle('active', active);
+}
+
+function startTimer() {
+  stopTimer();
+  const t0 = Date.now();
+  callTimerInterval = setInterval(() => {
+    const s = Math.floor((Date.now() - t0) / 1000);
+    const mm = String(Math.floor(s / 60)).padStart(2, '0');
+    const ss = String(s % 60).padStart(2, '0');
+    voiceTimerEl.textContent = mm + ':' + ss;
+  }, 500);
+}
+
+function stopTimer() {
+  if (callTimerInterval) { clearInterval(callTimerInterval); callTimerInterval = null; }
+}
+
+function addCaption(role, text) {
+  const box = document.getElementById('call-captions');
+  const ts = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+  const line = '[' + ts + '] ' + role + ': ' + text;
+  box.textContent = (box.textContent.startsWith('Tap ') ? '' : box.textContent + '\n') + line;
+  box.scrollTop = box.scrollHeight;
+  transcript.push({ role: role.toLowerCase(), text });
+}
+
+function addChatMsg(role, text) {
+  const feed = document.getElementById('chat-feed');
+  const div = document.createElement('div');
+  div.className = 'msg ' + (role === 'user' ? 'user' : role === 'agent' ? 'agent' : 'sys');
+  div.textContent = text;
+  feed.appendChild(div);
+  feed.scrollTop = feed.scrollHeight;
+}
+
+function enableOpusFec(sdp) {
+  return sdp.replace(/(a=fmtp:\d+[^\r\n]*minptime=10[^\r\n]*)/g, (m) => {
+    let out = m;
+    if (!out.includes('useinbandfec=1')) out += ';useinbandfec=1';
+    if (!out.includes('usedtx=1')) out += ';usedtx=1';
+    return out;
+  });
+}
+
+function giftWrap(plaintext, targetPubkeyHex) {
+  const now = Math.floor(Date.now() / 1000);
+  const rumor = { kind: 14, pubkey: myPubkey, created_at: now, tags: [['p', targetPubkeyHex]], content: plaintext };
+  rumor.id = getEventHash(rumor);
+  const seal = finalizeEvent({
+    kind: 13,
+    created_at: now,
+    tags: [],
+    content: nip44.v2.encrypt(JSON.stringify(rumor), nip44.v2.utils.getConversationKey(mySeckey, targetPubkeyHex)),
+  }, mySeckey);
+  const ephemeralKey = generateSecretKey();
+  return finalizeEvent({
+    kind: 1059,
+    created_at: now,
+    tags: [['p', targetPubkeyHex]],
+    content: nip44.v2.encrypt(JSON.stringify(seal), nip44.v2.utils.getConversationKey(ephemeralKey, targetPubkeyHex)),
+  }, ephemeralKey);
+}
+
+function decryptSignal(ev) {
+  if (ev.kind !== 1059 || !verifyEvent(ev)) throw new Error('invalid wrap');
+  const convKey = nip44.v2.utils.getConversationKey(mySeckey, ev.pubkey);
+  const inner = JSON.parse(nip44.v2.decrypt(ev.content, convKey));
+  if (inner && inner.kind === 13) {
+    if (!verifyEvent(inner) || inner.pubkey !== currentAgentPubkeyHex) throw new Error('invalid seal');
+    const rumor = JSON.parse(nip44.v2.decrypt(inner.content, nip44.v2.utils.getConversationKey(mySeckey, inner.pubkey)));
+    if (!rumor || rumor.kind !== 14 || rumor.pubkey !== currentAgentPubkeyHex) throw new Error('invalid rumor');
+    return JSON.parse(rumor.content);
+  }
+  if (ev.pubkey !== currentAgentPubkeyHex) throw new Error('unexpected sender');
+  return inner;
+}
+
+function sendSignal(type, extra = {}) {
+  if (!currentAgentPubkeyHex) return;
+  const payload = JSON.stringify({ type, call_id: callId, ...extra });
+  const ev = giftWrap(payload, currentAgentPubkeyHex);
+  try {
+    const res = pool.publish(VOICE_RELAYS, ev);
+    (Array.isArray(res) ? res : [res]).forEach(p => p && p.catch?.(() => {}));
+  } catch (e) {
+    console.warn('signal publish error', e);
+  }
+}
+
+function updateDoorLinks(slug, npub) {
+  const q = '?company=' + encodeURIComponent(slug) + (npub ? '&npub=' + encodeURIComponent(npub) : '');
+  document.querySelectorAll('.js-door-caller').forEach(a => { a.href = 'https://caller.nostlink.duckdns.org/' + q + '&door=phone'; });
+  document.querySelectorAll('.js-door-phone').forEach(a => { a.href = 'https://phone.nostlink.duckdns.org/' + q; });
+  document.querySelectorAll('.js-door-mesh').forEach(a => { a.href = 'https://mesh.nostlink.duckdns.org/' + q; });
+}
+
+async function loadCompany(slug) {
+  currentSlug = slug;
+  try {
+    const [presRes, mmRes, cardRes] = await Promise.all([
+      fetch('/presence?company=' + encodeURIComponent(slug)),
+      fetch('/multimodal/card-bundle?company=' + encodeURIComponent(slug)),
+      fetch('/public-card?company=' + encodeURIComponent(slug)),
+    ]);
+    const pres = (await presRes.json()).agent || {};
+    const mm = (await mmRes.json()).bundle || {};
+    const card = await cardRes.json().catch(() => ({}));
+
+    currentCompanyName = pres.name || slug;
+    currentNpub = pres.npub || currentNpub || '';
+    if (currentNpub && currentNpub.startsWith('npub1')) {
+      try {
+        const dec = nip19.decode(currentNpub);
+        if (dec.type === 'npub') currentAgentPubkeyHex = dec.data;
+      } catch {}
+    }
+
+    document.getElementById('dial-input').value = currentNpub;
+    document.title = currentCompanyName + ' — NostLink Phone';
+    document.getElementById('brand-title').textContent = currentCompanyName + ' · Phone';
+    document.getElementById('npub-status').textContent = currentNpub || 'npub: unavailable';
+    document.getElementById('company-heading').textContent = 'Call ' + currentCompanyName;
+    document.getElementById('card-status').textContent = 'CARD v' + (pres.card_version || '?') + ' · ' + (pres.card_hash || '');
+    document.getElementById('mm-card').textContent = (mm.card?.name || slug) + ' v' + (mm.card?.card_version || '?') + ' (' + (mm.card?.card_hash || '') + ')';
+    document.getElementById('mm-map').textContent = mm.map ? (mm.map.address || (mm.map.lat + ',' + mm.map.lng)) : 'Not on CARD (null)';
+    document.getElementById('mm-pay').textContent = mm.pay ? mm.pay.note : 'Placeholder only';
+    document.getElementById('booking-mode-note').textContent = pres.capabilities?.booking_confirmed
+      ? 'Confirmed booking backend on CARD.'
+      : 'No confirmed booking backend on CARD — booking requests fail closed to a follow-up message (no time promised).';
+
+    const realNum = card?.contact?.phone || card?.phone || null;
+    const realNumEl = document.getElementById('post-real-number');
+    if (realNum) {
+      realNumEl.href = 'tel:' + String(realNum).replace(/[^+\d]/g, '');
+      realNumEl.textContent = 'Call ' + realNum;
+      realNumEl.style.display = 'inline-flex';
+    } else {
+      realNumEl.style.display = 'none';
+    }
+
+    const vis = card.visual || {};
+    if (/^#[0-9a-fA-F]{6}$/.test(vis.primary_color || '')) document.documentElement.style.setProperty('--agent-primary', vis.primary_color);
+    if (/^#[0-9a-fA-F]{6}$/.test(vis.secondary_color || '')) document.documentElement.style.setProperty('--agent-secondary', vis.secondary_color);
+
+    updateDoorLinks(slug, currentNpub);
+  } catch (err) {
+    addCaption('SYSTEM', 'Could not load company CARD: ' + err.message);
+  }
+}
+
+async function buildIceServers() {
+  const iceServers = [{ urls: 'stun:stun.l.google.com:19302' }];
+  try {
+    const r = await fetch('/turn-creds');
+    const c = await r.json();
+    const urls = (Array.isArray(c.urls) ? c.urls : [c.urls]).filter(u => typeof u === 'string' && u.trim());
+    if (urls.length && c.username && c.credential) {
+      urls.forEach(u => iceServers.push({ urls: u, username: c.username, credential: c.credential }));
+    }
+  } catch {}
+  return iceServers;
+}
+
+// VOICE-FIRST LIVE CALL OVER NIP-17 + WEBRTC
+btnCall.addEventListener('click', async () => {
+  if (callActive) return;
+  if (!currentAgentPubkeyHex) {
+    setVoiceStatus('No valid agent npub loaded for this company.');
+    return;
+  }
+  callActive = true;
+  answered = false;
+  muted = false;
+  callStartedAt = performance.now();
+  callId = [...crypto.getRandomValues(new Uint8Array(8))].map(b => b.toString(16).padStart(2, '0')).join('');
+  transcript = [];
+  pendingCandidates = [];
+  btnCall.disabled = true;
+  btnHangup.disabled = false;
+  btnMute.disabled = false;
+  btnMute.textContent = '🎙️ Mute';
+  voiceTimerEl.textContent = '00:00';
+  setVoiceStatus('Starting microphone…', false);
+  addCaption('SYSTEM', 'Dialing ' + currentCompanyName + ' (' + currentNpub.slice(0, 18) + '…) via NIP-17 + WebRTC');
+
+  try {
+    // 1. Unlock audio element on user gesture
+    try { remoteAudio.muted = false; remoteAudio.volume = 1.0; } catch {}
+
+    // 2. Request microphone first (voice-first!)
+    try {
+      localStream = await navigator.mediaDevices.getUserMedia({
+        audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
+        video: false,
+      });
+      addCaption('SYSTEM', 'Microphone active.');
+    } catch (micErr) {
+      setVoiceStatus('Microphone blocked — stepped down to text chat below.');
+      addCaption('SYSTEM', 'Microphone unavailable (' + micErr.name + ') — use Type Instead below.');
+      callActive = false;
+      btnCall.disabled = false;
+      btnHangup.disabled = true;
+      btnMute.disabled = true;
+      return;
+    }
+
+    // 3. Create PeerConnection + attach remote audio track
+    const iceServers = await buildIceServers();
+    pc = new RTCPeerConnection({ iceServers });
+    localStream.getTracks().forEach(t => pc.addTrack(t, localStream));
+
+    pc.ontrack = (ev) => {
+      if (ev.track && ev.track.kind === 'audio') {
+        const stream = (ev.streams && ev.streams[0]) || new MediaStream([ev.track]);
+        remoteAudio.srcObject = stream;
+        remoteAudio.play().catch(() => {});
+        setVoiceStatus('Connected — speaking with ' + currentCompanyName, true);
+        startTimer();
+      }
+    };
+
+    pc.onicecandidate = (ev) => {
+      if (ev.candidate) {
+        sendSignal('ice', { candidate: ev.candidate.toJSON() });
+      }
+    };
+
+    pc.onconnectionstatechange = () => {
+      if (!pc) return;
+      if (pc.connectionState === 'connected') {
+        setVoiceStatus('Connected — live voice with ' + currentCompanyName, true);
+        startTimer();
+      } else if (pc.connectionState === 'failed' || pc.connectionState === 'disconnected') {
+        setVoiceStatus('Connection interrupted — you can type below or redial.', false);
+      }
+    };
+
+    // Optional encrypted transcript data channel for live captions
+    try {
+      transcriptChannel = pc.createDataChannel('transcript');
+      transcriptChannel.onmessage = (e) => {
+        try {
+          const ev = JSON.parse(e.data);
+          if (ev.type === 'transcript' && ev.text) {
+            addCaption(ev.role === 'user' ? 'YOU' : 'AGENT', ev.text);
+          }
+        } catch {}
+      };
+    } catch {}
+
+    // 4. Subscribe for agent's NIP-17 answer + ICE
+    sub = pool.subscribeMany(
+      VOICE_RELAYS,
+      [{ kinds: [1059], '#p': [myPubkey], since: Math.floor(Date.now() / 1000) - 5 }],
+      {
+        onevent(ev) {
+          let sig;
+          try { sig = decryptSignal(ev); } catch { return; }
+          if (sig.call_id !== callId) return;
+          if (sig.type === 'answer' && sig.sdp && pc) {
+            answered = true;
+            setVoiceStatus('Agent answered — connecting voice audio…', true);
+            addCaption('SYSTEM', 'Agent answered WebRTC offer (' + Math.round(performance.now() - callStartedAt) + ' ms).');
+            pc.setRemoteDescription({ type: 'answer', sdp: sig.sdp }).then(() => {
+              for (const c of pendingCandidates) pc.addIceCandidate(c).catch(() => {});
+              pendingCandidates = [];
+            }).catch(() => {});
+          } else if (sig.type === 'ice' && sig.candidate && pc) {
+            if (pc.remoteDescription) pc.addIceCandidate(sig.candidate).catch(() => {});
+            else pendingCandidates.push(sig.candidate);
+          } else if (sig.type === 'bye') {
+            addCaption('SYSTEM', 'Agent ended call (' + (sig.reason || 'done') + ').');
+            endCall(sig.reason || 'agent_hangup');
+          }
+        },
+      }
+    );
+
+    // 5. Create SDP offer with Opus FEC and send via NIP-17
+    const offer = await pc.createOffer({ offerToReceiveAudio: true, offerToReceiveVideo: false });
+    if (offer.sdp) offer.sdp = enableOpusFec(offer.sdp);
+    await pc.setLocalDescription(offer);
+    setVoiceStatus('Ringing ' + currentCompanyName + '…', true);
+    sendSignal('offer', {
+      sdp: (pc.localDescription && pc.localDescription.sdp) || offer.sdp,
+      company: currentSlug,
+      name: currentCompanyName,
+      door: 'phone',
+    });
+
+    // If no NIP-17 answer within 12s, keep captions/text fallback clearly offered
+    setTimeout(() => {
+      if (callActive && !answered) {
+        setVoiceStatus('Still ringing — if audio does not start, use Type Instead below.', false);
+        captionsDetails.open = true;
+      }
+    }, 12000);
+  } catch (err) {
+    setVoiceStatus('Voice setup stepped down to text chat: ' + err.message, false);
+    addCaption('SYSTEM', 'Voice setup stepped down: ' + err.message);
+    captionsDetails.open = true;
+  }
+});
+
+btnMute.addEventListener('click', () => {
+  if (!localStream) return;
+  muted = !muted;
+  localStream.getAudioTracks().forEach(t => { t.enabled = !muted; });
+  btnMute.textContent = muted ? '🔇 Unmute' : '🎙️ Mute';
+  setVoiceStatus(muted ? 'Muted' : 'Connected — live voice with ' + currentCompanyName, !muted);
+});
+
+async function endCall(reason = 'caller_hangup') {
+  if (!callActive) return;
+  callActive = false;
+  stopTimer();
+  btnCall.disabled = false;
+  btnHangup.disabled = true;
+  btnMute.disabled = true;
+  setVoiceStatus('Call ended — saving signed receipt…', false);
+  try { sendSignal('bye', { reason }); } catch {}
+  try { sub?.close(); } catch {}
+  sub = null;
+  try { transcriptChannel?.close(); } catch {}
+  transcriptChannel = null;
+  if (localStream) { localStream.getTracks().forEach(t => t.stop()); localStream = null; }
+  if (pc) { pc.close(); pc = null; }
+  try { remoteAudio.srcObject = null; } catch {}
+
+  const durMs = Math.round(performance.now() - callStartedAt);
+  addCaption('SYSTEM', 'Call ended (' + durMs + ' ms). Recording signed receipt (kind 51001)…');
+  try {
+    const r = await fetch('/call-receipt', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({
+        company: currentSlug,
+        npub: currentNpub,
+        call_id: callId,
+        door: 'phone',
+        caller_npub: nip19.npubEncode(myPubkey),
+        transcript,
+        metrics: { time_to_connect_ms: durMs, end_reason: reason },
+      }),
+    });
+    const data = await r.json();
+    const ev = data.receipt?.crucible_receipt_event || {};
+    document.getElementById('call-receipt-log').textContent =
+      'Receipt kind ' + ev.kind + ' · id=' + (ev.id || '').slice(0, 16) + '… · sig=' + (data.receipt?.signature_status || 'ok');
+    document.getElementById('post-call-links').style.display = 'flex';
+    setVoiceStatus('Call ended — signed receipt recorded.', false);
+  } catch (err) {
+    document.getElementById('call-receipt-log').textContent = 'Receipt error: ' + err.message;
+    setVoiceStatus('Call ended.', false);
+  }
+}
+
+btnHangup.addEventListener('click', () => { void endCall('caller_hangup'); });
+
+// Grounded Text Chat (secondary fallback)
+document.getElementById('chat-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const inp = document.getElementById('chat-input');
+  const text = inp.value.trim();
+  if (!text) return;
+  inp.value = '';
+  addChatMsg('user', text);
+  try {
+    const r = await fetch('/chat', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({ company: currentSlug, message: text, door: 'phone' }),
+    });
+    const data = await r.json();
+    addChatMsg('agent', data.reply || 'No reply.');
+  } catch (err) {
+    addChatMsg('sys', 'Chat error: ' + err.message);
+  }
+});
+
+// Voicemail & Missed-call text-back
+let vmRec = null, vmChunks = [];
+document.getElementById('btn-vm-record').addEventListener('click', async () => {
+  const btn = document.getElementById('btn-vm-record');
+  if (vmRec && vmRec.state === 'recording') {
+    vmRec.stop();
+    btn.textContent = 'Record Voicemail';
+    return;
+  }
+  try {
+    const s = await navigator.mediaDevices.getUserMedia({ audio: true });
+    vmChunks = [];
+    vmRec = new MediaRecorder(s);
+    vmRec.ondataavailable = e => { if (e.data.size) vmChunks.push(e.data); };
+    vmRec.onstop = () => {
+      s.getTracks().forEach(t => t.stop());
+      document.getElementById('vm-status').textContent = 'Recorded ' + vmChunks.length + ' audio chunk(s). Click Save Voicemail to Inbox.';
+    };
+    vmRec.start();
+    btn.textContent = 'Stop Recording';
+    document.getElementById('vm-status').textContent = 'Recording voicemail…';
+  } catch (err) {
+    document.getElementById('vm-status').textContent = 'Mic unavailable (' + err.name + ') — type your note instead.';
+  }
+});
+
+document.getElementById('btn-vm-send').addEventListener('click', async () => {
+  const payload = {
+    company: currentSlug,
+    caller_name: document.getElementById('vm-caller').value.trim() || null,
+    caller_phone: document.getElementById('vm-phone').value.trim() || null,
+    transcript: document.getElementById('vm-note').value.trim() || '(audio voicemail recorded)',
+    door: 'phone',
+  };
+  try {
+    const r = await fetch('/npub-phone/voicemail', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(payload),
+    });
+    const d = await r.json();
+    document.getElementById('vm-status').textContent = d.ok ? 'Voicemail saved to ' + currentSlug + ' inbox (' + d.id + ').' : 'Error: ' + (d.detail || 'failed');
+  } catch (err) {
+    document.getElementById('vm-status').textContent = 'Save error: ' + err.message;
+  }
+});
+
+document.getElementById('btn-textback').addEventListener('click', async () => {
+  const phone = document.getElementById('vm-phone').value.trim();
+  const r = await fetch('/npub-phone/missed-call-textback', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({ company: currentSlug, caller_phone: phone || null, reason: 'missed_call' }),
+  });
+  const d = await r.json();
+  document.getElementById('vm-status').textContent = d.ok ? ('Missed-call text-back: ' + d.message) : ('Error: ' + (d.detail || 'failed'));
+});
+
+// Lead capture & fail-closed booking
+document.getElementById('booking-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const r = await fetch('/npub-phone/booking', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({
+      company: currentSlug,
+      name: document.getElementById('bk-name').value.trim(),
+      contact: document.getElementById('bk-contact').value.trim(),
+      requested_slot: document.getElementById('bk-date').value.trim() || null,
+      notes: document.getElementById('bk-notes').value.trim() || null,
+      door: 'phone',
+    }),
+  });
+  const d = await r.json();
+  document.getElementById('booking-status').textContent = d.ok
+    ? (d.status + ': ' + d.message)
+    : ('Error: ' + (d.detail || 'failed'));
+});
+
+// Warm handoff (offshore -> manager)
+document.getElementById('btn-handoff').addEventListener('click', async () => {
+  const r = await fetch('/handoff', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({
+      company: currentSlug,
+      explicit_human_request: true,
+      caller_name: document.getElementById('vm-caller').value.trim() || null,
+      caller_phone: document.getElementById('vm-phone').value.trim() || null,
+      reason: document.getElementById('ho-reason').value.trim() || 'Caller explicitly requested a human',
+      transcript,
+    }),
+  });
+  const d = await r.json();
+  document.getElementById('handoff-log').textContent = JSON.stringify(d, null, 2);
+});
+
+loadCompany(currentSlug);
+</script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+ "identity": {
+  "name": "Villa Castriota",
+  "category": "travel/lodging",
+  "website": "https://villacastriota.com/",
+  "phone": null,
+  "email": "villacastriota@gmail.com",
+  "address": null,
+  "description": "A family-run boutique hotel with 12 elegant rooms, a gourmet restaurant, and fine patisserie in historic Kruj\u00eb, Albania."
+ },
+ "offerings": [
+  {
+   "name": "12 elegant rooms, a gourmet restaurant, and fine patisserie in historic Kruj\u00eb, Albania",
+   "price": null
+  }
+ ],
+ "doors": {
+  "main": "https://nostlink.duckdns.org/demo/villa-castriota/",
+  "book": "https://nostlink.duckdns.org/demo/villa-castriota/book.html",
+  "caller": "https://caller.nostlink.duckdns.org/?npub=npub12ufqr0tv47fsuyr7q092u0ws27u703gh8qk6pne38xgptfamt4lsfhqm6y&company=villa-castriota&name=Villa%20Castriota&auto=1",
+  "phone_page": "https://phone.nostlink.duckdns.org/?company=villa-castriota&npub=npub12ufqr0tv47fsuyr7q092u0ws27u703gh8qk6pne38xgptfamt4lsfhqm6y",
+  "mesh_page": "https://mesh.nostlink.duckdns.org/?company=villa-castriota&npub=npub12ufqr0tv47fsuyr7q092u0ws27u703gh8qk6pne38xgptfamt4lsfhqm6y",
+  "directory": "https://directory.nostlink.duckdns.org/",
+  "mesh": {
+   "url": "https://mesh.nostlink.duckdns.org/?company=villa-castriota&npub=npub12ufqr0tv47fsuyr7q092u0ws27u703gh8qk6pne38xgptfamt4lsfhqm6y",
+   "relay": "wss://relay.nostlink.duckdns.org",
+   "npub": "npub12ufqr0tv47fsuyr7q092u0ws27u703gh8qk6pne38xgptfamt4lsfhqm6y",
+   "pubkey_hex": "571201bd6caf930e107e03caae3dd057b9e7c517382da0cf31399015a7bb5d7f"
+  },
+  "identity": {
+   "npub": "npub12ufqr0tv47fsuyr7q092u0ws27u703gh8qk6pne38xgptfamt4lsfhqm6y",
+   "pubkey_hex": "571201bd6caf930e107e03caae3dd057b9e7c517382da0cf31399015a7bb5d7f",
+   "relay": "wss://relay.nostlink.duckdns.org"
+  }
+ },
+ "claims": 91,
+ "status": "draft-unclaimed-demo",
+ "price": null,
+ "agent": {
+  "voice": null,
+  "greeting": "Hi, thanks for calling Villa Castriota. How can I help?",
+  "escalation": {
+   "phone": null,
+   "email": "villacastriota@gmail.com"
+  },
+  "booking": {
+   "confirmed": false,
+   "url": null,
+   "backend": null
+  },
+  "palette": null
+ },
+ "version": 1,
+ "prev_hash": "1bfb9197251138942558da23c09cfe5f6ad25cc01ae0f05c6f253890cabd085a",
+ "hash": "8abf6325abb5f6fdaa244604033258529de4e1b29e1f78cd728a95c4a24ee3a9",
+ "acting_hash": "dcc3c33512129965f36e96f75840accc0b130bc57ed7ecb6e1f46321f3baad27",
+ "manifest_hash": "8abf6325abb5f6fdaa244604033258529de4e1b29e1f78cd728a95c4a24ee3a9"
+}

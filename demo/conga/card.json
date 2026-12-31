@@ -1,0 +1,65 @@
+{
+ "identity": {
+  "name": "Conga Boutique Hotel",
+  "category": "travel/lodging",
+  "website": "https://congahotel.com/",
+  "phone": "+50627500681",
+  "email": "hola@congahotel.com",
+  "address": "Calle Rosa, Puerto Viejo de Talamanca, Lim\u00f3n, 70403, CR",
+  "description": "A 17-room Afro-Caribbean-inspired boutique hotel in a jungle garden in Puerto Viejo de Talamanca, a walk from town and Playa Cocles. Pool and breakfast."
+ },
+ "offerings": [
+  {
+   "name": "17 rooms and suites in a tropical garden in Puerto Viejo de Talamanca, a walk from the village and Playa Cocles; pool and breakfast",
+   "price": null
+  }
+ ],
+ "doors": {
+  "main": "https://nostlink.duckdns.org/demo/conga/",
+  "book": "https://nostlink.duckdns.org/demo/conga/book.html",
+  "caller": "https://caller.nostlink.duckdns.org/?npub=npub1h46t82m97r7qwpfaxwhkxavpcsc8yv3996rn9kc80prsfzn0e0xqeg7x67&company=conga&name=Conga%20Boutique%20Hotel&auto=1",
+  "phone_page": "https://phone.nostlink.duckdns.org/?company=conga&npub=npub1h46t82m97r7qwpfaxwhkxavpcsc8yv3996rn9kc80prsfzn0e0xqeg7x67",
+  "mesh_page": "https://mesh.nostlink.duckdns.org/?company=conga&npub=npub1h46t82m97r7qwpfaxwhkxavpcsc8yv3996rn9kc80prsfzn0e0xqeg7x67",
+  "directory": "https://directory.nostlink.duckdns.org/",
+  "mesh": {
+   "url": "https://mesh.nostlink.duckdns.org/?company=conga&npub=npub1h46t82m97r7qwpfaxwhkxavpcsc8yv3996rn9kc80prsfzn0e0xqeg7x67",
+   "relay": "wss://relay.nostlink.duckdns.org",
+   "npub": "npub1h46t82m97r7qwpfaxwhkxavpcsc8yv3996rn9kc80prsfzn0e0xqeg7x67",
+   "pubkey_hex": "bd74b3ab65f0fc07053d33af637581c4307232252e8732db077847048a6fcbcc"
+  },
+  "identity": {
+   "npub": "npub1h46t82m97r7qwpfaxwhkxavpcsc8yv3996rn9kc80prsfzn0e0xqeg7x67",
+   "pubkey_hex": "bd74b3ab65f0fc07053d33af637581c4307232252e8732db077847048a6fcbcc",
+   "relay": "wss://relay.nostlink.duckdns.org"
+  }
+ },
+ "claims": 535,
+ "status": "draft-unclaimed-demo",
+ "price": null,
+ "agent": {
+  "voice": null,
+  "greeting": "Hi, thanks for calling Conga Boutique Hotel. How can I help?",
+  "escalation": {
+   "phone": "+50627500681",
+   "email": "hola@congahotel.com"
+  },
+  "booking": {
+   "confirmed": false,
+   "url": null,
+   "backend": null
+  },
+  "palette": [
+   "#c9cfb0",
+   "#d8ccbf",
+   "#e6ddd4",
+   "#141a12",
+   "#1b2418",
+   "#243120"
+  ]
+ },
+ "version": 1,
+ "prev_hash": "2c25ac047a0acb4281fd8e8390304498f2781f15acaba65903d81c445efaeb69",
+ "hash": "7ddb18acccd206e337b797c06d9a166865f0d668b7e4a7bd6edb618fc5fdd74e",
+ "acting_hash": "17ee3921c4a266f2e452c5fa4e40053e701965df005db10b0c49388f9e4db08a",
+ "manifest_hash": "7ddb18acccd206e337b797c06d9a166865f0d668b7e4a7bd6edb618fc5fdd74e"
+}

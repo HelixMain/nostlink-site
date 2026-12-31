@@ -1,0 +1,58 @@
+{
+ "identity": {
+  "name": "Villas at Fortune Place",
+  "category": "Resort hotel",
+  "website": "https://www.villasatfortuneplace.top/",
+  "phone": "+1 407-348-0330",
+  "email": null,
+  "address": "1201 Simpson Rd, Kissimmee, FL 34744",
+  "description": "Conveniently located in Kissimmee and close to all the excitement of Orlando, Villas at Fortune Place provides a family-friendly setting with an array of amenities. The resort offers two- three- or four-bedroom fully furnished apartments with full kitchens, separate living areas, dining areas, and outdoor patios connected to a backyard."
+ },
+ "offerings": [
+  {
+   "name": "furnished two-, three-, or four-bedroom apartments with kitchens, living/dining areas, patios; pools, hot tub, playground, sports courts, barbecue area, gym",
+   "price": null
+  }
+ ],
+ "doors": {
+  "main": "https://nostlink.duckdns.org/demo/villas-at-fortune-place/",
+  "book": "https://nostlink.duckdns.org/demo/villas-at-fortune-place/book.html",
+  "caller": "https://caller.nostlink.duckdns.org/?npub=npub1rdjw98wy4w3y3l2j899mrzxflw7wgzx3v3ya35u9l5kl88rajlpq0y0me0&company=villas-at-fortune-place&name=Villas%20at%20Fortune%20Place&auto=1",
+  "phone_page": "https://phone.nostlink.duckdns.org/?company=villas-at-fortune-place&npub=npub1rdjw98wy4w3y3l2j899mrzxflw7wgzx3v3ya35u9l5kl88rajlpq0y0me0",
+  "mesh_page": "https://mesh.nostlink.duckdns.org/?company=villas-at-fortune-place&npub=npub1rdjw98wy4w3y3l2j899mrzxflw7wgzx3v3ya35u9l5kl88rajlpq0y0me0",
+  "directory": "https://directory.nostlink.duckdns.org/",
+  "mesh": {
+   "url": "https://mesh.nostlink.duckdns.org/?company=villas-at-fortune-place&npub=npub1rdjw98wy4w3y3l2j899mrzxflw7wgzx3v3ya35u9l5kl88rajlpq0y0me0",
+   "relay": "wss://relay.nostlink.duckdns.org",
+   "npub": "npub1rdjw98wy4w3y3l2j899mrzxflw7wgzx3v3ya35u9l5kl88rajlpq0y0me0",
+   "pubkey_hex": "1b64e29dc4aba248fd52394bb188c9fbbce408d16449d8d385fd2df39c7d97c2"
+  },
+  "identity": {
+   "npub": "npub1rdjw98wy4w3y3l2j899mrzxflw7wgzx3v3ya35u9l5kl88rajlpq0y0me0",
+   "pubkey_hex": "1b64e29dc4aba248fd52394bb188c9fbbce408d16449d8d385fd2df39c7d97c2",
+   "relay": "wss://relay.nostlink.duckdns.org"
+  }
+ },
+ "claims": 15,
+ "status": "draft-unclaimed-demo",
+ "price": null,
+ "agent": {
+  "voice": null,
+  "greeting": "Hi, thanks for calling Villas at Fortune Place. How can I help?",
+  "escalation": {
+   "phone": "+1 407-348-0330",
+   "email": null
+  },
+  "booking": {
+   "confirmed": false,
+   "url": null,
+   "backend": null
+  },
+  "palette": null
+ },
+ "version": 1,
+ "prev_hash": "d9026b75f4484d2a2aeac9c55d5c88a75c2aae46aa55e37e2f2f0e906ac45302",
+ "hash": "3a75c25f0894f58a93d7157ee1db6edb5eee7fecdd8500e4263df6c7cb16e67c",
+ "acting_hash": "24eeb0c76f0de6787b42d1c1d6d50cb1c3d6a2072a96c7eeafa3ec1d1dd9a1fc",
+ "manifest_hash": "3a75c25f0894f58a93d7157ee1db6edb5eee7fecdd8500e4263df6c7cb16e67c"
+}

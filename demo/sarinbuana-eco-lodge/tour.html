@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sarinbuana Eco Lodge — Walkthrough · NostLink</title>
+<style>
+:root{--ink:#4e3419;--paper:#f4f4f4;--paper2:#e7e5e2;--coral:#14632f;--amber:#7f906b;--desk:#332210;--desk2:#4e3419;--cream:#f4f4f4;--muted:#a99e91;--pal-1:#14632f;--pal-2:#4e3419;--pal-3:#445d26;--pal-4:#6e6255;--pal-5:#116dff;--pal-6:#8f8f8f;} /* tenant CARD palette; null = neutral grayscale */
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--ink);color:var(--paper)}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;gap:12px;flex-wrap:wrap}
+header b{font-size:18px}nav a{color:var(--paper);margin-left:14px;text-decoration:none;opacity:.9}
+#stage{position:relative;height:62dvh;min-height:340px;background:var(--desk)}
+#stage img.hero{width:100%;height:100%;object-fit:cover;display:block}
+gmp-map-3d{width:100%;height:100%;display:block}
+.badge{position:absolute;left:14px;bottom:14px;background:color-mix(in srgb,var(--ink) 88%,transparent);padding:8px 12px;border-radius:999px;font-size:13px}
+main{max-width:920px;margin:auto;padding:20px 18px 48px}
+.chapters{display:grid;gap:12px}.chapter{background:color-mix(in srgb,var(--paper) 7%,transparent);border:1px solid color-mix(in srgb,var(--paper) 16%,transparent);border-radius:16px;padding:16px;text-align:left;color:inherit;width:100%;cursor:pointer}
+.chapter[aria-current=true]{border-color:var(--amber)}
+a.btn{display:inline-block;background:var(--coral);color:#fff;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:700;margin:6px 8px 6px 0}
+a.ghost{background:transparent;border:1px solid var(--paper);color:var(--paper)}
+.muted{opacity:.75}.stars{color:var(--amber);letter-spacing:2px}
+@media(max-width:640px){#stage{height:52dvh}}
+</style></head><body>
+<header><b>Sarinbuana Eco Lodge</b><nav>
+<a href="./">Overview</a><a href="book.html">DNA Book</a><a href="https://caller.nostlink.duckdns.org/?npub=npub16rl05yj3yvpdharhqsmzcw2uk275j3marvj8puk6umf9dclwx9xsuk0dem&company=sarinbuana-eco-lodge&name=Sarinbuana%20Eco%20Lodge&auto=1">Ask a question</a>
+<a href="https://phone.nostlink.duckdns.org/?company=sarinbuana-eco-lodge&npub=npub16rl05yj3yvpdharhqsmzcw2uk275j3marvj8puk6umf9dclwx9xsuk0dem">Call</a><a href="https://mesh.nostlink.duckdns.org/?company=sarinbuana-eco-lodge&npub=npub16rl05yj3yvpdharhqsmzcw2uk275j3marvj8puk6umf9dclwx9xsuk0dem">Message</a><a href="https://directory.nostlink.duckdns.org/">Directory</a>
+</nav></header>
+<section id="stage" aria-label="3D walkthrough">
+<img class="hero" src="img/01.jpg" alt="Sarinbuana Eco Lodge">
+<div class="badge" id="modeBadge">Photo tour — 3D activates at claim</div></section>
+<main>
+<p class="muted">travel/lodging · Kabupaten Tabanan, BA, 82152, ID</p>
+<p>A Haven for Nature Lovers | A Perfect Place to Recharge | Revive | Luxury Bungalows | Sustainable
+Situated on the remote slopes of Mount Batukaru only 15 minutes walk to the beautiful Rainforest
+The lodge has a wonderful dedicated team - most have been with us for over 14 years.
+We only employ staff from our local villages, building capacity where experience is not available.</p>
+<div>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Sarinbuana%20Eco%20Lodge%20Kabupaten%20Tabanan%2C%20BA%2C%2082152%2C%20ID" target="_blank" rel="noopener">Directions</a>
+<a class="btn ghost" href="https://caller.nostlink.duckdns.org/?npub=npub16rl05yj3yvpdharhqsmzcw2uk275j3marvj8puk6umf9dclwx9xsuk0dem&company=sarinbuana-eco-lodge&name=Sarinbuana%20Eco%20Lodge&auto=1">Talk to the agent</a>
+<a class="btn ghost" href="tel:+6281339028839">Call + +6281339028839</a>
+</div>
+<h2>Walkthrough chapters</h2>
+<div class="chapters" id="chapters"></div>
+<h2>Reviews</h2>
+<div id="reviews"><p class="muted">Google reviews connect when the owner claims this listing and confirms its Place ID. Nothing is shown until then.</p></div>
+<p class="muted">Demo / unclaimed — not owner-confirmed. Map data © Google when loaded.</p>
+</main>
+<script>
+const TOUR={"slug": "sarinbuana-eco-lodge", "name": "Sarinbuana Eco Lodge", "place_id": null, "coords": null, "reviews": null, "chapters": [{"title": "Arrival", "text": "Kabupaten Tabanan, BA, 82152, ID", "heading": 315, "range": 450}, {"title": "The place", "text": "A Haven for Nature Lovers | A Perfect Place to Recharge | Revive | Luxury Bungalows | Sustainable\nSituated on the remote slopes of Mount Batukaru only 15 minutes walk to the beautiful Rainforest\nThe lodge has a wonderful dedicated team - most have been with us for over 14 years.\n", "heading": 45, "range": 380}, {"title": "Experience", "text": "Luxury bungalows on the remote slopes of Mount Batukaru, 15 minutes walk from the rainforest", "heading": 90, "range": 340}, {"title": "Talk to us", "text": "Ask the agent a question, call, or message \u2014 doors above.", "heading": 180, "range": 500}], "mapsKey": null};
+const chaptersEl=document.getElementById('chapters');
+TOUR.chapters.forEach((c,i)=>{
+  const b=document.createElement('button');b.className='chapter';
+  const t=document.createElement('b');t.textContent=(i+1)+'. '+c.title;
+  const d=document.createElement('span');d.className='muted';d.textContent=c.text;
+  b.append(t,document.createElement('br'),d);
+  b.onclick=()=>{document.querySelectorAll('.chapter').forEach(x=>x.removeAttribute('aria-current'));
+    b.setAttribute('aria-current','true');flyTo(c);speak(c.title+'. '+c.text);};
+  chaptersEl.appendChild(b);
+});
+function speak(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='en-US';speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+let map3d=null;
+function flyTo(c){
+  if(!map3d||!TOUR.coords)return;
+  try{map3d.flyCameraTo({endCamera:{center:{lat:TOUR.coords.lat,lng:TOUR.coords.lng,altitude:60},
+    range:c.range||420,tilt:52,heading:c.heading||0},durationMillis:2600});}catch(e){}
+}
+async function init3d(){
+  if(!TOUR.mapsKey||!TOUR.coords)return; // fallback already rendered
+  const s=document.createElement('script');
+  s.src='https://maps.googleapis.com/maps/api/js?key='+encodeURIComponent(TOUR.mapsKey)+'&v=beta&libraries=maps3d,marker&loading=async';
+  s.onerror=()=>{document.getElementById('modeBadge').textContent='Map unavailable — photo tour';};
+  s.onload=async()=>{
+    try{
+      await google.maps.importLibrary('maps3d');
+      const el=document.createElement('gmp-map-3d');
+      el.setAttribute('mode','hybrid');el.setAttribute('gesture-handling','greedy');
+      el.center={lat:TOUR.coords.lat,lng:TOUR.coords.lng,altitude:60};
+      el.range=450;el.tilt=52;el.heading=315;
+      const stage=document.getElementById('stage');
+      stage.querySelector('img.hero')?.remove();stage.prepend(el);map3d=el;
+      const {Marker3DInteractiveElement}=await google.maps.importLibrary('maps3d');
+      const m=new Marker3DInteractiveElement({position:{lat:TOUR.coords.lat,lng:TOUR.coords.lng,altitude:30},
+        altitudeMode:'RELATIVE_TO_MESH',extruded:true,label:TOUR.name});
+      el.appendChild(m);
+      document.getElementById('modeBadge').textContent='3D walkthrough';
+      // orbit once
+      setTimeout(()=>{try{el.flyCameraAround({camera:{center:{lat:TOUR.coords.lat,lng:TOUR.coords.lng,altitude:60},
+        range:450,tilt:52},durationMillis:24000,rounds:1});}catch(e){}},1200);
+    }catch(e){document.getElementById('modeBadge').textContent='3D unavailable — photo tour';}
+  };
+  document.head.appendChild(s);
+}
+init3d();
+</script></body></html>

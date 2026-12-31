@@ -1,0 +1,94 @@
+{
+ "identity": {
+  "name": "Orlando Short Term Rentals",
+  "category": "Short-/long-term property management and interior design",
+  "website": "https://orlandoshortterm.com/",
+  "phone": "+1 321-999-7926",
+  "email": "guest@orlandoshortterm.com",
+  "address": "1050 Plaza Dr Ste F, Kissimmee, FL 34743",
+  "description": "Vacation rental property management in Orlando & Kissimmee since 2015 \u2014 dedicated vacation rental division of Mila Realty partnership; hands-off management for condos to pool homes near Disney/Universal."
+ },
+ "offerings": [
+  {
+   "name": "short-term management, long-term management, interior design, vacation-home booking, Loyalty Advantage Program",
+   "price": null
+  },
+  {
+   "name": "Basic package \u2014 0% reservation fee (partner page, owner-confirm before quoting)",
+   "price": null
+  },
+  {
+   "name": "Co-Host package \u2014 10% reservation fee (partner page, owner-confirm)",
+   "price": null
+  },
+  {
+   "name": "Complete package \u2014 15% reservation fee, $0 setup/annual (partner page, owner-confirm)",
+   "price": null
+  },
+  {
+   "name": "First 2 months FREE offer (partner page)",
+   "price": null
+  },
+  {
+   "name": "Free data-backed rental income analysis",
+   "price": null
+  },
+  {
+   "name": "Loyalty program for returning guests",
+   "price": null
+  },
+  {
+   "name": "Fully furnished villas near Walt Disney World and Universal Studios",
+   "price": null
+  },
+  {
+   "name": "Interior design for vacation homes",
+   "price": null
+  },
+  {
+   "name": "Self-managed villa support package: front desk, cleaning, maintenance, vendors, inspections, inventory",
+   "price": null
+  }
+ ],
+ "doors": {
+  "main": "https://nostlink.duckdns.org/demo/orlando-short-term-rentals/",
+  "book": "https://nostlink.duckdns.org/demo/orlando-short-term-rentals/book.html",
+  "caller": "https://caller.nostlink.duckdns.org/?npub=npub1ddj56rxdnhrt9erazzup4hd45t02rn3uzxf9y2k6wprvahtxrcyq53xgej&company=orlando-short-term-rentals&name=Orlando%20Short%20Term%20Rentals&auto=1",
+  "phone_page": "https://phone.nostlink.duckdns.org/?company=orlando-short-term-rentals&npub=npub1ddj56rxdnhrt9erazzup4hd45t02rn3uzxf9y2k6wprvahtxrcyq53xgej",
+  "mesh_page": "https://mesh.nostlink.duckdns.org/?company=orlando-short-term-rentals&npub=npub1ddj56rxdnhrt9erazzup4hd45t02rn3uzxf9y2k6wprvahtxrcyq53xgej",
+  "directory": "https://directory.nostlink.duckdns.org/",
+  "mesh": {
+   "url": "https://mesh.nostlink.duckdns.org/?company=orlando-short-term-rentals&npub=npub1ddj56rxdnhrt9erazzup4hd45t02rn3uzxf9y2k6wprvahtxrcyq53xgej",
+   "relay": "wss://relay.nostlink.duckdns.org",
+   "npub": "npub1ddj56rxdnhrt9erazzup4hd45t02rn3uzxf9y2k6wprvahtxrcyq53xgej",
+   "pubkey_hex": "6b654d0ccd9dc6b2e47d10b81addb5a2dea1ce3c1192522ada7046cedd661e08"
+  },
+  "identity": {
+   "npub": "npub1ddj56rxdnhrt9erazzup4hd45t02rn3uzxf9y2k6wprvahtxrcyq53xgej",
+   "pubkey_hex": "6b654d0ccd9dc6b2e47d10b81addb5a2dea1ce3c1192522ada7046cedd661e08",
+   "relay": "wss://relay.nostlink.duckdns.org"
+  }
+ },
+ "claims": 92,
+ "status": "draft-unclaimed-demo",
+ "price": null,
+ "agent": {
+  "voice": null,
+  "greeting": "Hi, thanks for calling Orlando Short Term Rentals. How can I help?",
+  "escalation": {
+   "phone": "+1 321-999-7926",
+   "email": "guest@orlandoshortterm.com"
+  },
+  "booking": {
+   "confirmed": false,
+   "url": null,
+   "backend": null
+  },
+  "palette": null
+ },
+ "version": 1,
+ "prev_hash": "2ff7b12652a3db351f55a098023c3b0c3d8070187effa8256f2a89b1622cf755",
+ "hash": "746b666beb56640b7c25a189b9bcfed72e4f77f435e86cc4d486656ef29c9f94",
+ "acting_hash": "37a3fdf4641c23542fbaae0d7af30e856f60be6b28fdef1330ebe4c866bd0a3e",
+ "manifest_hash": "746b666beb56640b7c25a189b9bcfed72e4f77f435e86cc4d486656ef29c9f94"
+}

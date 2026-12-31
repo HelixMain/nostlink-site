@@ -1,0 +1,65 @@
+{
+ "identity": {
+  "name": "Florida Everglades Eco-Toon Tours",
+  "category": "Boat tour operator",
+  "website": "https://floridaevergladeseco-toontours.com/",
+  "phone": "+4077171024",
+  "email": "fleettours@gmail.com",
+  "address": "69 Lakeview Drive, Kissimmee, Florida, 34741, US",
+  "description": "Experience a relaxing, family-friendly Eco-Toon tour through the Florida Everglades. Enjoy wildlife sightings, smooth cruising, and guided adventures just minutes from Orlando\u2019s top attractions."
+ },
+ "offerings": [
+  {
+   "name": "one-hour pontoon, 90-minute sightseeing cruise, and two-hour eco tour; wildlife/conservation education; Coast Guard Certified captains stated on site",
+   "price": null
+  }
+ ],
+ "doors": {
+  "main": "https://nostlink.duckdns.org/demo/florida-everglades-eco-toon-tours/",
+  "book": "https://nostlink.duckdns.org/demo/florida-everglades-eco-toon-tours/book.html",
+  "caller": "https://caller.nostlink.duckdns.org/?npub=npub1zxf3mvl2xj3mxajcn89jv6wcmtftgvfk6jzythkazylc0nw9neqshrfv03&company=florida-everglades-eco-toon-tours&name=Florida%20Everglades%20Eco-Toon%20Tours&auto=1",
+  "phone_page": "https://phone.nostlink.duckdns.org/?company=florida-everglades-eco-toon-tours&npub=npub1zxf3mvl2xj3mxajcn89jv6wcmtftgvfk6jzythkazylc0nw9neqshrfv03",
+  "mesh_page": "https://mesh.nostlink.duckdns.org/?company=florida-everglades-eco-toon-tours&npub=npub1zxf3mvl2xj3mxajcn89jv6wcmtftgvfk6jzythkazylc0nw9neqshrfv03",
+  "directory": "https://directory.nostlink.duckdns.org/",
+  "mesh": {
+   "url": "https://mesh.nostlink.duckdns.org/?company=florida-everglades-eco-toon-tours&npub=npub1zxf3mvl2xj3mxajcn89jv6wcmtftgvfk6jzythkazylc0nw9neqshrfv03",
+   "relay": "wss://relay.nostlink.duckdns.org",
+   "npub": "npub1zxf3mvl2xj3mxajcn89jv6wcmtftgvfk6jzythkazylc0nw9neqshrfv03",
+   "pubkey_hex": "11931db3ea34a3b3765899cb2669d8dad2b43136d48445dedd113f87cdc59e41"
+  },
+  "identity": {
+   "npub": "npub1zxf3mvl2xj3mxajcn89jv6wcmtftgvfk6jzythkazylc0nw9neqshrfv03",
+   "pubkey_hex": "11931db3ea34a3b3765899cb2669d8dad2b43136d48445dedd113f87cdc59e41",
+   "relay": "wss://relay.nostlink.duckdns.org"
+  }
+ },
+ "claims": 166,
+ "status": "draft-unclaimed-demo",
+ "price": null,
+ "agent": {
+  "voice": null,
+  "greeting": "Hi, thanks for calling Florida Everglades Eco-Toon Tours. How can I help?",
+  "escalation": {
+   "phone": "+4077171024",
+   "email": "fleettours@gmail.com"
+  },
+  "booking": {
+   "confirmed": false,
+   "url": null,
+   "backend": null
+  },
+  "palette": [
+   "#f15f02",
+   "#0a3238",
+   "#be4b01",
+   "#7bdcb5",
+   "#abb8c3",
+   "#cf2e2e"
+  ]
+ },
+ "version": 1,
+ "prev_hash": "3c1f25509f17c6bd9dd1129f5bd514a264e3f655091ec5516a70c933ac6be3ab",
+ "hash": "26c2a6301d31b3bef5ff97219d746cf4805ae1ea79927582e6a0a88b830c0947",
+ "acting_hash": "115ff4f2e428b7780fbb435994932ad16e6dd292082fd49d8e625e4901667c08",
+ "manifest_hash": "26c2a6301d31b3bef5ff97219d746cf4805ae1ea79927582e6a0a88b830c0947"
+}

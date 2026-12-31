@@ -1,0 +1,65 @@
+{
+ "identity": {
+  "name": "Spirit of the Swamp Airboat Rides",
+  "category": "Airboat tour operator",
+  "website": "https://spiritoftheswamp.com/",
+  "phone": "+3216896893",
+  "email": "info@spiritoftheswamp.com",
+  "address": "2830 Neptune Road, Kissimmee, Florida, 34744, US",
+  "description": "Discover the best airboat swamp tours in Kissimmee, FL! Our private and public airboat rides offer stunning wildlife views near Orlando, FL. Book your adventure!"
+ },
+ "offerings": [
+  {
+   "name": "private, public, and large-group airboat rides with wildlife/ecology descriptions and guide headsets",
+   "price": null
+  }
+ ],
+ "doors": {
+  "main": "https://nostlink.duckdns.org/demo/spirit-of-the-swamp-airboat-rides/",
+  "book": "https://nostlink.duckdns.org/demo/spirit-of-the-swamp-airboat-rides/book.html",
+  "caller": "https://caller.nostlink.duckdns.org/?npub=npub14nmdz3kq6czs4pgv9uuuwsgddm6dk0040njeayfl7ard02ufnv2qxz345m&company=spirit-of-the-swamp-airboat-rides&name=Spirit%20of%20the%20Swamp%20Airboat%20Rides&auto=1",
+  "phone_page": "https://phone.nostlink.duckdns.org/?company=spirit-of-the-swamp-airboat-rides&npub=npub14nmdz3kq6czs4pgv9uuuwsgddm6dk0040njeayfl7ard02ufnv2qxz345m",
+  "mesh_page": "https://mesh.nostlink.duckdns.org/?company=spirit-of-the-swamp-airboat-rides&npub=npub14nmdz3kq6czs4pgv9uuuwsgddm6dk0040njeayfl7ard02ufnv2qxz345m",
+  "directory": "https://directory.nostlink.duckdns.org/",
+  "mesh": {
+   "url": "https://mesh.nostlink.duckdns.org/?company=spirit-of-the-swamp-airboat-rides&npub=npub14nmdz3kq6czs4pgv9uuuwsgddm6dk0040njeayfl7ard02ufnv2qxz345m",
+   "relay": "wss://relay.nostlink.duckdns.org",
+   "npub": "npub14nmdz3kq6czs4pgv9uuuwsgddm6dk0040njeayfl7ard02ufnv2qxz345m",
+   "pubkey_hex": "acf6d146c0d6050a850c2f39c7410d6ef4db3df57ce59e913ff746d7ab899b14"
+  },
+  "identity": {
+   "npub": "npub14nmdz3kq6czs4pgv9uuuwsgddm6dk0040njeayfl7ard02ufnv2qxz345m",
+   "pubkey_hex": "acf6d146c0d6050a850c2f39c7410d6ef4db3df57ce59e913ff746d7ab899b14",
+   "relay": "wss://relay.nostlink.duckdns.org"
+  }
+ },
+ "claims": 263,
+ "status": "draft-unclaimed-demo",
+ "price": null,
+ "agent": {
+  "voice": null,
+  "greeting": "Hi, thanks for calling Spirit of the Swamp Airboat Rides. How can I help?",
+  "escalation": {
+   "phone": "+3216896893",
+   "email": "info@spiritoftheswamp.com"
+  },
+  "booking": {
+   "confirmed": false,
+   "url": null,
+   "backend": null
+  },
+  "palette": [
+   "#d00506",
+   "#628b61",
+   "#2e5c39",
+   "#e6f0dc",
+   "#00d084",
+   "#7bdcb5"
+  ]
+ },
+ "version": 1,
+ "prev_hash": "fc5b343aacf0b051f436340cbead983ec2bd2945870ee2adeebbb030dca1a9f6",
+ "hash": "2b6fd00a7027024c3e983473e5f1c707c2cd82b4f394db66b9a2e13b6258a934",
+ "acting_hash": "e01966281c36e3342209d705a099ed4aa0e52ea8a0fd32abde72d7f8753a3345",
+ "manifest_hash": "2b6fd00a7027024c3e983473e5f1c707c2cd82b4f394db66b9a2e13b6258a934"
+}

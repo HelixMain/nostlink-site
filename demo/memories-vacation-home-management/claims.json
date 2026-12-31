@@ -1,0 +1,3936 @@
+{
+  "url": "https://www.trymemories.com/",
+  "record_hash": "sha256:53c3206f1c470d0eb3217bef9382f9db99eb22a73e2787fed53df14ae707c5c9",
+  "content_hash": "sha256:d70648034712b841d0ece1919239de4086a815fc13fca3f3b59319423c018a84",
+  "claims": [
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": null,
+        "viewport": true,
+        "images": 12,
+        "images_with_alt_attr": 12,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 0,
+        "landmarks": 4
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": null,
+        "viewport": true,
+        "images": 2,
+        "images_with_alt_attr": 2,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 0,
+        "landmarks": 4
+      },
+      "source_url": "https://www.trymemories.com/dynamic-pricing",
+      "fetched_at": "2026-12-30T02:29:55.931181+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": null,
+        "viewport": true,
+        "images": 2,
+        "images_with_alt_attr": 2,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 0,
+        "landmarks": 5
+      },
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": null,
+        "viewport": true,
+        "images": 3,
+        "images_with_alt_attr": 2,
+        "alt_coverage_pct": 66.7,
+        "aria_labels": 0,
+        "landmarks": 5
+      },
+      "source_url": "https://www.trymemories.com/contact-us",
+      "fetched_at": "2026-12-30T02:29:51.808564+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": null,
+        "viewport": true,
+        "images": 5,
+        "images_with_alt_attr": 3,
+        "alt_coverage_pct": 60.0,
+        "aria_labels": 0,
+        "landmarks": 4
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": null,
+        "viewport": true,
+        "images": 8,
+        "images_with_alt_attr": 8,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 0,
+        "landmarks": 4
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Join Our Family!"
+      },
+      "source_url": "https://www.trymemories.com/contact-us",
+      "fetched_at": "2026-12-30T02:29:51.808564+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Joining Memories is easy! Say goodbye to stress, as managing your property has never been more convenient."
+      },
+      "source_url": "https://www.trymemories.com/contact-us",
+      "fetched_at": "2026-12-30T02:29:51.808564+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Luxury Services for Your Guests"
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Maximize Your Vacation Home Revenue with Memories Vacation Home Management LLC"
+      },
+      "source_url": "https://www.trymemories.com/dynamic-pricing",
+      "fetched_at": "2026-12-30T02:29:55.931181+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/dynamic-pricing"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Memories Vacation Homes LLC"
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Transparent, Honest and Profitable Full-Service Property Management."
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Videos"
+      },
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "We Take Care of Everything."
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Children's Privacy"
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "\"AS IS\" and \"AS AVAILABLE\" Disclaimer"
+      },
+      "source_url": "https://www.trymemories.com/terms",
+      "fetched_at": "2026-12-30T02:29:58.165633+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Acknowledgment"
+      },
+      "source_url": "https://www.trymemories.com/terms",
+      "fetched_at": "2026-12-30T02:29:58.165633+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "CCPA Notice"
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Changes to These Terms and Conditions"
+      },
+      "source_url": "https://www.trymemories.com/terms",
+      "fetched_at": "2026-12-30T02:29:58.165633+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Changes to the Privacy Policy"
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Consent to SMS Communication"
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Contact Us"
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Cookies"
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Data Collection and Use"
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Definitions"
+      },
+      "source_url": "https://www.trymemories.com/terms",
+      "fetched_at": "2026-12-30T02:29:58.165633+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Discover Memories Vacation Home Management:"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Disputes Resolution"
+      },
+      "source_url": "https://www.trymemories.com/terms",
+      "fetched_at": "2026-12-30T02:29:58.165633+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "GDPR Notice"
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Governing Law"
+      },
+      "source_url": "https://www.trymemories.com/terms",
+      "fetched_at": "2026-12-30T02:29:58.165633+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Guest Screening"
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Limitation of Liability"
+      },
+      "source_url": "https://www.trymemories.com/terms",
+      "fetched_at": "2026-12-30T02:29:58.165633+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Links to Other Websites"
+      },
+      "source_url": "https://www.trymemories.com/terms",
+      "fetched_at": "2026-12-30T02:29:58.165633+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Memories Create Memories with the people you love!"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Memories Named Spring 2025 Market Leader in Vacation Rental Management by Comparent"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Need to stay up to date?"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Redy to get started?"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Round-the-Clock Support"
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Servicing Central, West and South Florida Markets!"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Severability and Waiver"
+      },
+      "source_url": "https://www.trymemories.com/terms",
+      "fetched_at": "2026-12-30T02:29:58.165633+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Termination"
+      },
+      "source_url": "https://www.trymemories.com/terms",
+      "fetched_at": "2026-12-30T02:29:58.165633+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Updated: 10/13/2024"
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Use & Disclosure of Collected Information"
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "We aim to provide unparalleled services for your guests to ensure a memorable vacation experience."
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Welcome Packages for Guests"
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Why Dynamic Pricing Matters?"
+      },
+      "source_url": "https://www.trymemories.com/dynamic-pricing",
+      "fetched_at": "2026-12-30T02:29:55.931181+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/dynamic-pricing"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Your Rights"
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "If you're located in the Orlando area, we can arrange a visit to your property to discuss its specific requirements. If you live overseas, don't worry, you are not alone. Many of our owners reside outside of the United States. We can schedule a call or video call to determine if our services align with your needs. If you are transferring to us from another management company we will handle the entire process, collect keys, supplies etc."
+      },
+      "source_url": "https://www.trymemories.com/contact-us",
+      "fetched_at": "2026-12-30T02:29:51.808564+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Modern 4-Bedroom Townhome in Orlando's Regal Palms | Your Dream Getaway!"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=3",
+      "fetched_at": "2026-12-30T02:30:01.713684+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=3"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "About"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Airbnb in Daytona Beach Shores"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=8",
+      "fetched_at": "2026-12-30T02:30:06.876119+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Categories"
+      },
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Contact Us"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Dream Stay in Champions Gate | 4-Bed, 3-Bath Luxury Rental"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=3",
+      "fetched_at": "2026-12-30T02:30:01.713684+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=3"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Elegant 2-Bedroom Townhome in Champions Gate | Perfect Orlando Vacation Getaway!"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=2",
+      "fetched_at": "2026-12-30T02:30:00.494050+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=2"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Enclaves at Festival"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=6",
+      "fetched_at": "2026-12-30T02:30:04.682817+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=6"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Epic Family Vacation Home Rental in Florida | Infinity Pool, Movie Theater & Bay Views"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=3",
+      "fetched_at": "2026-12-30T02:30:01.713684+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=3"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Fiesta Key, Kissimmee"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=6",
+      "fetched_at": "2026-12-30T02:30:04.682817+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=6"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Financial Goals"
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Guest Services"
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Home Design"
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Inside a Dream Vacation Home at Solara Resort | 4BR, 4.5BA Modern Retreat"
+      },
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Just 7 Miles from Disney! | Stunning 5BR Home with Private Theater"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=4",
+      "fetched_at": "2026-12-30T02:30:02.799013+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=4"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Latest Post"
+      },
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Live in Bikini Bottom! SpongeBob Themed Studio Near Disney"
+      },
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Luxury 5BR Home in Solterra Resort | Private Pool & Family-Friendly"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=3",
+      "fetched_at": "2026-12-30T02:30:01.713684+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=3"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Luxury Family Escape | 7-Bed Vacation Home Minutes from Disney"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=3",
+      "fetched_at": "2026-12-30T02:30:01.713684+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=3"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Luxury Guesthouse Getaway | Brand-New Florida Retreat by the Lake!"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=2",
+      "fetched_at": "2026-12-30T02:30:00.494050+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=2"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Luxury Townhome Getaway in Champions Gate | Stylish 3-Bed Retreat in Festival Community"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=5",
+      "fetched_at": "2026-12-30T02:30:03.730955+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=5"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Maximize Your Earnings with Memories Vacation Home Management LLC"
+      },
+      "source_url": "https://www.trymemories.com/dynamic-pricing",
+      "fetched_at": "2026-12-30T02:29:55.931181+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/dynamic-pricing"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Modern Condo Getaway in Windsor Palms | 3 Bed, 2 Bath Tour"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=5",
+      "fetched_at": "2026-12-30T02:30:03.730955+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=5"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Partnerships"
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Peaceful Family Retreat Just 1.5 Miles from Disney | Crestwynd Bay Townhome"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=2",
+      "fetched_at": "2026-12-30T02:30:00.494050+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=2"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Peaceful Getaway in Providence Golf Resort | Vacation Rental"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=5",
+      "fetched_at": "2026-12-30T02:30:03.730955+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=5"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Poinciana Village"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=6",
+      "fetched_at": "2026-12-30T02:30:04.682817+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=6"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Popular Posts"
+      },
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Powerful Data-Driven Algorithms"
+      },
+      "source_url": "https://www.trymemories.com/dynamic-pricing",
+      "fetched_at": "2026-12-30T02:29:55.931181+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/dynamic-pricing"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Powerfull Marketing Strategies"
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Pricing your Home"
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Professional Photography & Videography"
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Property Care"
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Providence Golf Resort"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=7",
+      "fetched_at": "2026-12-30T02:30:05.818808+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=7"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Quick Links"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Reach out and see if we are the right fit for your Vacation Home!"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Relax & Unwind in This Florida Waterfront Home | Pool, Patio & Canal Access!"
+      },
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Relax & Unwind in This Gorgeous Windsor at Westside Home"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=5",
+      "fetched_at": "2026-12-30T02:30:03.730955+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=5"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Relax in Style! 6BR Pool Home with Golf Views | Southern Dunes Resort"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=2",
+      "fetched_at": "2026-12-30T02:30:00.494050+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=2"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Reporting & Financials"
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Reunion Resort"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=7",
+      "fetched_at": "2026-12-30T02:30:05.818808+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=7"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Rolling Hills, West Kissimmee"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=7",
+      "fetched_at": "2026-12-30T02:30:05.818808+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=7"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Seemless Start"
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Serene Getaway in Paseo Resort | Semi-Private Pool & Luxury Amenities"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=3",
+      "fetched_at": "2026-12-30T02:30:01.713684+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=3"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Solterra Resort"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=6",
+      "fetched_at": "2026-12-30T02:30:04.682817+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=6"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Spacious 3BR Townhome Minutes from Disney | Perfect Family Getaway!"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=2",
+      "fetched_at": "2026-12-30T02:30:00.494050+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=2"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Stay Minutes from Disney! Cozy 3BR Townhome in Emerald Island Resort"
+      },
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Stay in Style at Windsor Island Resort | 5BR Villa with Pool + Avengers Game Room"
+      },
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Storey Lake Townhome"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=6",
+      "fetched_at": "2026-12-30T02:30:04.682817+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=6"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Stylish New Townhome Tour | 3BR Family Getaway Near Disney"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=4",
+      "fetched_at": "2026-12-30T02:30:02.799013+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=4"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "The Dales at West Haven"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=7",
+      "fetched_at": "2026-12-30T02:30:05.818808+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=7"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "The Villas at Laguna Bay UNIT 22"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=7",
+      "fetched_at": "2026-12-30T02:30:05.818808+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=7"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Townhome at Festiva Resort"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=6",
+      "fetched_at": "2026-12-30T02:30:04.682817+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=6"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Ultimate Family Getaway at Windsor at Westside | Private Pool, Themed Rooms & Resort Fun!"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=5",
+      "fetched_at": "2026-12-30T02:30:03.730955+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=5"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Unique Pricing for Your Home"
+      },
+      "source_url": "https://www.trymemories.com/dynamic-pricing",
+      "fetched_at": "2026-12-30T02:29:55.931181+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/dynamic-pricing"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Vacation Home in Daytona Beach Shores"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=8",
+      "fetched_at": "2026-12-30T02:30:06.876119+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Vacation Rental Studio in Daytona Beach"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=8",
+      "fetched_at": "2026-12-30T02:30:06.876119+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "We provide comprehensive solutions for managing your vacation home. Our services encompass a wide range of aspects, including marketing, bookings, guest services, and maintenance. With our expert team on hand, you can trust that all aspects of your home management will be handled efficiently and effectively"
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Welcome to our Vacation Home in Daytona Beach"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=8",
+      "fetched_at": "2026-12-30T02:30:06.876119+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Welcome to our Vacation Home in Daytona Beach Shores"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=8",
+      "fetched_at": "2026-12-30T02:30:06.876119+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Welcome to our townhome, ideal for families or groups seeking a relaxing memorable getaway!"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=5",
+      "fetched_at": "2026-12-30T02:30:03.730955+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=5"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Welcome to out Vacation Home In Daytona"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=8",
+      "fetched_at": "2026-12-30T02:30:06.876119+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Your Disney Retreat Awaits | 3BR Luxury Vacation Home Tour"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=4",
+      "fetched_at": "2026-12-30T02:30:02.799013+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=4"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Your Dream Getaway! 4BR, 2BA Home in Exclusive Gated Community"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=2",
+      "fetched_at": "2026-12-30T02:30:00.494050+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=2"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Your Home Away from Home | 3BR Vacation Rental in Kissimmee"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=4",
+      "fetched_at": "2026-12-30T02:30:02.799013+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=4"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Your Ideal Escape Awaits | Quiet & Modern 3BR Vacation Home"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=4",
+      "fetched_at": "2026-12-30T02:30:02.799013+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=4"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Your Ideal Orlando Escape | Elegant 3BR Windsor Palms Condo"
+      },
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Your Perfect Getaway Starts Here | Kissimmee Vacation Home Rental"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=4",
+      "fetched_at": "2026-12-30T02:30:02.799013+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=4"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Ypsonas, Limassol!"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=7",
+      "fetched_at": "2026-12-30T02:30:05.818808+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=7"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "(321) 499-9292 Contact us Owners Portal Home Our Homes Videos Services Seamless startup Full-Service Management Professional Marketing Property Care Guest Services Dynamic Pricing Reporting and Financial Pricing Realtor Referral Program \u2192 Join Us (321) 499-9292 Contact us Owners Portal SEE HOW MUCH YOUR HOME COULD EARN We are proud to announce that Memories has been recognized as a Market Leader in Vacation Rental Management for Spring 2025 by Comparent. This prestigious award reflects our unwavering commitment to excellence, client satisfaction, \r\n                    and industry leadership. ",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "(321) 499-9292 Contact us Owners Portal Home Our Homes Videos Services Seamless startup Full-Service Management Professional Marketing Property Care Guest Services Dynamic Pricing Reporting and Financial Pricing Realtor Referral Program \u2192 Join Us (321) 499-9292 Contact us Owners Portal Alberto Nikodimov First name * Last name * Email address * Phone Number * Vacation home address Zip/postal code City Resort Select Resort Championsgate Resort Compass Bay Resort Ecore at Reunion Resort Festival Resort Reunion Resort Solara Resort Solterra Resort Sonoma Resort Storey Lake Resort Summerville Resor",
+      "source_url": "https://www.trymemories.com/contact-us",
+      "fetched_at": "2026-12-30T02:29:51.808564+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "(321) 499-9292 Contact us Owners Portal Home Our Homes Videos Services Seamless startup Full-Service Management Professional Marketing Property Care Guest Services Dynamic Pricing Reporting and Financial Pricing Realtor Referral Program \u2192 Join Us (321) 499-9292 Contact us Owners Portal Say goodbye to the stress of vacation home ownership with Memories Vacation Home Management LLC. Joining our family is simple and straightforward. Allow us to handle all the details, so you can sit back and relax. Our comprehensive approach covers all the necessary steps to get your vacation home ready for guest",
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "(321) 499-9292 Contact us Owners Portal Home Our Homes Videos Services Seamless startup Full-Service Management Professional Marketing Property Care Guest Services Dynamic Pricing Reporting and Financial Pricing Realtor Referral Program \u2192 Join Us (321) 499-9292 Contact us Owners Portal Our dedicated team offers 5-star customer service, managing every aspect of your guests' reservations with ease. We provide smooth check-in and are always available for live phone and email support. Our additional services, welcome packages , selling attraction tickets, setting up Christmas trees & Halloween Dec",
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "(321) 499-9292 Contact us Owners Portal Home Our Homes Videos Services Seamless startup Full-Service Management Professional Marketing Property Care Guest Services Dynamic Pricing Reporting and Financial Pricing Realtor Referral Program \u2192 Join Us (321) 499-9292 Contact us Owners Portal We understand the importance of maximizing your vacation home's revenue. That's why we implement a dynamic pricing strategy that closely monitors changes in the market and prices your home accordingly, ensuring that you earn the most money every night. Pricing your vacation home can be a challenging task, as get",
+      "source_url": "https://www.trymemories.com/dynamic-pricing",
+      "fetched_at": "2026-12-30T02:29:55.931181+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/dynamic-pricing"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "(321) 499-9292 Contact us Owners Portal Home Our Homes Videos Services Seamless startup Full-Service Management Professional Marketing Property Care Guest Services Dynamic Pricing Reporting and Financial Pricing Realtor Referral Program \u2192 Join Us (321) 499-9292 Contact us Owners Portal Privacy & Cookie use policy Privacy Policy & Cookies Welcome to our booking platform (the \u201cPlatform\u201d or \u201cWe\u201d). The Platform allows guests or tenants to perform online booking or reservations of properties and rooms (the \"Service\"). This privacy policy (the \u201cPolicy\u201d) outlines our privacy practices with respect to",
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "(321) 499-9292 Contact us Owners Portal Home Our Homes Videos Services Seamless startup Full-Service Management Professional Marketing Property Care Guest Services Dynamic Pricing Reporting and Financial Pricing Realtor Referral Program \u2192 Join Us (321) 499-9292 Contact us Owners Portal Terms & Conditions Terms & Conditions Welcome to our booking platform! Please read these terms and conditions carefully before using Our service. Affiliate means an entity that controls, is controlled by or is under common control with a party, where \"control\" means ownership of 50% or more of the shares, equity",
+      "source_url": "https://www.trymemories.com/terms",
+      "fetched_at": "2026-12-30T02:29:58.165633+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "(321) 499-9292 Contact us Owners Portal Home Our Homes Videos Services Seamless startup Full-Service Management Professional Marketing Property Care Guest Services Dynamic Pricing Reporting and Financial Pricing Realtor Referral Program \u2192 Join Us (321) 499-9292 Contact us Owners Portal Vacation Rental Properties Vacation Rental Properties Vacation Rental Properties Vacation Rental Properties Vacation Rental Properties Vacation Rental Properties \u00ab 1 2 3 4 5 6 7 8 9 10 \u00bb Informational 2 Vacation Rental Properties 59 Welcome to Memories Vacation Home Management LLC 1/12/2023 5:47:33 PM The Ritz C",
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "(321) 499-9292 Contact us Owners Portal Home Our Homes Videos Services Seamless startup Full-Service Management Professional Marketing Property Care Guest Services Dynamic Pricing Reporting and Financial Pricing Realtor Referral Program \u2192 Join Us (321) 499-9292 Contact us Owners Portal Vacation Rental Properties Vacation Rental Properties Vacation Rental Properties Vacation Rental Properties Vacation Rental Properties Vacation Rental Properties \u00ab 1 2 3 4 5 6 7 8 9 10 11 \u00bb Informational 2 Vacation Rental Properties 59 Welcome to Memories Vacation Home Management LLC 1/12/2023 5:47:33 PM The Rit",
+      "source_url": "https://www.trymemories.com/blog?page=6",
+      "fetched_at": "2026-12-30T02:30:04.682817+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "doors.booking",
+      "value": "https://memories.guestybookings.com",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "external link containing 'book'",
+      "confidence": 0.45,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.facebook.com/profile.php",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link to facebook",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.instagram.com/memoriesvacationhomes/",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link to instagram",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.youtube.com/@memoriesvacationhomes",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link to youtube",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.youtube.com/UWk52qznnNQ",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link to youtube",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://www.trymemories.com/"
+      ]
+    },
+    {
+      "field": "doors.social_profile",
+      "value": {
+        "platform": "facebook",
+        "handle": "profile.php",
+        "url": "https://www.facebook.com/profile.php"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "profile link metadata only (facebook not scraped)",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "doors.social_profile",
+      "value": {
+        "platform": "instagram",
+        "handle": "memoriesvacationhomes",
+        "url": "https://www.instagram.com/memoriesvacationhomes/"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "profile link metadata only (instagram not scraped)",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "doors.social_profile",
+      "value": {
+        "platform": "youtube",
+        "handle": "UWk52qznnNQ",
+        "url": "https://www.youtube.com/UWk52qznnNQ"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "profile link metadata only (youtube not scraped)",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://www.trymemories.com/"
+      ]
+    },
+    {
+      "field": "doors.social_profile",
+      "value": {
+        "platform": "youtube",
+        "handle": "memoriesvacationhomes",
+        "url": "https://www.youtube.com/@memoriesvacationhomes"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "profile link metadata only (youtube not scraped)",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "doors.website",
+      "value": "https://www.trymemories.com/",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "canonical/seed origin",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Memories - South Florida Leading Property Management",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "identity.email",
+      "value": "alberto@trymemories.com",
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "identity.email",
+      "value": "contact@trymemories.com",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "identity.name",
+      "value": "TryMemories.com",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:site_name",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "identity.og_description",
+      "value": "Memories - South Florida Leading Property Management",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:description",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Dynamic Pricing | Memories",
+      "source_url": "https://www.trymemories.com/dynamic-pricing",
+      "fetched_at": "2026-12-30T02:29:55.931181+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/dynamic-pricing"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Guest Services | Memories",
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Home | Memories",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Join TryMemories | Memories",
+      "source_url": "https://www.trymemories.com/contact-us",
+      "fetched_at": "2026-12-30T02:29:51.808564+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Privacy Policy | Memories",
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Services | Memories",
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Terms & Conditions | Memories",
+      "source_url": "https://www.trymemories.com/terms",
+      "fetched_at": "2026-12-30T02:29:58.165633+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Videos | List Right Width | Memories",
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "identity.og_type",
+      "value": "article",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:type",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "identity.phone",
+      "value": "(321) 499-9292",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Dynamic Pricing | Memories",
+      "source_url": "https://www.trymemories.com/dynamic-pricing",
+      "fetched_at": "2026-12-30T02:29:55.931181+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/dynamic-pricing"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Guest Services | Memories",
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Home | Memories",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Join TryMemories | Memories",
+      "source_url": "https://www.trymemories.com/contact-us",
+      "fetched_at": "2026-12-30T02:29:51.808564+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Privacy Policy | Memories",
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Services | Memories",
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Terms & Conditions | Memories",
+      "source_url": "https://www.trymemories.com/terms",
+      "fetched_at": "2026-12-30T02:29:58.165633+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Videos | List Right Width | Memories",
+      "source_url": "https://www.trymemories.com/blog",
+      "fetched_at": "2026-12-30T02:29:59.527133+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "personas.items",
+      "value": {
+        "persona": "families"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=5",
+      "fetched_at": "2026-12-30T02:30:07.583249+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "Welcome to our townhome, ideal for families or groups seeking a relaxing memorable getaw",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.trymemories.com/blog?page=5"
+      ]
+    },
+    {
+      "field": "personas.items",
+      "value": {
+        "persona": "family-friendly"
+      },
+      "source_url": "https://www.trymemories.com/blog?page=3",
+      "fetched_at": "2026-12-30T02:30:07.583249+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "5BR Home in Solterra Resort | Private Pool & Family-Friendly",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.trymemories.com/blog?page=3"
+      ]
+    },
+    {
+      "field": "personas.items",
+      "value": {
+        "persona": "guests"
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:30:07.583249+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "Welcome Packages for Guests",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "services.items",
+      "value": {
+        "service": "booking"
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:30:07.583249+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "licy Privacy Policy & Cookies Welcome to our booking platform (the \u201cPlatform\u201d or \u201cWe\u201d). The Platf",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "services.items",
+      "value": {
+        "service": "reservations"
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:30:07.583249+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "rvice, managing every aspect of your guests' reservations with ease. We provide smooth check-in and ar",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "services.items",
+      "value": {
+        "service": "support"
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:30:07.583249+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "Round-the-Clock Support",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "site.robots",
+      "value": {
+        "loaded": false,
+        "sitemaps_declared": 0,
+        "disallow_rules": 0,
+        "allow_rules": 0
+      },
+      "source_url": "https://www.trymemories.com/robots.txt",
+      "fetched_at": "2026-12-30T02:30:06.886226+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "robots.txt rule counts (content not copied)",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/robots.txt"
+      ]
+    },
+    {
+      "field": "site.sitemap",
+      "value": {
+        "docs": [],
+        "urls_found": 0,
+        "lastmod_earliest": null,
+        "lastmod_latest": null
+      },
+      "source_url": "https://www.trymemories.com/sitemap.xml",
+      "fetched_at": "2026-12-30T02:30:06.886226+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "sitemap documents + lastmod range",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/sitemap.xml"
+      ]
+    },
+    {
+      "field": "visual.favicon",
+      "value": {
+        "url": "https://www.trymemories.com/Content/img/logonotext.png",
+        "rel": "shortcut icon",
+        "sizes": null,
+        "type": "image/png"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=shortcut icon sizes=None",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "visual.icon",
+      "value": "https://www.trymemories.com/Content/img/logonotext.png",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=shortcut icon",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.trymemories.com/Content/img/icons/home/bulb-1.svg",
+        "alt": "Icon"
+      },
+      "source_url": "https://www.trymemories.com/services",
+      "fetched_at": "2026-12-30T02:29:54.005660+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/services"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.trymemories.com/Content/img/logo.png",
+        "alt": "TryMemories"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.trymemories.com/Content/img/mix/job1.jpg",
+        "alt": "..."
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.trymemories.com/Content/img/mix/job2.jpg",
+        "alt": "..."
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.trymemories.com/Content/img/mix/job3.jpg",
+        "alt": "..."
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.trymemories.com/Content/img/mix/job4.jpg",
+        "alt": "..."
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.trymemories.com/Content/img/mix/job5.jpg",
+        "alt": "..."
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.trymemories.com/Content/img/mix/job6.jpg",
+        "alt": "..."
+      },
+      "source_url": "https://www.trymemories.com/guest-services",
+      "fetched_at": "2026-12-30T02:29:54.982939+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/guest-services"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.trymemories.com/Content/img/uploads/PageVideo-_8e80f476-c748-40c0-8a74-7b4088205f19.jpg",
+        "alt": "TryMemories"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.trymemories.com/content/img/logonotext.png",
+        "alt": "Memories"
+      },
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "visual.logo_candidate",
+      "value": "https://www.trymemories.com/Content/img/logo.png",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt='TryMemories'",
+      "confidence": 0.65,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "visual.logo_candidate",
+      "value": "https://www.trymemories.com/content/img/logonotext.png",
+      "source_url": "https://www.trymemories.com/",
+      "fetched_at": "2026-12-30T02:29:50.561048+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt='Memories'",
+      "confidence": 0.65,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.trymemories.com/",
+        "https://www.trymemories.com/contact-us",
+        "https://www.trymemories.com/about-us",
+        "https://www.trymemories.com/services",
+        "https://www.trymemories.com/guest-services",
+        "https://www.trymemories.com/dynamic-pricing",
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms",
+        "https://www.trymemories.com/blog",
+        "https://www.trymemories.com/blog?page=2",
+        "https://www.trymemories.com/blog?page=3",
+        "https://www.trymemories.com/blog?page=4",
+        "https://www.trymemories.com/blog?page=5",
+        "https://www.trymemories.com/blog?page=6",
+        "https://www.trymemories.com/blog?page=7",
+        "https://www.trymemories.com/blog?page=8"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#1a73e8",
+        "occurrences": 1
+      },
+      "source_url": "https://www.trymemories.com/privacy-policy",
+      "fetched_at": "2026-12-30T02:29:57.096226+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.trymemories.com/privacy-policy",
+        "https://www.trymemories.com/terms"
+      ]
+    },
+    {
+      "field": "voice.tone",
+      "value": {
+        "tones": [
+          "playful",
+          "premium",
+          "warm/family"
+        ],
+        "markers": {
+          "warm/family": "5BR Home in Solterra Resort | Private Pool & Family-Friendly",
+          "premium": "Luxury Services for Your Guests",
+          "playful": "stside | Private Pool, Themed Rooms & Resort Fun!"
+        }
+      },
+      "source_url": "https://www.trymemories.com/blog?page=3",
+      "fetched_at": "2026-12-30T02:30:07.583249+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "5BR Home in Solterra Resort | Private Pool & Family-Friendly",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.trymemories.com/blog?page=3"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "primary_picks": {
+    "identity.email": {
+      "primary_suggested": "contact@trymemories.com",
+      "status": "suggested-owner-confirms",
+      "candidates": [
+        {
+          "value": "contact@trymemories.com",
+          "score": 49.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 16,
+          "source_url": "https://www.trymemories.com/",
+          "evidence": "visible page text"
+        },
+        {
+          "value": "alberto@trymemories.com",
+          "score": 39.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 2,
+          "source_url": "https://www.trymemories.com/privacy-policy",
+          "evidence": "visible page text"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    },
+    "identity.phone": {
+      "primary_suggested": "(321) 499-9292",
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": "(321) 499-9292",
+          "score": 49.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 16,
+          "source_url": "https://www.trymemories.com/",
+          "evidence": "visible page text"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    }
+  },
+  "nulls": [
+    "identity.address",
+    "identity.hours",
+    "offers.items",
+    "policies.allergen",
+    "doors.ordering"
+  ],
+  "owner_questions": [
+    "Multiple identity.email values (all may be true) \u2014 confirm primary; suggested: contact@trymemories.com | alternates: alberto@trymemories.com",
+    "identity.address not found in public sources \u2014 owner to supply or confirm null.",
+    "identity.hours not found in public sources \u2014 owner to supply or confirm null.",
+    "offers.items not found in public sources \u2014 owner to supply or confirm null.",
+    "policies.allergen not found in public sources \u2014 owner to supply or confirm null.",
+    "doors.ordering not found in public sources \u2014 owner to supply or confirm null.",
+    "taxonomy.category not classified from evidence \u2014 owner to supply."
+  ],
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 16,
+    "sitemap_urls_found": 0,
+    "internal_links_discovered": 81,
+    "raw_claims": 610,
+    "merged_claims": 182,
+    "deduped": 435,
+    "coverage_pct": 47.1,
+    "conflicts": 0,
+    "critical_nulls": 5,
+    "warnings": [
+      "page cap 16 reached with 65 URLs still queued \u2014 raise --max-pages to gather more",
+      "5 critical fields null after full gather"
+    ]
+  },
+  "quality": {
+    "score": 72.5,
+    "grade": "B",
+    "weights": {
+      "completeness": 0.35,
+      "evidence": 0.3,
+      "conflict": 0.15,
+      "freshness": 0.2
+    },
+    "completeness": 46.0,
+    "evidence": 71.2,
+    "conflict": 100.0,
+    "freshness": 100.0,
+    "detail": {
+      "core_coverage_pct": 47.1,
+      "critical_filled": "4/9",
+      "critical_nulls": [
+        "identity.address",
+        "identity.hours",
+        "offers.items",
+        "policies.allergen",
+        "doors.ordering"
+      ],
+      "claims": 182,
+      "claims_with_evidence_pct": 100.0,
+      "multi_source_pct": 26.4,
+      "avg_source_rank": 26.4,
+      "avg_confidence": 0.673,
+      "taxonomy": null,
+      "taxonomy_confidence": 0.0,
+      "taxonomy_margin": null,
+      "conflicts": 0,
+      "stale_claims": 0,
+      "enrichment_fields": 9,
+      "enrichment_tracked": 24
+    },
+    "note": "draft score = what the scrape proved; owner confirm is the truth gate, quality is the triage signal"
+  }
+}

@@ -1,0 +1,60 @@
+{
+ "identity": {
+  "name": "Memories Vacation Home Management",
+  "category": "Vacation-rental management company",
+  "website": "https://www.trymemories.com/",
+  "phone": "(321) 499-9292",
+  "email": "alberto@trymemories.com",
+  "address": "5245 W Irlo Bronson Memorial Hwy, Kissimmee, FL 34746",
+  "description": "Memories - South Florida Leading Property Management"
+ },
+ "offerings": [
+  {
+   "name": "owner-facing vacation-home management lead path; Join Us and Get in Touch paths",
+   "price": null
+  }
+ ],
+ "doors": {
+  "main": "https://nostlink.duckdns.org/demo/memories-vacation-home-management/",
+  "book": "https://nostlink.duckdns.org/demo/memories-vacation-home-management/book.html",
+  "caller": "https://caller.nostlink.duckdns.org/?npub=npub1gslq62dul8efrrwhpu8f86pdpw9g6wc2fqagl2923tdhfpey836qvtu9dh&company=memories-vacation-home-management&name=Memories%20Vacation%20Home%20Management&auto=1",
+  "phone_page": "https://phone.nostlink.duckdns.org/?company=memories-vacation-home-management&npub=npub1gslq62dul8efrrwhpu8f86pdpw9g6wc2fqagl2923tdhfpey836qvtu9dh",
+  "mesh_page": "https://mesh.nostlink.duckdns.org/?company=memories-vacation-home-management&npub=npub1gslq62dul8efrrwhpu8f86pdpw9g6wc2fqagl2923tdhfpey836qvtu9dh",
+  "directory": "https://directory.nostlink.duckdns.org/",
+  "mesh": {
+   "url": "https://mesh.nostlink.duckdns.org/?company=memories-vacation-home-management&npub=npub1gslq62dul8efrrwhpu8f86pdpw9g6wc2fqagl2923tdhfpey836qvtu9dh",
+   "relay": "wss://relay.nostlink.duckdns.org",
+   "npub": "npub1gslq62dul8efrrwhpu8f86pdpw9g6wc2fqagl2923tdhfpey836qvtu9dh",
+   "pubkey_hex": "443e0d29bcf9f2918dd70f0e93e82d0b8a8d3b0a483a8fa8aa8adb7487243c74"
+  },
+  "identity": {
+   "npub": "npub1gslq62dul8efrrwhpu8f86pdpw9g6wc2fqagl2923tdhfpey836qvtu9dh",
+   "pubkey_hex": "443e0d29bcf9f2918dd70f0e93e82d0b8a8d3b0a483a8fa8aa8adb7487243c74",
+   "relay": "wss://relay.nostlink.duckdns.org"
+  }
+ },
+ "claims": 182,
+ "status": "draft-unclaimed-demo",
+ "price": null,
+ "agent": {
+  "voice": null,
+  "greeting": "Hi, thanks for calling Memories Vacation Home Management. How can I help?",
+  "escalation": {
+   "phone": "(321) 499-9292",
+   "email": "alberto@trymemories.com"
+  },
+  "booking": {
+   "confirmed": false,
+   "url": null,
+   "backend": null
+  },
+  "palette": [
+   "#1a73e8"
+  ]
+ },
+ "version": 1,
+ "prev_hash": "10626887967ee1f52d150d5d484f5a1593d92599c2c11fd31e6a7cbef5678741",
+ "hash": "8993398f939faa915e8c1e36a385f6eabab1bd91176e1c2557df62e2310e99aa",
+ "acting_hash": "fd5d4cef6680089c1b4133f6687e1f08eaa4ec8dde3e7f16dc868756241e832b",
+ "manifest_hash": "8993398f939faa915e8c1e36a385f6eabab1bd91176e1c2557df62e2310e99aa"
+}

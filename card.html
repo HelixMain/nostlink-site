@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NostLink — Public Card</title>
+<meta name="description" content="NostLink public card: AI integration for travel businesses. Plans, grounding policy, and the live auto-call QR.">
+<meta name="theme-color" content="#0B2E35">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/landing.css?v=nostlink-qr-2">
+<style>
+  .card-page { padding: 3rem 0 4rem; }
+  .card-hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(240px, .75fr); gap: 1.5rem; align-items: center; margin: 1.2rem 0 1.5rem; }
+  .card-hero h1 { margin: .2rem 0 .5rem; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.05; letter-spacing: -.04em; }
+  .card-hero .tagline { margin: 0 0 .8rem; color: var(--muted); font-size: 1.06rem; }
+  .card-qr { display: flex; flex-direction: column; align-items: center; gap: .65rem; padding: 1.1rem; border: 1px solid var(--line-2); border-radius: var(--r); background: linear-gradient(135deg, rgba(255,255,255,.07), rgba(255,194,75,.06)); text-align: center; }
+  .card-qr img { width: 198px; height: 198px; padding: 9px; border-radius: 12px; background: #fff; box-shadow: 0 14px 34px rgba(0,0,0,.22); }
+  .card-qr strong { font-size: .9rem; }
+  .card-qr small { color: var(--muted); font-size: .74rem; line-height: 1.45; }
+  .card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+  .card-block { padding: 1.15rem 1.25rem; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); }
+  .card-block h2 { margin: 0 0 .75rem; font-size: 1.05rem; letter-spacing: -.02em; }
+  .card-block p { margin: .35rem 0; color: var(--muted); font-size: .9rem; }
+  .card-plan { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; padding: .68rem 0; border-bottom: 1px solid var(--line); }
+  .card-plan:last-child { border-bottom: 0; }
+  .card-plan strong { font-size: .96rem; }
+  .card-plan span { color: var(--accent-lo); font-weight: 800; white-space: nowrap; }
+  .card-meta { display: flex; flex-wrap: wrap; gap: .45rem; margin: .8rem 0 0; }
+  .card-meta .pill { font-size: .7rem; }
+  .card-link { font-family: var(--mono); font-size: .76rem; line-height: 1.55; word-break: break-all; color: var(--text); text-decoration: underline; text-decoration-color: rgba(255,194,75,.55); text-underline-offset: 3px; }
+  .card-link:hover { color: var(--accent-lo); }
+  .card-cta { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1rem; }
+  .card-note { margin: .8rem 0 0; color: var(--muted-2); font-size: .78rem; }
+  @media (max-width: 760px) {
+    .card-hero, .card-grid { grid-template-columns: 1fr; }
+    .card-hero { text-align: center; }
+    .card-cta { justify-content: center; }
+  }
+</style>
+<link rel="icon" href="https://nostlink.duckdns.org/brand/favicon.ico" sizes="any"><link rel="icon" href="https://nostlink.duckdns.org/brand/logo-mark.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="https://nostlink.duckdns.org/brand/favicon-180.png"><link rel="stylesheet" href="https://nostlink.duckdns.org/brand/brand.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="hdr" class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="/" aria-label="NostLink home">
+      <span class="brand-mark" aria-hidden="true"><img src="https://nostlink.duckdns.org/brand/logo-mark.svg" alt="" width="26" height="26" style="border-radius:6px;vertical-align:middle"></span>
+      <span class="brand-name">NostLink</span>
+    </a>
+    <nav class="nav-desktop" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="mailto:swibe.techgnosis@gmail.com">Email the owner</a>
+      <a class="btn btn-primary btn-sm" href="https://caller.nostlink.duckdns.org/?npub=npub1c3pm7warxh556ljg8lxvylj3gn3lgeransv3w8vk6vwkmp5lcchqczgar9&company=nostlink&name=NostLink&auto=1" rel="noopener">Talk to our agent</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap card-page">
+  <p class="eyebrow">Public card · owner-confirmed business card</p>
+  <div class="card-hero">
+    <div>
+      <h1>NostLink</h1>
+      <p class="tagline">AI integration for travel businesses</p>
+      <p class="lede" style="margin-left:0">Owner-confirmed business card. QR / chat / phone / social agents — grounded, never inventing.</p>
+      <div class="card-meta">
+        <span class="pill pill-ok">public card</span>
+        <span class="pill">card_id dna_nostlink_v1</span>
+        <span class="pill">version 5</span>
+        <span class="pill">status owner-confirmed</span>
+      </div>
+      <div class="card-cta">
+        <a class="btn btn-primary" href="https://caller.nostlink.duckdns.org/?npub=npub1c3pm7warxh556ljg8lxvylj3gn3lgeransv3w8vk6vwkmp5lcchqczgar9&company=nostlink&name=NostLink&auto=1" rel="noopener">Open auto-call page</a>
+        <a class="btn btn-ghost" href="/#pricing">See plans on landing</a>
+      </div>
+    </div>
+    <aside class="card-qr" id="qr" aria-label="Scan to call NostLink">
+      <img src="/qr/nostlink-caller.png" width="198" height="198" alt="QR code to open the NostLink auto-call page on caller.nostlink.duckdns.org">
+      <strong>Scan to call the agent</strong>
+      <small>Opens the canonical auto-call page with the NostLink npub preset.</small>
+    </aside>
+  </div>
+
+  <div class="card-block" style="margin-bottom:1rem">
+    <h2>Canonical auto-call link</h2>
+    <a class="card-link" id="canonicalCallLink" href="https://caller.nostlink.duckdns.org/?npub=npub1c3pm7warxh556ljg8lxvylj3gn3lgeransv3w8vk6vwkmp5lcchqczgar9&company=nostlink&name=NostLink&auto=1" rel="noopener">https://caller.nostlink.duckdns.org/?npub=npub1c3pm7warxh556ljg8lxvylj3gn3lgeransv3w8vk6vwkmp5lcchqczgar9&amp;company=nostlink&amp;name=NostLink&amp;auto=1</a>
+    <p class="card-note">The live auto-call page starts the microphone permission gate and connects to the public-card-grounded NostLink agent. The QR code encodes this exact URL.</p>
+  </div>
+
+  <div class="card-grid">
+    <section class="card-block">
+      <h2>Plans</h2>
+      <div class="card-plan"><strong>Base</strong><span>$100/mo</span></div>
+      <div class="card-plan"><strong>Social</strong><span>$299/mo</span></div>
+      <div class="card-plan"><strong>Avatar/Growth</strong><span>$500/mo</span></div>
+      <div class="card-plan"><strong>Business</strong><span>$1,500/mo</span></div>
+      <div class="card-plan"><strong>Enterprise</strong><span>Custom</span></div>
+      <p class="card-note">Setup $100 / $299 / $500 / $500; first and grandfathered clients get free onboarding. AutoPay saves 5%. Voice minutes 250 / 500 / 1,000 / 2,000 per month; voice overage 25¢ / 20¢ / 15¢ / 12¢ per minute; human overage $1.50/min. Enterprise is custom — contact us, no public price. Anything not confirmed on this card is escalated to the owner.</p>
+    </section>
+
+    <section class="card-block">
+      <h2>Contact</h2>
+      <p><strong>Owner:</strong> <a href="mailto:swibe.techgnosis@gmail.com">swibe.techgnosis@gmail.com</a></p>
+      <p><strong>Website:</strong> <a href="https://nostlink.duckdns.org/">https://nostlink.duckdns.org/</a></p>
+      <p><strong>Agent doors:</strong> QR, chat, phone, and social — grounded, never inventing.</p>
+    </section>
+
+    <section class="card-block">
+      <h2>Grounding policy</h2>
+      <p>If a question is not answered by this card, say you do not have that confirmed and escalate to the owner at swibe.techgnosis@gmail.com. Never invent facts or prices.</p>
+    </section>
+
+    <section class="card-block">
+      <h2>Confirmed facts</h2>
+      <p><strong>About:</strong> NostLink provides AI integration for travel businesses.</p>
+      <p><strong>Agent doors:</strong> NostLink agents cover QR, chat, phone, and social — grounded, never inventing.</p>
+      <p><strong>Plans:</strong> Base $100/mo, Social $299/mo, Avatar/Growth $500/mo, Business $1,500/mo, and Enterprise custom (contact us, no public price). Setup $100/$299/$500/$500, free onboarding for first and grandfathered clients, AutoPay −5%, voice minutes 250/500/1,000/2,000, voice overage 25¢/20¢/15¢/12¢ per minute, human overage $1.50/min.</p>
+    </section>
+  </div>
+
+  <p class="micro" style="margin-top:1.25rem">Public layer only. Missing fields stay unconfirmed. <a href="/">Back to landing</a></p>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <span class="brand-name">NostLink</span>
+      <p class="micro">AI integration for travel businesses.</p>
+    </div>
+    <p class="micro"><a href="/">Landing</a> · <a href="#qr">QR code</a> · <a href="mailto:swibe.techgnosis@gmail.com">Contact</a></p>
+  </div>
+</footer>
+<script src="https://nostlink.duckdns.org/brand/menu.js?v=bug2" defer></script></body>
+</html>

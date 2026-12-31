@@ -1,0 +1,376 @@
+{
+  "url": "https://www.villasatfortuneplace.top/",
+  "record_hash": "sha256:32f4e37b8b9231f67063137159759b9f17d450dfd120e7e4aae4a179ded5b4aa",
+  "content_hash": "sha256:55bf18e594f92531e12f0a8bef08f4e18bd7f350428628e47a7b8c702f2d2b65",
+  "claims": [
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 0,
+        "images_with_alt_attr": 0,
+        "alt_coverage_pct": null,
+        "aria_labels": 2,
+        "landmarks": 3
+      },
+      "source_url": "https://www.villasatfortuneplace.top/",
+      "fetched_at": "2026-12-30T02:30:06.842624+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villasatfortuneplace.top/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "About"
+      },
+      "source_url": "https://www.villasatfortuneplace.top/",
+      "fetched_at": "2026-12-30T02:30:06.842624+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villasatfortuneplace.top/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Villas at Fortune Place Welcome to Kissimmee Enjoy Your Stay Check Prices and Availability home Conveniently located in Kissimmee\u00a0and close to all the excitement of Orlando, Villas at Fortune Place provides a family-friendly setting with an array of amenities.\u00a0The resort offers two- three- or four-bedroom fully furnished apartments with full kitchens, separate living areas, dining areas, and outdoor patios\u00a0connected to a backyard.\u00a0Providing\u00a0fun for a whole family,\u00a0the property\u00a0boasts\u00a0two outdoor pools, a pool fountain, and a hot tub. There are also leisure facilities\u00a0such as children's playgro",
+      "source_url": "https://www.villasatfortuneplace.top/",
+      "fetched_at": "2026-12-30T02:30:06.842624+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villasatfortuneplace.top/"
+      ]
+    },
+    {
+      "field": "doors.website",
+      "value": "https://www.villasatfortuneplace.top/",
+      "source_url": "https://www.villasatfortuneplace.top/",
+      "fetched_at": "2026-12-30T02:30:06.842624+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "canonical/seed origin",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villasatfortuneplace.top/"
+      ]
+    },
+    {
+      "field": "identity.language",
+      "value": "en",
+      "source_url": "https://www.villasatfortuneplace.top/",
+      "fetched_at": "2026-12-30T02:30:06.842624+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villasatfortuneplace.top/"
+      ]
+    },
+    {
+      "field": "identity.name",
+      "value": "Villas at Fortune Place",
+      "source_url": "https://www.villasatfortuneplace.top/",
+      "fetched_at": "2026-12-30T02:30:06.842624+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:site_name",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villasatfortuneplace.top/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "home",
+      "source_url": "https://www.villasatfortuneplace.top/",
+      "fetched_at": "2026-12-30T02:30:06.842624+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villasatfortuneplace.top/"
+      ]
+    },
+    {
+      "field": "identity.og_type",
+      "value": "website",
+      "source_url": "https://www.villasatfortuneplace.top/",
+      "fetched_at": "2026-12-30T02:30:06.842624+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:type",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villasatfortuneplace.top/"
+      ]
+    },
+    {
+      "field": "identity.phone",
+      "value": "+1 407-348-0330",
+      "source_url": "https://www.villasatfortuneplace.top/",
+      "fetched_at": "2026-12-30T02:30:06.842624+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villasatfortuneplace.top/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "website",
+      "source_url": "https://www.villasatfortuneplace.top/",
+      "fetched_at": "2026-12-30T02:30:06.842624+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.villasatfortuneplace.top/"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Villas at Fortune Place",
+      "source_url": "https://www.villasatfortuneplace.top/",
+      "fetched_at": "2026-12-30T02:30:06.842624+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villasatfortuneplace.top/"
+      ]
+    },
+    {
+      "field": "personas.items",
+      "value": {
+        "persona": "family-friendly"
+      },
+      "source_url": "https://www.villasatfortuneplace.top/",
+      "fetched_at": "2026-12-30T02:30:07.503940+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "Orlando, Villas at Fortune Place provides a family-friendly setting with an array of amenities.\u00a0The reso",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.villasatfortuneplace.top/"
+      ]
+    },
+    {
+      "field": "site.robots",
+      "value": {
+        "loaded": true,
+        "sitemaps_declared": 0,
+        "disallow_rules": 3,
+        "allow_rules": 0,
+        "crawl_delay": null
+      },
+      "source_url": "https://www.villasatfortuneplace.top/robots.txt",
+      "fetched_at": "2026-12-30T02:30:06.846723+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "robots.txt rule counts (content not copied)",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villasatfortuneplace.top/robots.txt"
+      ]
+    },
+    {
+      "field": "site.sitemap",
+      "value": {
+        "docs": [
+          "https://www.villasatfortuneplace.top/sitemap.xml"
+        ],
+        "urls_found": 1,
+        "lastmod_earliest": "2025-06-11T07:42:39-08:00",
+        "lastmod_latest": "2025-06-11T07:42:39-08:00"
+      },
+      "source_url": "https://www.villasatfortuneplace.top/sitemap.xml",
+      "fetched_at": "2026-12-30T02:30:06.846723+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "sitemap documents + lastmod range",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villasatfortuneplace.top/sitemap.xml"
+      ]
+    },
+    {
+      "field": "voice.tone",
+      "value": {
+        "tones": [
+          "playful",
+          "warm/family"
+        ],
+        "markers": {
+          "warm/family": "Orlando, Villas at Fortune Place provides a family-friendly setting with an array of amenities.\u00a0The reso",
+          "playful": "or patios\u00a0connected to a backyard.\u00a0Providing\u00a0fun for a whole family,\u00a0the property\u00a0boasts\u00a0two"
+        }
+      },
+      "source_url": "https://www.villasatfortuneplace.top/",
+      "fetched_at": "2026-12-30T02:30:07.503940+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "Orlando, Villas at Fortune Place provides a family-friendly setting with an array of amenities.\u00a0The reso",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.villasatfortuneplace.top/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "primary_picks": {
+    "identity.phone": {
+      "primary_suggested": "+1 407-348-0330",
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": "+1 407-348-0330",
+          "score": 38.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 1,
+          "source_url": "https://www.villasatfortuneplace.top/",
+          "evidence": "visible page text"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    }
+  },
+  "nulls": [
+    "identity.email",
+    "identity.address",
+    "identity.hours",
+    "offers.items",
+    "policies.allergen",
+    "doors.booking",
+    "doors.ordering"
+  ],
+  "owner_questions": [
+    "identity.email not found in public sources \u2014 owner to supply or confirm null.",
+    "identity.address not found in public sources \u2014 owner to supply or confirm null.",
+    "identity.hours not found in public sources \u2014 owner to supply or confirm null.",
+    "offers.items not found in public sources \u2014 owner to supply or confirm null.",
+    "policies.allergen not found in public sources \u2014 owner to supply or confirm null.",
+    "doors.booking not found in public sources \u2014 owner to supply or confirm null.",
+    "doors.ordering not found in public sources \u2014 owner to supply or confirm null.",
+    "taxonomy.category not classified from evidence \u2014 owner to supply."
+  ],
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 1,
+    "sitemap_urls_found": 1,
+    "internal_links_discovered": 1,
+    "raw_claims": 13,
+    "merged_claims": 15,
+    "deduped": 0,
+    "coverage_pct": 29.4,
+    "conflicts": 0,
+    "critical_nulls": 7,
+    "warnings": [
+      "7 critical fields null after full gather"
+    ]
+  },
+  "quality": {
+    "score": 63.0,
+    "grade": "C",
+    "weights": {
+      "completeness": 0.35,
+      "evidence": 0.3,
+      "conflict": 0.15,
+      "freshness": 0.2
+    },
+    "completeness": 26.5,
+    "evidence": 62.5,
+    "conflict": 100.0,
+    "freshness": 100.0,
+    "detail": {
+      "core_coverage_pct": 29.4,
+      "critical_filled": "2/9",
+      "critical_nulls": [
+        "identity.email",
+        "identity.address",
+        "identity.hours",
+        "offers.items",
+        "policies.allergen",
+        "doors.booking",
+        "doors.ordering"
+      ],
+      "claims": 15,
+      "claims_with_evidence_pct": 100.0,
+      "multi_source_pct": 0.0,
+      "avg_source_rank": 22.0,
+      "avg_confidence": 0.763,
+      "taxonomy": null,
+      "taxonomy_confidence": 0.0,
+      "taxonomy_margin": null,
+      "conflicts": 0,
+      "stale_claims": 0,
+      "enrichment_fields": 5,
+      "enrichment_tracked": 24
+    },
+    "note": "draft score = what the scrape proved; owner confirm is the truth gate, quality is the triage signal"
+  }
+}

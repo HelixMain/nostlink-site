@@ -1,0 +1,58 @@
+{
+ "identity": {
+  "name": "Master Vacation Homes",
+  "category": "Vacation-rental and property-management company",
+  "website": "https://mastervacationhomes.com/",
+  "phone": "+14057048865",
+  "email": "contact@mastervacationhomes.com",
+  "address": "2801 N Poinciana Blvd, Kissimmee, FL 34746 (site also mentions Florida, Tennessee, and Georgia locations)",
+  "description": "6-bedroom, 6-bath vacation home at Storey Lake in Kissimmee, FL. Sleeps 18. Managed by Master Vacation Homes."
+ },
+ "offerings": [
+  {
+   "name": "inspected vacation homes, private-pool/themed-home options, 24/7 concierge, English/Portuguese/Spanish support, property-management path",
+   "price": null
+  }
+ ],
+ "doors": {
+  "main": "https://nostlink.duckdns.org/demo/master-vacation-homes/",
+  "book": "https://nostlink.duckdns.org/demo/master-vacation-homes/book.html",
+  "caller": "https://caller.nostlink.duckdns.org/?npub=npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22&company=master-vacation-homes&name=Master%20Vacation%20Homes&auto=1",
+  "phone_page": "https://phone.nostlink.duckdns.org/?company=master-vacation-homes&npub=npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22",
+  "mesh_page": "https://mesh.nostlink.duckdns.org/?company=master-vacation-homes&npub=npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22",
+  "directory": "https://directory.nostlink.duckdns.org/",
+  "mesh": {
+   "url": "https://mesh.nostlink.duckdns.org/?company=master-vacation-homes&npub=npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22",
+   "relay": "wss://relay.nostlink.duckdns.org",
+   "npub": "npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22",
+   "pubkey_hex": "485e0aee7517a81f28034f6e55b89c43d349fdadc3bcfbd8edf5c67da95475dd"
+  },
+  "identity": {
+   "npub": "npub1fp0q4mn4z75p72qrfah9twyug0f5nlddcw70hk8d7hr8m225whwsxdgq22",
+   "pubkey_hex": "485e0aee7517a81f28034f6e55b89c43d349fdadc3bcfbd8edf5c67da95475dd",
+   "relay": "wss://relay.nostlink.duckdns.org"
+  }
+ },
+ "claims": 403,
+ "status": "draft-unclaimed-demo",
+ "price": null,
+ "agent": {
+  "voice": null,
+  "greeting": "Hi, thanks for calling Master Vacation Homes. How can I help?",
+  "escalation": {
+   "phone": "+14057048865",
+   "email": "contact@mastervacationhomes.com"
+  },
+  "booking": {
+   "confirmed": false,
+   "url": null,
+   "backend": null
+  },
+  "palette": null
+ },
+ "version": 1,
+ "prev_hash": "2fa727dc9e675749b20a8d5a30e19d0fccb4488f82e7678d91d448cfaa276b3b",
+ "hash": "7996b047bba9d62a3c1dd5de36a97d348a11b54b7cfad3f5711e80998ccb7f94",
+ "acting_hash": "5b8c8f4338c0f9abf030195addfd78a3e86e35cfcbba1b7e775446560f31f033",
+ "manifest_hash": "7996b047bba9d62a3c1dd5de36a97d348a11b54b7cfad3f5711e80998ccb7f94"
+}

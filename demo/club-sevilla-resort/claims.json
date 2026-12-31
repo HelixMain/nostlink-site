@@ -1,0 +1,3989 @@
+{
+  "url": "https://www.clubsevilla.com/",
+  "record_hash": "sha256:0b275a391248c5cb95c279f0f207c7803a2eb8c23fb0e15b11a1ec3ee772b0a0",
+  "content_hash": "sha256:9725913c4b3db24b2cd0f39ee7a506e76142a8d24838c3f84002307a3f08cf26",
+  "claims": [
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 0,
+        "images_with_alt_attr": 0,
+        "alt_coverage_pct": null,
+        "aria_labels": 0,
+        "landmarks": 0
+      },
+      "source_url": "https://www.clubsevilla.com/ownersdocuments",
+      "fetched_at": "2026-12-30T02:28:19.117208+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 11,
+        "images_with_alt_attr": 11,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 11,
+        "landmarks": 5
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 19,
+        "images_with_alt_attr": 19,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 64,
+        "landmarks": 9
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 2,
+        "images_with_alt_attr": 2,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 5,
+        "landmarks": 5
+      },
+      "source_url": "https://www.clubsevilla.com/members",
+      "fetched_at": "2026-12-30T02:28:16.308798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 28,
+        "images_with_alt_attr": 28,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 36,
+        "landmarks": 6
+      },
+      "source_url": "https://www.clubsevilla.com/gallery",
+      "fetched_at": "2026-12-30T02:28:09.362991+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/gallery"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 3,
+        "images_with_alt_attr": 3,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 5,
+        "landmarks": 5
+      },
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 3,
+        "images_with_alt_attr": 3,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 8,
+        "landmarks": 5
+      },
+      "source_url": "https://www.clubsevilla.com/resort-policies-information",
+      "fetched_at": "2026-12-30T02:28:10.792658+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 5,
+        "images_with_alt_attr": 5,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 6,
+        "landmarks": 5
+      },
+      "source_url": "https://www.clubsevilla.com/management",
+      "fetched_at": "2026-12-30T02:28:14.863918+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 9,
+        "images_with_alt_attr": 9,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 4,
+        "landmarks": 5
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 9,
+        "images_with_alt_attr": 9,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 10,
+        "landmarks": 5
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "About Club Sevilla"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Accommodations"
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "At Club Sevilla"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "CLICK ON MAP TO ENLARGE"
+      },
+      "source_url": "https://www.clubsevilla.com/resort-policies-information",
+      "fetched_at": "2026-12-30T02:28:10.792658+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "CLUB SEVILLA RESORT"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "CLUB SEVILLA"
+      },
+      "source_url": "https://www.clubsevilla.com/management",
+      "fetched_at": "2026-12-30T02:28:14.863918+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Club Sevilla is managed by Osceola Resort Management Company. ORMC fosters a forward thinking management style that brings a spirit of collaboration, innovation, and outstanding service."
+      },
+      "source_url": "https://www.clubsevilla.com/management",
+      "fetched_at": "2026-12-30T02:28:14.863918+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "EXPERIENCE THE HEART OF ORLANDO"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Gallery"
+      },
+      "source_url": "https://www.clubsevilla.com/gallery",
+      "fetched_at": "2026-12-30T02:28:09.362991+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/gallery"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "INTERESTED IN BECOMING AN OWNER?"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Osceola Resort Management"
+      },
+      "source_url": "https://www.clubsevilla.com/management",
+      "fetched_at": "2026-12-30T02:28:14.863918+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Owners Documents & Links"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Owners Page"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Pay your yearly association dues"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Property Map"
+      },
+      "source_url": "https://www.clubsevilla.com/resort-policies-information",
+      "fetched_at": "2026-12-30T02:28:10.792658+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Resort Information"
+      },
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Resort Policies & Information"
+      },
+      "source_url": "https://www.clubsevilla.com/resort-policies-information",
+      "fetched_at": "2026-12-30T02:28:10.792658+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Say Hello"
+      },
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Timeshare Exchange Services"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "What Our Guest Say"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Easy Access to Orlando's Top Attractions"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Check in Times"
+      },
+      "source_url": "https://www.clubsevilla.com/resort-policies-information",
+      "fetched_at": "2026-12-30T02:28:10.792658+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Club Sevilla Resort Amenities"
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Embrace The Spanish Lifestyle"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "FUN AWAITS"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Frequently Asked Questions"
+      },
+      "source_url": "https://www.clubsevilla.com/resort-policies-information",
+      "fetched_at": "2026-12-30T02:28:10.792658+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Owner Changes/Deed Changes"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Pay your association dues"
+      },
+      "source_url": "https://www.clubsevilla.com/management",
+      "fetched_at": "2026-12-30T02:28:14.863918+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Pet Policy"
+      },
+      "source_url": "https://www.clubsevilla.com/resort-policies-information",
+      "fetched_at": "2026-12-30T02:28:10.792658+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Pool Area Rules/ Regulations"
+      },
+      "source_url": "https://www.clubsevilla.com/resort-policies-information",
+      "fetched_at": "2026-12-30T02:28:10.792658+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "1- twins captain's bed"
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "\"Just got home from our 1st stay at Club Sevilla & we had a great time! The rooms were clean, spacious, & fully equipped. The pool was amazing & open 24hrs! The night-time security guard (younger hispanic man) was so friendly & helpful. I would def stay here again.\""
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "\"Loved staying here. The place was clean, bug free, and well stocked. The pool and hot tub were clean and well kept. The staff and security were nice and helpful. The price was great too. Also, they provide a number of activities throughout the day for their guests.\""
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "\"The resort was great! Very spacious, clean, and well-laid out floor plan with lots of room. Loved the adjoining extra room and bathroom. The kitchen was great and everything was in great working condition. The grounds amenities were great as well, pool, courts and the gym. I would definitely recommend this place for a nice visit to the Kissimmee area.\""
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "1- double sleeper sofa"
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "1- king-sized bed"
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "1- queen sleeper sofa"
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "1- queen-sized bed"
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "2- full-size beds"
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "24 Hour Security"
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Address"
+      },
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Check In Times"
+      },
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Fitness Center"
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Free Parking"
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Free WIFI"
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Onsite Management Team"
+      },
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Opening Hours"
+      },
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Outdoor Play"
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Pool and Hot Tub"
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "PK\u0003\u0004\u0014\u0000\u0006\u0000\b\u0000\u0000\u0000!\u0000\ufffd$\ufffdL}\u0001\u0000\u0000)\u0006\u0000\u0000\u0013\u0000\b\u0002[Content_Types].xml \ufffd\u0004\u0002(\ufffd\u0000\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\ufffd\ufffd\ufffdj\ufffd0\u0010E\ufffd\ufffd\ufffd\ufffd\u0476\ufffdJ\ufffd(\ufffd\ufffd\u0262\ufffde\u001bh\n\ufffd*\ufffd8\u0011\ufffd",
+      "source_url": "https://www.clubsevilla.com/_files/ugd/d0851f_b38b106104614662b945bcdca9681d23.docx?dn=CLUB%20SEVILLA%20WELCOME%20LETTER-%202022.docx",
+      "fetched_at": "2026-12-30T02:28:17.635443+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/_files/ugd/d0851f_b38b106104614662b945bcdca9681d23.docx?dn=CLUB%20SEVILLA%20WELCOME%20LETTER-%202022.docx"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "top of page 4646 W. Irlo Bronson Memorial Hwy. Kissimmee, FL 34746 PROPERTY MAP PAY MY DUES 407-396-1800 frontdesk@clubsevilla.com Accommodations Amenities Owners Area Policies & Information Gallery Contact Management More Use tab to navigate through the menu items. WELCOME TO CLUB SEVILLA More About Club Sevilla with excellent amenities and a relaxed Spanish lifestyle. This quiet location offers luxury in a comfortable apartment setting. Choose from any of our one-bedroom and two-bedroom villas. Minutes away from all the theme parks and the many Orlando attractions, you will never run out of ",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "top of page 4646 W. Irlo Bronson Memorial Hwy. Kissimmee, FL 34746 PROPERTY MAP PAY MY DUES 407-396-1800 frontdesk@clubsevilla.com Accommodations Amenities Owners Area Policies & Information Gallery Contact Management More Use tab to navigate through the menu items. All you need in an Orlando Resort Club Sevilla's private pool and hot tub area is the ideal, year-round, retreat for the entire family to enjoy the sun. This fun-filled setting will give you gorgeous views of the Orlando blue sky while you relax by the heated pool and soak in the sunshine. Our pools are ADA friendly. Start every da",
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "top of page 4646 W. Irlo Bronson Memorial Hwy. Kissimmee, FL 34746 PROPERTY MAP PAY MY DUES 407-396-1800 frontdesk@clubsevilla.com Accommodations Amenities Owners Area Policies & Information Gallery Contact Management More Use tab to navigate through the menu items. We are here to help! Please feel free to contact us anytime regarding questions you may have about Club Sevilla. Phone 407-396-1800 Email frontdesk@clubsevilla.com Fax 407-396-7191 Security Phone Number 407-633-8945 First name Last name Email Write a message Submit Thanks for submitting! Club Sevilla is here to serve you. For gener",
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "top of page 4646 W. Irlo Bronson Memorial Hwy. Kissimmee, FL 34746 PROPERTY MAP PAY MY DUES 407-396-1800 frontdesk@clubsevilla.com Accommodations Amenities Owners Area Policies & Information Gallery Contact Management More Use tab to navigate through the menu items. View some images of our amazing property photos and fun things to do while visiting us at Club Sevilla. \"Just a two day getaway to relax and rest and I got just that. The property is always quiet and clean. I love staying here.\" Lily Amenities Accommodations Gallery Policies & Information Owners Area Contact Members More Use tab to",
+      "source_url": "https://www.clubsevilla.com/gallery",
+      "fetched_at": "2026-12-30T02:28:09.362991+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/gallery"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "top of page 4646 W. Irlo Bronson Memorial Hwy. Kissimmee, FL 34746 PROPERTY MAP PAY MY DUES 407-396-1800 frontdesk@clubsevilla.com Accommodations Amenities Owners Area Policies & Information Gallery Contact Management More Use tab to navigate through the menu items. Please review the below resort policy's and information to ensure you enjoy your stay! More Questions? Check in:\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0Check out: 4:00 PM to 9:00 PM\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a010:00 AM Late check-in subject to availability Minimum check-in age: 21 What is considered a late check in, and what are the procedures? I",
+      "source_url": "https://www.clubsevilla.com/resort-policies-information",
+      "fetched_at": "2026-12-30T02:28:10.792658+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "top of page 4646 W. Irlo Bronson Memorial Hwy. Kissimmee, FL 34746 PROPERTY MAP PAY MY DUES 407-396-1800 frontdesk@clubsevilla.com Accommodations Amenities Owners Area Policies & Information Gallery Contact Management More Use tab to navigate through the menu items. CLUB SEVILLA RESORT Club Sevilla offers two-bedroom and one-bedroom vacation rental condominiums located only a few miles away from all of the Orlando attractions. The resort boasts free parking, free WIFI, an outdoor heated pool and hot tub, tennis, pickle ball, and a children's playground. Both Two-Bedroom and One-Bedroom condomi",
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "top of page 4646 W. Irlo Bronson Memorial Hwy. Kissimmee, FL 34746 PROPERTY MAP PAY MY DUES 407-396-1800 frontdesk@clubsevilla.com Accommodations Amenities Owners Area Policies & Information Gallery Contact Management More Use tab to navigate through the menu items. CLUB SEVILLA RESORT Welcome Club Sevilla timeshare owners. Here you will find information regarding documents, paying your dues and other helpful information. Easily pay your yearly resort fees below: Pay Your Resort Fee's Please find important Timeshare information and downloadable documents below Unit Rental Agreement Guest Autho",
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "top of page 4646 W. Irlo Bronson Memorial Hwy. Kissimmee, FL 34746 PROPERTY MAP PAY MY DUES 407-396-1800 frontdesk@clubsevilla.com Accommodations Amenities Owners Area Policies & Information Gallery Contact Management More Use tab to navigate through the menu items. ABOUT Osceola Resort Management Company For more than 30 years in beautiful, sunny Florida, Osceola Resort Management Company has grown up managing timeshare associations on a foundation, collaboration, integrity, honesty, at a fair rate. We are your neighbors, your friends, and your trusted advisor. With over 157 years of combined",
+      "source_url": "https://www.clubsevilla.com/management",
+      "fetched_at": "2026-12-30T02:28:14.863918+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "top of page 4646 W. Irlo Bronson Memorial Hwy. Kissimmee, FL 34746 PROPERTY MAP PAY MY DUES 407-396-1800 frontdesk@clubsevilla.com Accommodations Amenities Owners Area Policies & Information Gallery Contact Management More Use tab to navigate through the menu items. Amenities Accommodations Gallery Policies & Information Owners Area Contact Members More Use tab to navigate through the menu items. LOCATION PAY MY DUES Contact Info: 4646 W. Irlo Bronson Memorial Hwy. Kissimmee, FL 34746 Tel: (407) 396-8800 Email: frontdesk@clubsevilla.com \u00a9 2026 by Club Sevilla Resort. Powered and secured by KAP",
+      "source_url": "https://www.clubsevilla.com/members",
+      "fetched_at": "2026-12-30T02:28:16.308798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "documents.items",
+      "value": {
+        "url": "https://www.clubsevilla.com/_files/ugd/d0851f_1bdb3cae09cd484fb58bbd1f86881843.pdf",
+        "title": "Guest Authorization Form",
+        "kind": "pdf"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "same-site PDF link",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "documents.items",
+      "value": {
+        "url": "https://www.clubsevilla.com/_files/ugd/d0851f_65ec366f17434b0eab6be09a2878e248.pdf",
+        "title": "Unit Rental Agreement",
+        "kind": "pdf"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "same-site PDF link",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "documents.items",
+      "value": {
+        "url": "https://www.clubsevilla.com/_files/ugd/d0851f_7e8f1dde8f254349867cfeecf9ba3bc9.pdf",
+        "title": "Time Share Calendar 2027",
+        "kind": "pdf"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "same-site PDF link",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "documents.items",
+      "value": {
+        "url": "https://www.clubsevilla.com/_files/ugd/d0851f_9016c7575a814337a8c4fcdda64dae0d.pdf",
+        "title": "In House Exchange Agreement",
+        "kind": "pdf"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "same-site PDF link",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "documents.items",
+      "value": {
+        "url": "https://www.clubsevilla.com/_files/ugd/d0851f_a9e69aa414454ed18d07314e54592539.pdf",
+        "title": "Time Share Calendar 2028 - 2034",
+        "kind": "pdf"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "same-site PDF link",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "documents.items",
+      "value": {
+        "url": "https://www.clubsevilla.com/_files/ugd/d0851f_dcdd02106b70447cb3eeea1e6de37e62.pdf",
+        "title": "Reservation Usag e Form",
+        "kind": "pdf"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "same-site PDF link",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "documents.text_sample",
+      "value": {
+        "url": "https://www.clubsevilla.com/_files/ugd/d0851f_1bdb3cae09cd484fb58bbd1f86881843.pdf",
+        "kind": "pdf",
+        "method": "stdlib-flate-tj",
+        "pages_hint": 1,
+        "text": "Club Sevilla I Club Sevilla II To authorize your guests to use your unit/week at Club Sevilla Resort, please fill out this form and return it to us by email, fax or postal mail. Please note that the guest named below must be at least 21 years of age to check - in. You must OWN the unit/ week in questions to use this form. If you are not the owner of the unit/week, please use our non - owner form. OWNER INFORMATION st): _______________________________________________________ City: _____________________ State: ______________ ZIP/P os tal Code: ________________ Telephone: Home: ________ - _________ - ___________ Work: ________ - _________ - ___________ GUEST INFORMATION First Name: ____________________________ Last Name: _________________________ ___________________________ City: ____________"
+      },
+      "source_url": "https://www.clubsevilla.com/_files/ugd/d0851f_1bdb3cae09cd484fb58bbd1f86881843.pdf",
+      "fetched_at": "2026-12-30T02:28:19.121578+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "PDF text layer (stdlib-flate-tj)",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/_files/ugd/d0851f_1bdb3cae09cd484fb58bbd1f86881843.pdf"
+      ]
+    },
+    {
+      "field": "documents.text_sample",
+      "value": {
+        "url": "https://www.clubsevilla.com/_files/ugd/d0851f_65ec366f17434b0eab6be09a2878e248.pdf",
+        "kind": "pdf",
+        "method": "no-text-layer",
+        "pages_hint": 2,
+        "text": ""
+      },
+      "source_url": "https://www.clubsevilla.com/_files/ugd/d0851f_65ec366f17434b0eab6be09a2878e248.pdf",
+      "fetched_at": "2026-12-30T02:28:19.121578+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "PDF text layer (no-text-layer)",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/_files/ugd/d0851f_65ec366f17434b0eab6be09a2878e248.pdf"
+      ]
+    },
+    {
+      "field": "documents.text_sample",
+      "value": {
+        "url": "https://www.clubsevilla.com/_files/ugd/d0851f_7e8f1dde8f254349867cfeecf9ba3bc9.pdf",
+        "kind": "pdf",
+        "method": "no-text-layer",
+        "pages_hint": 0,
+        "text": ""
+      },
+      "source_url": "https://www.clubsevilla.com/_files/ugd/d0851f_7e8f1dde8f254349867cfeecf9ba3bc9.pdf",
+      "fetched_at": "2026-12-30T02:28:19.121578+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "PDF text layer (no-text-layer)",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/_files/ugd/d0851f_7e8f1dde8f254349867cfeecf9ba3bc9.pdf"
+      ]
+    },
+    {
+      "field": "doors.website",
+      "value": "https://www.clubsevilla.com/",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "canonical/seed origin",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/_files/ugd/d0851f_b38b106104614662b945bcdca9681d23.docx?dn=CLUB%20SEVILLA%20WELCOME%20LETTER-%202022.docx",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "identity.address",
+      "value": {
+        "streetAddress": "4646 West Irlo Bronson Memorial Highway",
+        "addressLocality": "Kissimmee",
+        "addressRegion": "FL",
+        "postalCode": "34746-5319",
+        "addressCountry": "US"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD address",
+      "confidence": 0.92,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "identity.email",
+      "value": "frontdesk@clubsevilla.com",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "identity.language",
+      "value": "en",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "identity.name",
+      "value": "Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:site_name",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Accommodations | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Amenities | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Contact | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Gallery | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/gallery",
+      "fetched_at": "2026-12-30T02:28:09.362991+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/gallery"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Home | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Management | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/management",
+      "fetched_at": "2026-12-30T02:28:14.863918+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Members | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/members",
+      "fetched_at": "2026-12-30T02:28:16.308798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Owners Area | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Owners Documents | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/ownersdocuments",
+      "fetched_at": "2026-12-30T02:28:19.117208+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Policies & Information | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/resort-policies-information",
+      "fetched_at": "2026-12-30T02:28:10.792658+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "identity.og_type",
+      "value": "website",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:type",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "identity.phone",
+      "value": "(407) 396-8800",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "identity.phone",
+      "value": "1-800-338-7777",
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "identity.phone",
+      "value": "1-800-828-8200",
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "identity.phone",
+      "value": "407-396-1800",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "identity.phone",
+      "value": "407-396-7191",
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "identity.phone",
+      "value": "407-633-8945",
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "LocalBusiness",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "PostalAddress",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "WebSite",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Accommodations | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Amenities | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Contact | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Gallery | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/gallery",
+      "fetched_at": "2026-12-30T02:28:09.362991+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/gallery"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Home | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Management | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/management",
+      "fetched_at": "2026-12-30T02:28:14.863918+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Members | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/members",
+      "fetched_at": "2026-12-30T02:28:16.308798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Owners Area | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Owners Documents | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/ownersdocuments",
+      "fetched_at": "2026-12-30T02:28:19.117208+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Policies & Information | Club Sevilla Resort",
+      "source_url": "https://www.clubsevilla.com/resort-policies-information",
+      "fetched_at": "2026-12-30T02:28:10.792658+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "site.robots",
+      "value": {
+        "loaded": true,
+        "sitemaps_declared": 1,
+        "disallow_rules": 4,
+        "allow_rules": 1,
+        "crawl_delay": null
+      },
+      "source_url": "https://www.clubsevilla.com/robots.txt",
+      "fetched_at": "2026-12-30T02:28:19.121578+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "robots.txt rule counts (content not copied)",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/robots.txt"
+      ]
+    },
+    {
+      "field": "site.sitemap",
+      "value": {
+        "docs": [],
+        "urls_found": 0,
+        "lastmod_earliest": null,
+        "lastmod_latest": null
+      },
+      "source_url": "https://www.clubsevilla.com/sitemap.xml",
+      "fetched_at": "2026-12-30T02:28:19.121578+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "sitemap documents + lastmod range",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/sitemap.xml"
+      ]
+    },
+    {
+      "field": "taxonomy.category",
+      "value": {
+        "category": "travel/lodging",
+        "basis": "weighted-evidence",
+        "score": 150.6,
+        "runner_up": {
+          "category": "fitness/gym",
+          "score": 7.5
+        },
+        "margin": 0.95,
+        "top_scores": [
+          {
+            "category": "travel/lodging",
+            "score": 150.6
+          },
+          {
+            "category": "fitness/gym",
+            "score": 7.5
+          },
+          {
+            "category": "beauty/salon",
+            "score": 4.0
+          }
+        ],
+        "needs_owner_confirm": false
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:29:02.859040+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "Club Sevilla Resort",
+      "confidence": 0.95,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "visual.favicon",
+      "value": {
+        "url": "https://static.wixstatic.com/media/d0851f_337aa1492dea491c8d94919734824563%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/d0851f_337aa1492dea491c8d94919734824563%7Emv2.png",
+        "rel": "icon",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=icon sizes=192x192",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "visual.favicon",
+      "value": {
+        "url": "https://static.wixstatic.com/media/d0851f_337aa1492dea491c8d94919734824563%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/d0851f_337aa1492dea491c8d94919734824563%7Emv2.png",
+        "rel": "shortcut icon",
+        "sizes": null,
+        "type": "image/png"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=shortcut icon sizes=None",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "visual.favicon",
+      "value": {
+        "url": "https://static.wixstatic.com/media/d0851f_337aa1492dea491c8d94919734824563%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/d0851f_337aa1492dea491c8d94919734824563%7Emv2.png",
+        "rel": "apple-touch-icon",
+        "sizes": null,
+        "type": "image/png"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=apple-touch-icon sizes=None",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "visual.icon",
+      "value": "https://static.wixstatic.com/media/d0851f_337aa1492dea491c8d94919734824563%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/d0851f_337aa1492dea491c8d94919734824563%7Emv2.png",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=icon",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "visual.icon",
+      "value": "https://static.wixstatic.com/media/d0851f_337aa1492dea491c8d94919734824563%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/d0851f_337aa1492dea491c8d94919734824563%7Emv2.png",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=shortcut icon",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "visual.icon",
+      "value": "https://static.wixstatic.com/media/d0851f_337aa1492dea491c8d94919734824563%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/d0851f_337aa1492dea491c8d94919734824563%7Emv2.png",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=apple-touch-icon",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/045a82919d1045eb83718f5200b5978a.jpg/v1/fill/w_70,h_47,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/045a82919d1045eb83718f5200b5978a.jpg",
+        "alt": "Palm Trees"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/11062b_20e5ea01c75345adb069c47d7fd88546~mv2.jpg/v1/fill/w_82,h_55,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/11062b_20e5ea01c75345adb069c47d7fd88546~mv2.jpg",
+        "alt": "Paying"
+      },
+      "source_url": "https://www.clubsevilla.com/management",
+      "fetched_at": "2026-12-30T02:28:14.863918+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/11062b_898c7dfcc35d4253ba54b03ee27bc075~mv2.jpg/v1/fill/w_82,h_54,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/11062b_898c7dfcc35d4253ba54b03ee27bc075~mv2.jpg",
+        "alt": "Online Shopping"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/6cfdd6b15584456993a69af335bb3820.jpg/v1/crop/x_757,y_0,w_1130,h_1400/fill/w_145,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Seaside%20Resort.jpg",
+        "alt": "Lighthosue Cove Resort"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_09566a54d35c437f9f9703383ed29d4c~mv2.png/v1/fill/w_121,h_59,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/d0851f_09566a54d35c437f9f9703383ed29d4c~mv2.png",
+        "alt": "white CSPNG-8.png"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_09566a54d35c437f9f9703383ed29d4c~mv2.png/v1/fill/w_162,h_79,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/white%20CSPNG-8.png",
+        "alt": "white CSPNG-8.png"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_0f0768cb305c4d3e8e752f68faa1677a~mv2.jpg/v1/fill/w_111,h_54,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d0851f_0f0768cb305c4d3e8e752f68faa1677a~mv2.jpg",
+        "alt": "pool6.JPG"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_13f757da55a648fc993620964ddee7dd~mv2.webp/v1/fill/w_69,h_39,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d0851f_13f757da55a648fc993620964ddee7dd~mv2.webp",
+        "alt": "best-rides-univeral-orlando-list.jpg.webp"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_22242aa35afe43428e5ef5a3c6bb0bf8~mv2.jpeg/v1/fill/w_147,h_86,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d0851f_22242aa35afe43428e5ef5a3c6bb0bf8~mv2.jpeg",
+        "alt": "PHASE II BLD 6 KITCHEN"
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_3f78947d472b4a699e4a07e0f210fac8~mv2.png/v1/fill/w_163,h_64,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/268304_edited.png",
+        "alt": "Interval International"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_84456a8dc20a4d349ccfa0ec9e901dcc~mv2.jpg/v1/fill/w_147,h_109,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d0851f_84456a8dc20a4d349ccfa0ec9e901dcc~mv2.jpg",
+        "alt": "pool7.JPG"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_87cbe339b2de441c951bb2cfb9aeca94~mv2.jpeg/v1/fill/w_147,h_221,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d0851f_87cbe339b2de441c951bb2cfb9aeca94~mv2.jpeg",
+        "alt": "PHASE II BLD 6 MASTER"
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_901ebbdab0f24100a169a4b4b10eb87c~mv2.jpeg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d0851f_901ebbdab0f24100a169a4b4b10eb87c~mv2.jpeg",
+        "alt": "PHASE II BLD 6 MASTER 2"
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_a8cb89b051c4425eb3699514b70138f7~mv2.jpeg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d0851f_a8cb89b051c4425eb3699514b70138f7~mv2.jpeg",
+        "alt": "PHASE II MASTER"
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_ac6c850e24234ef587464c03f1d3ae29~mv2.jpg/v1/crop/x_220,y_0,w_1947,h_1896/fill/w_344,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/villa_JPG.jpg",
+        "alt": "villa.JPG"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_ac6c850e24234ef587464c03f1d3ae29~mv2.jpg/v1/fill/w_82,h_65,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d0851f_ac6c850e24234ef587464c03f1d3ae29~mv2.jpg",
+        "alt": "villa.JPG"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_b2a00a6d33a54bf3a2e35fb04eaf2d50~mv2.jpg/v1/crop/x_333,y_0,w_1836,h_1788/fill/w_344,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/pool8_JPG.jpg",
+        "alt": "pool8.JPG"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_d6180022e50a4bcc911961319e4114a2~mv2.png/v1/fill/w_79,h_86,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/osceolalogo3.png",
+        "alt": "osceolalogo3.png"
+      },
+      "source_url": "https://www.clubsevilla.com/management",
+      "fetched_at": "2026-12-30T02:28:14.863918+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_dc018f74e9644f528d9f0f0b8b458ffb~mv2.jpg/v1/fill/w_317,h_228,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/29.jpg",
+        "alt": "29.jpg"
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_e545c3e22888458c99520cffa188b316~mv2.jpg/v1/crop/x_489,y_0,w_2023,h_1970/fill/w_344,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_0411%202_edited.jpg",
+        "alt": "DSC_0411 2_edited.jpg"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_ed79a2d736f64ec19de60643996a77ee~mv2.jpg/v1/fill/w_82,h_101,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d0851f_ed79a2d736f64ec19de60643996a77ee~mv2.jpg",
+        "alt": "Floral Fountain.JPG"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/d0851f_f4a6df999ea3467cbcc3a499dfca14ea~mv2.png/v1/fill/w_64,h_64,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Rci-vertical_svg.png",
+        "alt": "Rci-vertical"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/ebf657ad92bd4445a1bf065da2906887.jpg/v1/fill/w_225,h_150,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Feet%20in%20the%20Ocean.jpg",
+        "alt": "Feet in the Ocean"
+      },
+      "source_url": "https://www.clubsevilla.com/owners-area",
+      "fetched_at": "2026-12-30T02:28:13.493850+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/f20859b1bfc0466c83972a811ac3f569.jpg/v1/fill/w_317,h_228,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Security%20Guard.jpg",
+        "alt": "Security Guard"
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/nsplsh_0b63564760d64bb78be3f498ef47cfb0~mv2.jpg/v1/fill/w_64,h_96,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/nsplsh_0b63564760d64bb78be3f498ef47cfb0~mv2.jpg",
+        "alt": "Image by Colin Lloyd"
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/nsplsh_1cbbd62cb84849d6b00420d6817d6fcc~mv2.jpg/v1/fill/w_317,h_228,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image%20by%20J_%20Schiemann.jpg",
+        "alt": "Image by J. Schiemann"
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/nsplsh_31742d73622d5367417873~mv2_d_4898_3265_s_4_2.jpg/v1/fill/w_317,h_228,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image%20by%20Maarten%20van%20den%20Heuvel.jpg",
+        "alt": "Image by Maarten van den Heuvel"
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/nsplsh_4856364d714335584a6159~mv2_d_5760_3840_s_4_2.jpg/v1/fill/w_78,h_52,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/nsplsh_4856364d714335584a6159~mv2_d_5760_3840_s_4_2.jpg",
+        "alt": "Image by Daniel van den Berg"
+      },
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/nsplsh_544167475a577a36516738~mv2.jpg/v1/fill/w_122,h_81,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/nsplsh_544167475a577a36516738~mv2.jpg",
+        "alt": "Image by Sasha Kaunas"
+      },
+      "source_url": "https://www.clubsevilla.com/management",
+      "fetched_at": "2026-12-30T02:28:14.863918+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/nsplsh_61b2ad84ff1c4803beb1522b6c829d5d~mv2.jpg/v1/fill/w_109,h_73,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/nsplsh_61b2ad84ff1c4803beb1522b6c829d5d~mv2.jpg",
+        "alt": "Image by Aditya Vyas"
+      },
+      "source_url": "https://www.clubsevilla.com/gallery",
+      "fetched_at": "2026-12-30T02:28:09.362991+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/gallery"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/nsplsh_6c776e417a2d7561754463~mv2_d_5983_3228_s_4_2.jpg/v1/fill/w_138,h_75,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/nsplsh_6c776e417a2d7561754463~mv2_d_5983_3228_s_4_2.jpg",
+        "alt": "Image by Matt Popovich"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/nsplsh_6d6f4f4d4c495a6c55614d~mv2_d_3944_5278_s_4_2.jpg/v1/fill/w_69,h_93,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/nsplsh_6d6f4f4d4c495a6c55614d~mv2_d_3944_5278_s_4_2.jpg",
+        "alt": "Image by Amy Humphries"
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://static.wixstatic.com/media/nsplsh_8c2ab459ad5e42ca870c83c706ca84f1~mv2.jpg/v1/fill/w_317,h_228,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image%20by%20Michael%20Fousert.jpg",
+        "alt": "Image by Michael Fousert"
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.clubsevilla.com/about"
+      ]
+    },
+    {
+      "field": "visual.logo_candidate",
+      "value": "https://static.wixstatic.com/media/d0851f_d6180022e50a4bcc911961319e4114a2~mv2.png/v1/fill/w_79,h_86,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/osceolalogo3.png",
+      "source_url": "https://www.clubsevilla.com/management",
+      "fetched_at": "2026-12-30T02:28:14.863918+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt='osceolalogo3.png'",
+      "confidence": 0.65,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://static.wixstatic.com/media/d0851f_9cce937ab2204ad1a94bf06f6548fa49%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/d0851f_9cce937ab2204ad1a94bf06f6548fa49%7Emv2.jpg",
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#000",
+        "occurrences": 5
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#080808",
+        "occurrences": 1
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#0f2ccf",
+        "occurrences": 1
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#116dff",
+        "occurrences": 3
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#182634",
+        "occurrences": 14
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#1a73e8",
+        "occurrences": 1
+      },
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#242323",
+        "occurrences": 2
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#2a2f36",
+        "occurrences": 42
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#2b5672",
+        "occurrences": 22
+      },
+      "source_url": "https://www.clubsevilla.com/gallery",
+      "fetched_at": "2026-12-30T02:28:09.362991+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#2f5dff",
+        "occurrences": 1
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#314b68",
+        "occurrences": 6
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#324158",
+        "occurrences": 8
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#333",
+        "occurrences": 1
+      },
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#3899ec",
+        "occurrences": 1
+      },
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#424754",
+        "occurrences": 5
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#597dff",
+        "occurrences": 1
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#5d5d61",
+        "occurrences": 3
+      },
+      "source_url": "https://www.clubsevilla.com/gallery",
+      "fetched_at": "2026-12-30T02:28:09.362991+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#5e97ff",
+        "occurrences": 4
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#5f6360",
+        "occurrences": 1
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#605e5e",
+        "occurrences": 30
+      },
+      "source_url": "https://www.clubsevilla.com/accommodations",
+      "fetched_at": "2026-12-30T02:28:12.280764+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#6d2412",
+        "occurrences": 5
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/accommodations"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#7fccf7",
+        "occurrences": 1
+      },
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#8f8f8f",
+        "occurrences": 10
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#acbeff",
+        "occurrences": 1
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#d5dfff",
+        "occurrences": 1
+      },
+      "source_url": "https://www.clubsevilla.com/about",
+      "fetched_at": "2026-12-30T02:28:06.423984+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#e03939",
+        "occurrences": 3
+      },
+      "source_url": "https://www.clubsevilla.com/gallery",
+      "fetched_at": "2026-12-30T02:28:09.362991+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#e2e2e2",
+        "occurrences": 4
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/owners-area"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#eaefff",
+        "occurrences": 1
+      },
+      "source_url": "https://www.clubsevilla.com/members",
+      "fetched_at": "2026-12-30T02:28:16.308798+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#ff4040",
+        "occurrences": 2
+      },
+      "source_url": "https://www.clubsevilla.com/contact",
+      "fetched_at": "2026-12-30T02:28:07.906540+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/contact"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#fff",
+        "occurrences": 2
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#ffffff",
+        "occurrences": 24
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:28:05.098323+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/",
+        "https://www.clubsevilla.com/about",
+        "https://www.clubsevilla.com/contact",
+        "https://www.clubsevilla.com/gallery",
+        "https://www.clubsevilla.com/resort-policies-information",
+        "https://www.clubsevilla.com/accommodations",
+        "https://www.clubsevilla.com/owners-area",
+        "https://www.clubsevilla.com/management",
+        "https://www.clubsevilla.com/members",
+        "https://www.clubsevilla.com/ownersdocuments"
+      ]
+    },
+    {
+      "field": "voice.tone",
+      "value": {
+        "tones": [
+          "playful",
+          "premium",
+          "trust/grounded"
+        ],
+        "markers": {
+          "premium": "panish lifestyle. This quiet location offers luxury in a comfortable apartment setting. Choose f",
+          "playful": "FUN AWAITS",
+          "trust/grounded": "e are your neighbors, your friends, and your trusted advisor. With over 157 years of combined"
+        }
+      },
+      "source_url": "https://www.clubsevilla.com/",
+      "fetched_at": "2026-12-30T02:29:02.859040+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "panish lifestyle. This quiet location offers luxury in a comfortable apartment setting. Choose f",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.clubsevilla.com/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "primary_picks": {
+    "identity.address": {
+      "primary_suggested": {
+        "streetAddress": "4646 West Irlo Bronson Memorial Highway",
+        "addressLocality": "Kissimmee",
+        "addressRegion": "FL",
+        "postalCode": "34746-5319",
+        "addressCountry": "US"
+      },
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": {
+            "streetAddress": "4646 West Irlo Bronson Memorial Highway",
+            "addressLocality": "Kissimmee",
+            "addressRegion": "FL",
+            "postalCode": "34746-5319",
+            "addressCountry": "US"
+          },
+          "score": 50.2,
+          "source_kind": "schema",
+          "source_rank": 40,
+          "confidence": 0.92,
+          "sources": 1,
+          "source_url": "https://www.clubsevilla.com/",
+          "evidence": "JSON-LD address"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    },
+    "identity.email": {
+      "primary_suggested": "frontdesk@clubsevilla.com",
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": "frontdesk@clubsevilla.com",
+          "score": 46.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 9,
+          "source_url": "https://www.clubsevilla.com/",
+          "evidence": "visible page text"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    },
+    "identity.phone": {
+      "primary_suggested": "(407) 396-8800",
+      "status": "suggested-owner-confirms",
+      "candidates": [
+        {
+          "value": "(407) 396-8800",
+          "score": 46.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 9,
+          "source_url": "https://www.clubsevilla.com/",
+          "evidence": "visible page text"
+        },
+        {
+          "value": "407-396-1800",
+          "score": 46.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 9,
+          "source_url": "https://www.clubsevilla.com/",
+          "evidence": "visible page text"
+        },
+        {
+          "value": "407-633-8945",
+          "score": 39.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 2,
+          "source_url": "https://www.clubsevilla.com/contact",
+          "evidence": "visible page text"
+        },
+        {
+          "value": "1-800-338-7777",
+          "score": 38.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 1,
+          "source_url": "https://www.clubsevilla.com/owners-area",
+          "evidence": "visible page text"
+        },
+        {
+          "value": "1-800-828-8200",
+          "score": 38.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 1,
+          "source_url": "https://www.clubsevilla.com/owners-area",
+          "evidence": "visible page text"
+        },
+        {
+          "value": "407-396-7191",
+          "score": 38.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 1,
+          "source_url": "https://www.clubsevilla.com/contact",
+          "evidence": "visible page text"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    }
+  },
+  "nulls": [
+    "identity.hours",
+    "offers.items",
+    "policies.allergen",
+    "doors.booking",
+    "doors.ordering"
+  ],
+  "owner_questions": [
+    "Multiple identity.phone values (all may be true) \u2014 confirm primary; suggested: (407) 396-8800 | alternates: 407-396-1800 | 407-633-8945 | 1-800-338-7777 | 1-800-828-8200 | 407-396-7191",
+    "identity.hours not found in public sources \u2014 owner to supply or confirm null.",
+    "offers.items not found in public sources \u2014 owner to supply or confirm null.",
+    "policies.allergen not found in public sources \u2014 owner to supply or confirm null.",
+    "doors.booking not found in public sources \u2014 owner to supply or confirm null.",
+    "doors.ordering not found in public sources \u2014 owner to supply or confirm null."
+  ],
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 11,
+    "sitemap_urls_found": 0,
+    "internal_links_discovered": 11,
+    "raw_claims": 412,
+    "merged_claims": 189,
+    "deduped": 225,
+    "coverage_pct": 47.1,
+    "conflicts": 0,
+    "critical_nulls": 5,
+    "warnings": [
+      "5 critical fields null after full gather"
+    ]
+  },
+  "quality": {
+    "score": 76.0,
+    "grade": "B",
+    "weights": {
+      "completeness": 0.35,
+      "evidence": 0.3,
+      "conflict": 0.15,
+      "freshness": 0.2
+    },
+    "completeness": 46.0,
+    "evidence": 82.9,
+    "conflict": 100.0,
+    "freshness": 100.0,
+    "detail": {
+      "core_coverage_pct": 47.1,
+      "critical_filled": "4/9",
+      "critical_nulls": [
+        "identity.hours",
+        "offers.items",
+        "policies.allergen",
+        "doors.booking",
+        "doors.ordering"
+      ],
+      "claims": 189,
+      "claims_with_evidence_pct": 100.0,
+      "multi_source_pct": 21.2,
+      "avg_source_rank": 24.0,
+      "avg_confidence": 0.689,
+      "taxonomy": {
+        "category": "travel/lodging",
+        "basis": "weighted-evidence",
+        "score": 150.6,
+        "runner_up": {
+          "category": "fitness/gym",
+          "score": 7.5
+        },
+        "margin": 0.95,
+        "top_scores": [
+          {
+            "category": "travel/lodging",
+            "score": 150.6
+          },
+          {
+            "category": "fitness/gym",
+            "score": 7.5
+          },
+          {
+            "category": "beauty/salon",
+            "score": 4.0
+          }
+        ],
+        "needs_owner_confirm": false
+      },
+      "taxonomy_confidence": 0.95,
+      "taxonomy_margin": 0.95,
+      "conflicts": 0,
+      "stale_claims": 0,
+      "enrichment_fields": 9,
+      "enrichment_tracked": 24
+    },
+    "note": "draft score = what the scrape proved; owner confirm is the truth gate, quality is the triage signal"
+  }
+}

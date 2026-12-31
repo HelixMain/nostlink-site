@@ -1,0 +1,65 @@
+{
+ "identity": {
+  "name": "MaxFlight Helicopter Services Inc.",
+  "category": "Helicopter tour operator",
+  "website": "https://maxflightheli.com/",
+  "phone": "321-247-8043",
+  "email": "info@maxflightheli.com",
+  "address": "4010 4th St, Kissimmee, FL 34741 (Orlando service positioning)",
+  "description": "Aerial Services by MaxFlight Helicopter provides helicopter flight support for commercial and government clients who need a clear, reliable view from above."
+ },
+ "offerings": [
+  {
+   "name": "private helicopter tours, night tours, gender reveals, scenic tours, training, aerial photography; attractions include SeaWorld, Universal, Disney",
+   "price": null
+  }
+ ],
+ "doors": {
+  "main": "https://nostlink.duckdns.org/demo/maxflight-helicopter-services/",
+  "book": "https://nostlink.duckdns.org/demo/maxflight-helicopter-services/book.html",
+  "caller": "https://caller.nostlink.duckdns.org/?npub=npub1auu63nkf700gezart0y4cvhfr246c3qvfpud28pfa6g3ndaka2uqzpgpuv&company=maxflight-helicopter-services&name=MaxFlight%20Helicopter%20Services%20Inc.&auto=1",
+  "phone_page": "https://phone.nostlink.duckdns.org/?company=maxflight-helicopter-services&npub=npub1auu63nkf700gezart0y4cvhfr246c3qvfpud28pfa6g3ndaka2uqzpgpuv",
+  "mesh_page": "https://mesh.nostlink.duckdns.org/?company=maxflight-helicopter-services&npub=npub1auu63nkf700gezart0y4cvhfr246c3qvfpud28pfa6g3ndaka2uqzpgpuv",
+  "directory": "https://directory.nostlink.duckdns.org/",
+  "mesh": {
+   "url": "https://mesh.nostlink.duckdns.org/?company=maxflight-helicopter-services&npub=npub1auu63nkf700gezart0y4cvhfr246c3qvfpud28pfa6g3ndaka2uqzpgpuv",
+   "relay": "wss://relay.nostlink.duckdns.org",
+   "npub": "npub1auu63nkf700gezart0y4cvhfr246c3qvfpud28pfa6g3ndaka2uqzpgpuv",
+   "pubkey_hex": "ef39a8cec9f3de8c8ba35bc95c32e91aabac440c4878d51c29ee9119b7b6eab8"
+  },
+  "identity": {
+   "npub": "npub1auu63nkf700gezart0y4cvhfr246c3qvfpud28pfa6g3ndaka2uqzpgpuv",
+   "pubkey_hex": "ef39a8cec9f3de8c8ba35bc95c32e91aabac440c4878d51c29ee9119b7b6eab8",
+   "relay": "wss://relay.nostlink.duckdns.org"
+  }
+ },
+ "claims": 256,
+ "status": "draft-unclaimed-demo",
+ "price": null,
+ "agent": {
+  "voice": null,
+  "greeting": "Hi, thanks for calling MaxFlight Helicopter Services Inc.. How can I help?",
+  "escalation": {
+   "phone": "321-247-8043",
+   "email": "info@maxflightheli.com"
+  },
+  "booking": {
+   "confirmed": false,
+   "url": null,
+   "backend": null
+  },
+  "palette": [
+   "#285726",
+   "#30682e",
+   "#408c3d",
+   "#00d084",
+   "#0693e3",
+   "#7bdcb5"
+  ]
+ },
+ "version": 1,
+ "prev_hash": "851647622df1e064fb29e3958b9180b8525879f96efadf51397a9639d6db8ece",
+ "hash": "149d9bd31d8a6f06d12a51fbb5f43cfbac18f1cb1a2a714742d4ac0d0318002c",
+ "acting_hash": "4adeb338d531df5a69ff67e9e07c771357013676f8aa0169228f0ec03ebd8768",
+ "manifest_hash": "149d9bd31d8a6f06d12a51fbb5f43cfbac18f1cb1a2a714742d4ac0d0318002c"
+}
